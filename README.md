@@ -81,4 +81,4 @@ python -m venv .venv
 
 保留 [LICENSE](LICENSE)、[NOTICE](NOTICE)、[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 和 [licenses/](licenses/)。这些是上游与第三方原有声明；参考项目的 MIT 声明不会覆盖原项目的非商业条款。未经确认不要把本库整体重新标成 MIT。
 
-原项目 NOTICE 对尚未开源的预编译组件移植、再分发提出书面许可要求。本库按机主要求保持私有，并依其指示保留移植来源与作者致谢、附带本地候选成品；本库不授予超出原有许可的再分发权利。Sony 固件不入库。
+原项目 NOTICE 对尚未开源的预编译组件移植、再分发提出书面许可要求。请保留移植来源、作者致谢与全部许可声明；本库不授予超出原有许可的再分发权利。Sony 固件不入库。
