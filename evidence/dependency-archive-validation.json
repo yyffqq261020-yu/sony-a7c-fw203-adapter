@@ -1,0 +1,32 @@
+{
+  "original_release_sha256": "6647d712de4dbbe25ed249880e2997b2718224f436d36c4a0907b33a6c66c6aa",
+  "repacked_release_sha256": "db0f7108f0bef9a3743b6ea0897aa80dff4d24d480f01e8cb5a391721ef4ee09",
+  "archive_bytes": {
+    "original": 251425,
+    "repacked": 251425
+  },
+  "same_member_names": true,
+  "file_count": 79,
+  "all_file_bytes_identical": true,
+  "metadata_difference_counts": {
+    "date_time": 79,
+    "compress_type": 0,
+    "comment": 0,
+    "extra": 0,
+    "create_system": 0,
+    "external_attr": 0,
+    "flag_bits": 0,
+    "compress_size": 0
+  },
+  "release_asset_url": "https://github.com/waisiwei17/sony-a7c-open-plugin/releases/download/v0.4.0/a7c-open-plugin-v0.4.0-sd-boot.zip",
+  "github_asset_id": 865201782,
+  "github_asset_created_at": "2026-12-11T11:59:18Z",
+  "verification": "offline ZIP inventory and byte comparison; no USB or camera connection",
+  "preparation_validation": {
+    "fresh_public_downloads_passed": true,
+    "pmca_and_six_pinned_toolkit_files_prepared": true,
+    "old_archive_preserves_existing_verified_cache": true,
+    "local_tests_passed": 60,
+    "physical_camera_connected": false
+  }
+}
