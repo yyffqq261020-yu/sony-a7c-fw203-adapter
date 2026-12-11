@@ -95,4 +95,4 @@ python -m venv .venv
 
 先检查安装退出码 0、`installed-readback-verified` 与 `preload_active_verified=true`，保存备份和 journal。正常清理会话后关机、断 USB，安全弹出 SD 并插回相机；取电池等待约 30 秒后再开机，确认正常启动与 Mods 页。
 
-依次记录触控、滤镜实时预览/导入、构图遮罩与照片输出、音效、EVF/LCD 及所需回退方式。已有案例的结果不自动代表本机通过；安装日志固定的 `not-performed` 等字段保持原样，人工观察单独写入报告。[实机经验](HARDWARE_TEST.md) 包含两种驱动、超时定位和照片。
+本节属于安装暂停前的历史验收流程，当前不要据此发起新安装或点击旧包音效。已有案例的结果不自动代表本机通过；安装日志固定的 `not-performed` 等字段保持原样，人工观察单独写入报告。[实机经验](HARDWARE_TEST.md) 包含两种驱动、超时定位和照片。已安装同版底座的原测试者若参与修复验收，按 [SS-001 独立候选步骤](SS001_CANDIDATE_TEST.md)操作；普通 Mods 延迟尚待测量。
