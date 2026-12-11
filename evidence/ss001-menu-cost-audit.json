@@ -1,0 +1,285 @@
+{
+  "mode": "static; no hardware timing or API emulation",
+  "camera_touched": false,
+  "core_sha256": "049109962d9924f5d03a47ec1dabaa1f97c4fcdf6ff5f4f710e6bba9114fd312",
+  "core_code_offset": 20,
+  "modules": [
+    {
+      "name": "AspectCrop.mod",
+      "sha256": "86f51ed690548096df700a1e296ac82b3cac870056ccff7fc4700c87f04d11ba",
+      "code_bytes": 23936,
+      "hook_records": 1,
+      "rlc_libraries": 2,
+      "rlc_words": 54,
+      "parse_metadata_bytes": 400,
+      "minimum_parse_read_calls": 6
+    },
+    {
+      "name": "LookPicker.mod",
+      "sha256": "50b5210f9f3d10c61a5c071681f0bf4c2013eb8969ac75672804d1a1d886efa3",
+      "code_bytes": 62720,
+      "hook_records": 1,
+      "rlc_libraries": 1,
+      "rlc_words": 43,
+      "parse_metadata_bytes": 324,
+      "minimum_parse_read_calls": 6
+    },
+    {
+      "name": "MenuTouchFull.mod",
+      "sha256": "02dafd3f9c05d4cf32ea72f1261e6a5fc542fbbbcf1b9611cfca1642f23bff19",
+      "code_bytes": 4676,
+      "hook_records": 2,
+      "rlc_libraries": 3,
+      "rlc_words": 43,
+      "parse_metadata_bytes": 428,
+      "minimum_parse_read_calls": 7
+    },
+    {
+      "name": "ShutterSound.mod",
+      "sha256": "c45174b9f1d79602f6c7d8d40cb785919ee00033259ff53e5c166dd5db2b49a8",
+      "code_bytes": 13468,
+      "hook_records": 0,
+      "rlc_libraries": 1,
+      "rlc_words": 38,
+      "parse_metadata_bytes": 264,
+      "minimum_parse_read_calls": 5
+    }
+  ],
+  "root_scan_cost": {
+    "default_modules": 4,
+    "parse_metadata_bytes": 1416,
+    "minimum_mod_read_calls": 24,
+    "relocation_words": 178,
+    "maps_file_opens": 4,
+    "maps_bytes_formula": "4 * actual /proc/self/maps byte length",
+    "maps_read_calls_formula": "4 * (ceil(L/512)+1), assuming full reads before EOF",
+    "directory_io_not_included": true,
+    "mod_code_bodies_not_read_by_parse": true
+  },
+  "refresh_rows": {
+    "file_offset": "0xaae",
+    "max_rows": 6,
+    "SetText_clear_unused_1": 13,
+    "SetText_clear_unused_0": "1+2*visible_rows (nonempty)",
+    "default_four_mods_SetText_clear_unused_0": 9,
+    "per_callback_not_per_physical_touch": true
+  },
+  "menu_sync_refresh_full": {
+    "entry_file_offset": "0x94",
+    "same_instructions_as_original_v040": true,
+    "instructions": [
+      {
+        "file_offset": "0x94",
+        "bytes": "70b5",
+        "instruction": "push {r4, r5, r6, lr}"
+      },
+      {
+        "file_offset": "0x96",
+        "bytes": "084c",
+        "instruction": "ldr r4, [pc, #0x20]"
+      },
+      {
+        "file_offset": "0x98",
+        "bytes": "0546",
+        "instruction": "mov r5, r0"
+      },
+      {
+        "file_offset": "0x9a",
+        "bytes": "04f12d03",
+        "instruction": "add.w r3, r4, #0x2d"
+      },
+      {
+        "file_offset": "0x9e",
+        "bytes": "9847",
+        "instruction": "blx r3"
+      },
+      {
+        "file_offset": "0xa0",
+        "bytes": "2846",
+        "instruction": "mov r0, r5"
+      },
+      {
+        "file_offset": "0xa2",
+        "bytes": "04f67113",
+        "instruction": "addw r3, r4, #0x971"
+      },
+      {
+        "file_offset": "0xa6",
+        "bytes": "9847",
+        "instruction": "blx r3"
+      },
+      {
+        "file_offset": "0xa8",
+        "bytes": "2846",
+        "instruction": "mov r0, r5"
+      },
+      {
+        "file_offset": "0xaa",
+        "bytes": "04f21973",
+        "instruction": "addw r3, r4, #0x719"
+      },
+      {
+        "file_offset": "0xae",
+        "bytes": "bde87040",
+        "instruction": "pop.w {r4, r5, r6, lr}"
+      },
+      {
+        "file_offset": "0xb2",
+        "bytes": "0021",
+        "instruction": "movs r1, #0"
+      },
+      {
+        "file_offset": "0xb4",
+        "bytes": "1847",
+        "instruction": "bx r3"
+      },
+      {
+        "file_offset": "0xb6",
+        "bytes": "00bf",
+        "instruction": "nop "
+      }
+    ],
+    "native_calls_per_invocation": 3,
+    "native_targets": {
+      "binding": "0x15de690d",
+      "tabs": "0x15de7251",
+      "rows": "0x15de6ff9"
+    },
+    "direct_call_file_offsets": [
+      "0xd40",
+      "0xe9e",
+      "0xf84"
+    ]
+  },
+  "menu_changed_row_selection": {
+    "instructions": [
+      {
+        "file_offset": "0xff4",
+        "bytes": "9d42",
+        "instruction": "cmp r5, r3"
+      },
+      {
+        "file_offset": "0xff6",
+        "bytes": "0cd0",
+        "instruction": "beq #0x1012"
+      },
+      {
+        "file_offset": "0xff8",
+        "bytes": "2946",
+        "instruction": "mov r1, r5"
+      },
+      {
+        "file_offset": "0xffa",
+        "bytes": "1498",
+        "instruction": "ldr r0, [sp, #0x50]"
+      },
+      {
+        "file_offset": "0xffc",
+        "bytes": "4d4b",
+        "instruction": "ldr r3, [pc, #0x134]"
+      },
+      {
+        "file_offset": "0xffe",
+        "bytes": "9847",
+        "instruction": "blx r3"
+      },
+      {
+        "file_offset": "0x1000",
+        "bytes": "0128",
+        "instruction": "cmp r0, #1"
+      },
+      {
+        "file_offset": "0x1002",
+        "bytes": "41d1",
+        "instruction": "bne #0x1088"
+      },
+      {
+        "file_offset": "0x1004",
+        "bytes": "2046",
+        "instruction": "mov r0, r4"
+      },
+      {
+        "file_offset": "0x1006",
+        "bytes": "4c4b",
+        "instruction": "ldr r3, [pc, #0x130]"
+      },
+      {
+        "file_offset": "0x1008",
+        "bytes": "9847",
+        "instruction": "blx r3"
+      },
+      {
+        "file_offset": "0x100a",
+        "bytes": "0021",
+        "instruction": "movs r1, #0"
+      },
+      {
+        "file_offset": "0x100c",
+        "bytes": "2046",
+        "instruction": "mov r0, r4"
+      },
+      {
+        "file_offset": "0x100e",
+        "bytes": "4b4b",
+        "instruction": "ldr r3, [pc, #0x12c]"
+      },
+      {
+        "file_offset": "0x1010",
+        "bytes": "9847",
+        "instruction": "blx r3"
+      },
+      {
+        "file_offset": "0x1012",
+        "bytes": "2046",
+        "instruction": "mov r0, r4"
+      },
+      {
+        "file_offset": "0x1014",
+        "bytes": "fff752f8",
+        "instruction": "bl #0xbc"
+      },
+      {
+        "file_offset": "0x1018",
+        "bytes": "0646",
+        "instruction": "mov r6, r0"
+      },
+      {
+        "file_offset": "0x101a",
+        "bytes": "0028",
+        "instruction": "cmp r0, #0"
+      },
+      {
+        "file_offset": "0x101c",
+        "bytes": "55d0",
+        "instruction": "beq #0x10ca"
+      },
+      {
+        "file_offset": "0x101e",
+        "bytes": "4848",
+        "instruction": "ldr r0, [pc, #0x120]"
+      },
+      {
+        "file_offset": "0x1020",
+        "bytes": "fff7c4f8",
+        "instruction": "bl #0x1ac"
+      }
+    ],
+    "native_refresh_calls_before_enter_event": 2,
+    "native_targets": {
+      "binding": "0x15de690d",
+      "rows": "0x15de6ff9"
+    }
+  },
+  "core_callback_entry_files": {
+    "before_set_root": "0x2d88",
+    "before_enter": "0x277c",
+    "after_refresh": "0x3210"
+  },
+  "unknowns": [
+    "Callbacks actually invoked per user action; physical touch/key differences",
+    "Process maps byte length and read latency in either firmware",
+    "Native text rasterization and event scheduling wall time",
+    "Whether ShutterSound hooks were active during the slow-menu report",
+    "Whether errors or pending reloads changed the nominal fast path"
+  ]
+}

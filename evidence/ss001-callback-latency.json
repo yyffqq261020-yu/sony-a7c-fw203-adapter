@@ -1,0 +1,299 @@
+{
+  "event_hook_installer_counts": [
+    {
+      "case": "original-fw200",
+      "plt_unresolved": false,
+      "attempt": 1,
+      "instructions_including_return_boundary": 45,
+      "return": "0x0",
+      "external_api_calls": 0
+    },
+    {
+      "case": "original-fw200",
+      "plt_unresolved": false,
+      "attempt": 2,
+      "instructions_including_return_boundary": 8,
+      "return": "0x0",
+      "external_api_calls": 0
+    },
+    {
+      "case": "original-fw200",
+      "plt_unresolved": true,
+      "attempt": 1,
+      "instructions_including_return_boundary": 47,
+      "return": "0x0",
+      "external_api_calls": 0
+    },
+    {
+      "case": "original-fw200",
+      "plt_unresolved": true,
+      "attempt": 2,
+      "instructions_including_return_boundary": 8,
+      "return": "0x0",
+      "external_api_calls": 0
+    },
+    {
+      "case": "ported-fw203-broken",
+      "plt_unresolved": false,
+      "attempt": 1,
+      "instructions_including_return_boundary": 18,
+      "return": "0xffffffff",
+      "external_api_calls": 0
+    },
+    {
+      "case": "ported-fw203-broken",
+      "plt_unresolved": false,
+      "attempt": 2,
+      "instructions_including_return_boundary": 18,
+      "return": "0xffffffff",
+      "external_api_calls": 0
+    },
+    {
+      "case": "ported-fw203-broken",
+      "plt_unresolved": true,
+      "attempt": 1,
+      "instructions_including_return_boundary": 18,
+      "return": "0xffffffff",
+      "external_api_calls": 0
+    },
+    {
+      "case": "ported-fw203-broken",
+      "plt_unresolved": true,
+      "attempt": 2,
+      "instructions_including_return_boundary": 18,
+      "return": "0xffffffff",
+      "external_api_calls": 0
+    },
+    {
+      "case": "fourteen-site-candidate",
+      "plt_unresolved": false,
+      "attempt": 1,
+      "instructions_including_return_boundary": 45,
+      "return": "0x0",
+      "external_api_calls": 0
+    },
+    {
+      "case": "fourteen-site-candidate",
+      "plt_unresolved": false,
+      "attempt": 2,
+      "instructions_including_return_boundary": 8,
+      "return": "0x0",
+      "external_api_calls": 0
+    },
+    {
+      "case": "fourteen-site-candidate",
+      "plt_unresolved": true,
+      "attempt": 1,
+      "instructions_including_return_boundary": 47,
+      "return": "0x0",
+      "external_api_calls": 0
+    },
+    {
+      "case": "fourteen-site-candidate",
+      "plt_unresolved": true,
+      "attempt": 2,
+      "instructions_including_return_boundary": 8,
+      "return": "0x0",
+      "external_api_calls": 0
+    }
+  ],
+  "semaphore_wrapper_handoffs": [
+    {
+      "firmware": 200,
+      "cached_original": false,
+      "input_args": [
+        4660,
+        17,
+        2864434397,
+        287454020
+      ],
+      "handoff": {
+        "symbol": "osal_wai_sem_tmo",
+        "address": "0x700000",
+        "args": [
+          4660,
+          17,
+          2864434397,
+          287454020
+        ],
+        "thumb_mode": false
+      },
+      "instruction_count": 24,
+      "arm_plt_trace": [
+        "0x9118",
+        "0x911c",
+        "0x9120"
+      ],
+      "got": {
+        "osal_wai_sem_tmo": "0x151f4",
+        "dlopen": "0x151a0"
+      },
+      "external_function_instructions_executed": 0,
+      "limitations": "Pending-audio flag is zero; target function body and real semaphore timing are not executed.",
+      "case": "original-fw200"
+    },
+    {
+      "firmware": 200,
+      "cached_original": true,
+      "input_args": [
+        4660,
+        17,
+        2864434397,
+        287454020
+      ],
+      "handoff": {
+        "symbol": "osal_wai_sem_tmo",
+        "address": "0x700000",
+        "args": [
+          4660,
+          17,
+          2864434397,
+          287454020
+        ],
+        "thumb_mode": false
+      },
+      "instruction_count": 22,
+      "arm_plt_trace": [],
+      "got": {
+        "osal_wai_sem_tmo": "0x151f4",
+        "dlopen": "0x151a0"
+      },
+      "external_function_instructions_executed": 0,
+      "limitations": "Pending-audio flag is zero; target function body and real semaphore timing are not executed.",
+      "case": "original-fw200"
+    },
+    {
+      "firmware": 203,
+      "cached_original": false,
+      "input_args": [
+        4660,
+        17,
+        2864434397,
+        287454020
+      ],
+      "handoff": {
+        "symbol": "dlopen",
+        "address": "0x710000",
+        "args": [
+          4660,
+          17,
+          2864434397,
+          287454020
+        ],
+        "thumb_mode": false
+      },
+      "instruction_count": 23,
+      "arm_plt_trace": [
+        "0x9118",
+        "0x911c"
+      ],
+      "got": {
+        "osal_wai_sem_tmo": "0x15180",
+        "dlopen": "0x151dc"
+      },
+      "external_function_instructions_executed": 0,
+      "limitations": "Pending-audio flag is zero; target function body and real semaphore timing are not executed.",
+      "case": "ported-fw203-broken"
+    },
+    {
+      "firmware": 203,
+      "cached_original": true,
+      "input_args": [
+        4660,
+        17,
+        2864434397,
+        287454020
+      ],
+      "handoff": {
+        "symbol": "osal_wai_sem_tmo",
+        "address": "0x700000",
+        "args": [
+          4660,
+          17,
+          2864434397,
+          287454020
+        ],
+        "thumb_mode": false
+      },
+      "instruction_count": 22,
+      "arm_plt_trace": [],
+      "got": {
+        "osal_wai_sem_tmo": "0x15180",
+        "dlopen": "0x151dc"
+      },
+      "external_function_instructions_executed": 0,
+      "limitations": "Pending-audio flag is zero; target function body and real semaphore timing are not executed.",
+      "case": "ported-fw203-broken"
+    },
+    {
+      "firmware": 203,
+      "cached_original": false,
+      "input_args": [
+        4660,
+        17,
+        2864434397,
+        287454020
+      ],
+      "handoff": {
+        "symbol": "osal_wai_sem_tmo",
+        "address": "0x700000",
+        "args": [
+          4660,
+          17,
+          2864434397,
+          287454020
+        ],
+        "thumb_mode": false
+      },
+      "instruction_count": 24,
+      "arm_plt_trace": [
+        "0x8fe8",
+        "0x8fec",
+        "0x8ff0"
+      ],
+      "got": {
+        "osal_wai_sem_tmo": "0x15180",
+        "dlopen": "0x151dc"
+      },
+      "external_function_instructions_executed": 0,
+      "limitations": "Pending-audio flag is zero; target function body and real semaphore timing are not executed.",
+      "case": "fourteen-site-candidate"
+    },
+    {
+      "firmware": 203,
+      "cached_original": true,
+      "input_args": [
+        4660,
+        17,
+        2864434397,
+        287454020
+      ],
+      "handoff": {
+        "symbol": "osal_wai_sem_tmo",
+        "address": "0x700000",
+        "args": [
+          4660,
+          17,
+          2864434397,
+          287454020
+        ],
+        "thumb_mode": false
+      },
+      "instruction_count": 22,
+      "arm_plt_trace": [],
+      "got": {
+        "osal_wai_sem_tmo": "0x15180",
+        "dlopen": "0x151dc"
+      },
+      "external_function_instructions_executed": 0,
+      "limitations": "Pending-audio flag is zero; target function body and real semaphore timing are not executed.",
+      "case": "fourteen-site-candidate"
+    }
+  ],
+  "candidate_sha256": "5d1c7eac295e466ef1579fff37f746b9f7e02496a1c033cd2805c94df11d270b",
+  "limitations": [
+    "Instruction counts are deterministic control-flow measurements, not camera timing.",
+    "Pending-audio drain flag is zero in semaphore probes.",
+    "No audio rendering, syscall, complete click, real semaphore wait, real dlopen, or ordinary Mods navigation is executed."
+  ]
+}

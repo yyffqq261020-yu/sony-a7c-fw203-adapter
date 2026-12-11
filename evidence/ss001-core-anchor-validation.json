@@ -1,0 +1,64 @@
+{
+  "scope": "read-only isolated native Thumb instruction regression; no Linux SVC executed",
+  "syscalls_executed": 0,
+  "source_sha256": "049109962d9924f5d03a47ec1dabaa1f97c4fcdf6ff5f4f710e6bba9114fd312",
+  "candidate_sha256": "1ab62b2b6b02bc06589ce7f2561584481beeeff80c1c8b03752f9a7a652c5ea2",
+  "comparisons": [
+    {
+      "original": {
+        "bias": "0x0",
+        "anchor_argument": "0x16384550",
+        "mprotect_page": "0x16384000",
+        "mprotect_length": 4096,
+        "mprotect_protection": 7,
+        "stopped_before_external_call_and_svc": true
+      },
+      "candidate": {
+        "bias": "0x0",
+        "anchor_argument": "0x16385f00",
+        "mprotect_page": "0x16385000",
+        "mprotect_length": 4096,
+        "mprotect_protection": 7,
+        "stopped_before_external_call_and_svc": true
+      }
+    },
+    {
+      "original": {
+        "bias": "0x10000",
+        "anchor_argument": "0x16394550",
+        "mprotect_page": "0x16394000",
+        "mprotect_length": 4096,
+        "mprotect_protection": 7,
+        "stopped_before_external_call_and_svc": true
+      },
+      "candidate": {
+        "bias": "0x10000",
+        "anchor_argument": "0x16395f00",
+        "mprotect_page": "0x16395000",
+        "mprotect_length": 4096,
+        "mprotect_protection": 7,
+        "stopped_before_external_call_and_svc": true
+      }
+    },
+    {
+      "original": {
+        "bias": "0xffff0000",
+        "anchor_argument": "0x16374550",
+        "mprotect_page": "0x16374000",
+        "mprotect_length": 4096,
+        "mprotect_protection": 7,
+        "stopped_before_external_call_and_svc": true
+      },
+      "candidate": {
+        "bias": "0xffff0000",
+        "anchor_argument": "0x16375f00",
+        "mprotect_page": "0x16375000",
+        "mprotect_length": 4096,
+        "mprotect_protection": 7,
+        "stopped_before_external_call_and_svc": true
+      }
+    }
+  ],
+  "conclusion": "Confirmed stale mprotect argument, not a measured cause of menu latency",
+  "runtime_unknown": "New anchor is in writable mapping page-tail padding; actual hardware mapping, ownership and latency remain unobserved."
+}

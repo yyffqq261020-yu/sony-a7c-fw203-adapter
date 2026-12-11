@@ -1,0 +1,1337 @@
+{
+  "high_non_rlc_count": 61,
+  "classified_high_non_rlc_literals": [
+    {
+      "offset": "0x1cc",
+      "value": "0xfffff000",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x190",
+          "instruction": "ldr r3, [pc, #0x38]"
+        }
+      ],
+      "classification": "page-alignment-mask",
+      "evidence": "AND mask 0xfffff000 in mmap alignment helper code+0x18c."
+    },
+    {
+      "offset": "0x25c",
+      "value": "0xff9e358f",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x252",
+          "instruction": "ldr r0, [pc, #8]"
+        }
+      ],
+      "classification": "firmware-relative-literal-fixed-by-candidate",
+      "evidence": "Exact official ELF base/GOT/PLT/dynsym pairing; ss001_candidate_profile.json."
+    },
+    {
+      "offset": "0x408",
+      "value": "0x464c457f",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x3a8",
+          "instruction": "ldr r3, [pc, #0x5c]"
+        }
+      ],
+      "classification": "elf-magic",
+      "evidence": "Compared with the first word of a mapped ELF header, not used as an address."
+    },
+    {
+      "offset": "0x40c",
+      "value": "0x13d04c0",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x3b0",
+          "instruction": "ldr r2, [pc, #0x58]"
+        }
+      ],
+      "classification": "firmware-relative-literal-fixed-by-candidate",
+      "evidence": "Exact official ELF base/GOT/PLT/dynsym pairing; ss001_candidate_profile.json."
+    },
+    {
+      "offset": "0x410",
+      "value": "0x1076b4",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x3c0",
+          "instruction": "ldr r1, [pc, #0x4c]"
+        }
+      ],
+      "classification": "firmware-relative-literal-fixed-by-candidate",
+      "evidence": "Exact official ELF base/GOT/PLT/dynsym pairing; ss001_candidate_profile.json."
+    },
+    {
+      "offset": "0x414",
+      "value": "0x10f50c",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x3c8",
+          "instruction": "ldr r1, [pc, #0x48]"
+        }
+      ],
+      "classification": "firmware-relative-literal-fixed-by-candidate",
+      "evidence": "Exact official ELF base/GOT/PLT/dynsym pairing; ss001_candidate_profile.json."
+    },
+    {
+      "offset": "0x418",
+      "value": "0x89a0bd",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x3d0",
+          "instruction": "ldrhi r3, [pc, #0x44]"
+        }
+      ],
+      "classification": "firmware-relative-literal-fixed-by-candidate",
+      "evidence": "Exact official ELF base/GOT/PLT/dynsym pairing; ss001_candidate_profile.json."
+    },
+    {
+      "offset": "0x57c",
+      "value": "0x3fefffff",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x546",
+          "instruction": "ldr r2, [pc, #0x34]"
+        }
+      ],
+      "classification": "generic-memory-range-limit",
+      "evidence": "code+0x546 compares pointer-minus-0x100000 with 0x3fefffff; pointer validity guard."
+    },
+    {
+      "offset": "0x66c",
+      "value": "0x46534c31",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x584",
+          "instruction": "ldr r3, [pc, #0xe4]"
+        }
+      ],
+      "classification": "loader-status-magic",
+      "evidence": "FSL1 status tag at code+0x58c, same shared ABI as core status_text."
+    },
+    {
+      "offset": "0x778",
+      "value": "0xffffdf84",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x70c",
+          "instruction": "ldr r7, [pc, #0x68]"
+        }
+      ],
+      "classification": "object-loop-negative-bound",
+      "evidence": "-0x207c == -11*0x2f4; descending cleanup of 11 label objects."
+    },
+    {
+      "offset": "0x780",
+      "value": "0xffffe4a8",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x724",
+          "instruction": "ldr r6, [pc, #0x58]"
+        }
+      ],
+      "classification": "object-loop-negative-bound",
+      "evidence": "-0x1b58 == -10*0x2bc; descending cleanup of 10 panel objects."
+    },
+    {
+      "offset": "0xb24",
+      "value": "0x3f8e38e3",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x828",
+          "instruction": "ldr r3, [pc, #0x2f8]"
+        }
+      ],
+      "classification": "ui-float-bits",
+      "evidence": "Values are moved/loaded into VFP scalar registers for UI geometry; not called or dereferenced as addresses."
+    },
+    {
+      "offset": "0xb28",
+      "value": "0x3f666666",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x82e",
+          "instruction": "ldr r3, [pc, #0x2f8]"
+        }
+      ],
+      "classification": "ui-float-bits",
+      "evidence": "Values are moved/loaded into VFP scalar registers for UI geometry; not called or dereferenced as addresses."
+    },
+    {
+      "offset": "0xb30",
+      "value": "0x3fa41a3f",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x86e",
+          "instruction": "ldr r3, [pc, #0x2c0]"
+        }
+      ],
+      "classification": "ui-float-bits",
+      "evidence": "Values are moved/loaded into VFP scalar registers for UI geometry; not called or dereferenced as addresses."
+    },
+    {
+      "offset": "0xb34",
+      "value": "0x3f47ae14",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x874",
+          "instruction": "ldr r3, [pc, #0x2bc]"
+        }
+      ],
+      "classification": "ui-float-bits",
+      "evidence": "Values are moved/loaded into VFP scalar registers for UI geometry; not called or dereferenced as addresses."
+    },
+    {
+      "offset": "0xb38",
+      "value": "0x3fb1c71d",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0xa02",
+          "instruction": "ldr r3, [pc, #0x134]"
+        }
+      ],
+      "classification": "ui-float-bits",
+      "evidence": "Values are moved/loaded into VFP scalar registers for UI geometry; not called or dereferenced as addresses."
+    },
+    {
+      "offset": "0xb3c",
+      "value": "0x3f3851ec",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0xa0a",
+          "instruction": "ldr r3, [pc, #0x130]"
+        }
+      ],
+      "classification": "ui-float-bits",
+      "evidence": "Values are moved/loaded into VFP scalar registers for UI geometry; not called or dereferenced as addresses."
+    },
+    {
+      "offset": "0xb64",
+      "value": "0x3f4ccccd",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x950",
+          "instruction": "ldr.w sl, [pc, #0x210]"
+        }
+      ],
+      "classification": "ui-float-bits",
+      "evidence": "Values are moved/loaded into VFP scalar registers for UI geometry; not called or dereferenced as addresses."
+    },
+    {
+      "offset": "0x11c8",
+      "value": "0x13d0264",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x1136",
+          "instruction": "ldr r3, [pc, #0x90]"
+        }
+      ],
+      "classification": "firmware-relative-literal-fixed-by-candidate",
+      "evidence": "Exact official ELF base/GOT/PLT/dynsym pairing; ss001_candidate_profile.json."
+    },
+    {
+      "offset": "0x11cc",
+      "value": "0x13d0e08",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x113e",
+          "instruction": "ldr r3, [pc, #0x8c]"
+        }
+      ],
+      "classification": "firmware-relative-literal-fixed-by-candidate",
+      "evidence": "Exact official ELF base/GOT/PLT/dynsym pairing; ss001_candidate_profile.json."
+    },
+    {
+      "offset": "0x1244",
+      "value": "0x10602",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x1216",
+          "instruction": "ldr r3, [pc, #0x2c]"
+        }
+      ],
+      "classification": "audio-memory-header-marker",
+      "evidence": "0x10602 compared with mapped audio metadata fields at code+0x1216/+0x2568. Not a function/GOT/PLT address; physical audio-layout compatibility is separate."
+    },
+    {
+      "offset": "0x13e4",
+      "value": "0x431bde83",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x13ca",
+          "instruction": "ldr r0, [pc, #0x18]"
+        }
+      ],
+      "classification": "integer-time-conversion-multiplier",
+      "evidence": "0x431bde83 is used in time-conversion arithmetic at code+0x13ca, not as a pointer."
+    },
+    {
+      "offset": "0x15a4",
+      "value": "0x53533231",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x1468",
+          "instruction": "ldr r2, [pc, #0x138]"
+        }
+      ],
+      "classification": "module-state-magic",
+      "evidence": "SS21 state marker compared with BSS+0x14."
+    },
+    {
+      "offset": "0x15a8",
+      "value": "0x15010041",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x1488",
+          "instruction": "ldr r2, [pc, #0x11c]"
+        },
+        {
+          "pc": "0x14c6",
+          "instruction": "ldr r3, [pc, #0xe0]"
+        }
+      ],
+      "classification": "event-identifier",
+      "evidence": "Compared with Event+4 values by event wrapper; source key constants, not runtime addresses."
+    },
+    {
+      "offset": "0x15ac",
+      "value": "0x150100f1",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x14a0",
+          "instruction": "ldr r2, [pc, #0x108]"
+        }
+      ],
+      "classification": "event-identifier",
+      "evidence": "Compared with Event+4 values by event wrapper; source key constants, not runtime addresses."
+    },
+    {
+      "offset": "0x15b0",
+      "value": "0x15010071",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x14ac",
+          "instruction": "ldr r1, [pc, #0x100]"
+        }
+      ],
+      "classification": "event-identifier",
+      "evidence": "Compared with Event+4 values by event wrapper; source key constants, not runtime addresses."
+    },
+    {
+      "offset": "0x15b4",
+      "value": "0x15010061",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x14ce",
+          "instruction": "ldr r3, [pc, #0xe4]"
+        }
+      ],
+      "classification": "event-identifier",
+      "evidence": "Compared with Event+4 values by event wrapper; source key constants, not runtime addresses."
+    },
+    {
+      "offset": "0x15b8",
+      "value": "0x150100a2",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x14ec",
+          "instruction": "ldr r3, [pc, #0xc8]"
+        }
+      ],
+      "classification": "event-identifier",
+      "evidence": "Compared with Event+4 values by event wrapper; source key constants, not runtime addresses."
+    },
+    {
+      "offset": "0x15bc",
+      "value": "0x15010092",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x1506",
+          "instruction": "ldr r3, [pc, #0xb4]"
+        }
+      ],
+      "classification": "event-identifier",
+      "evidence": "Compared with Event+4 values by event wrapper; source key constants, not runtime addresses."
+    },
+    {
+      "offset": "0x15c0",
+      "value": "0x15010102",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x1524",
+          "instruction": "ldr r3, [pc, #0x98]"
+        },
+        {
+          "pc": "0x1536",
+          "instruction": "ldr r3, [pc, #0x88]"
+        }
+      ],
+      "classification": "event-identifier",
+      "evidence": "Compared with Event+4 values by event wrapper; source key constants, not runtime addresses."
+    },
+    {
+      "offset": "0x15d4",
+      "value": "0x150100f2",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x151c",
+          "instruction": "ldr.w sb, [pc, #0xb4]"
+        }
+      ],
+      "classification": "event-identifier",
+      "evidence": "Compared with Event+4 values by event wrapper; source key constants, not runtime addresses."
+    },
+    {
+      "offset": "0x16cc",
+      "value": "0xffffee0d",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x1606",
+          "instruction": "ldr r1, [pc, #0xc4]"
+        }
+      ],
+      "classification": "module-local-pc-displacement",
+      "evidence": "0x1620 + signed(0xffffee0d) == code+0x42d."
+    },
+    {
+      "offset": "0x1ac4",
+      "value": "0x689cc",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x1946",
+          "instruction": "ldr r2, [pc, #0x17c]"
+        }
+      ],
+      "classification": "fsys-file-length-already-ported",
+      "evidence": "428492 bytes; existing fsys-port-proofs.json and official target library length."
+    },
+    {
+      "offset": "0x1ac8",
+      "value": "0x811c9dc5",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x1962",
+          "instruction": "ldr r5, [pc, #0x164]"
+        }
+      ],
+      "classification": "fnv-offset-basis",
+      "evidence": "0x811c9dc5 FNV-1a seed."
+    },
+    {
+      "offset": "0x1acc",
+      "value": "0x6ad1d18a",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x19ac",
+          "instruction": "ldr r3, [pc, #0x11c]"
+        }
+      ],
+      "classification": "fsys-page-fingerprint-already-ported",
+      "evidence": "0x6ad1d18a target libInfraFsys first-4096-byte FNV; existing FSYS proof."
+    },
+    {
+      "offset": "0x1ad8",
+      "value": "0x1000193",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x1966",
+          "instruction": "ldr.w ip, [pc, #0x170]"
+        }
+      ],
+      "classification": "fnv-prime",
+      "evidence": "0x01000193 FNV-1a prime used by multiplication in hash loops."
+    },
+    {
+      "offset": "0x1e18",
+      "value": "0x464c457f",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x1c1c",
+          "instruction": "ldr r3, [pc, #0x1f8]"
+        }
+      ],
+      "classification": "elf-magic",
+      "evidence": "Compared with the first word of a mapped ELF header, not used as an address."
+    },
+    {
+      "offset": "0x1e1c",
+      "value": "0x13d0268",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x1c3e",
+          "instruction": "ldr r1, [pc, #0x1dc]"
+        }
+      ],
+      "classification": "firmware-relative-literal-fixed-by-candidate",
+      "evidence": "Exact official ELF base/GOT/PLT/dynsym pairing; ss001_candidate_profile.json."
+    },
+    {
+      "offset": "0x1e20",
+      "value": "0x13d0e08",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x1c56",
+          "instruction": "ldr r1, [pc, #0x1c8]"
+        }
+      ],
+      "classification": "firmware-relative-literal-fixed-by-candidate",
+      "evidence": "Exact official ELF base/GOT/PLT/dynsym pairing; ss001_candidate_profile.json."
+    },
+    {
+      "offset": "0x1e24",
+      "value": "0x13d08d4",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x1c5e",
+          "instruction": "ldr r1, [pc, #0x1c4]"
+        }
+      ],
+      "classification": "firmware-relative-literal-fixed-by-candidate",
+      "evidence": "Exact official ELF base/GOT/PLT/dynsym pairing; ss001_candidate_profile.json."
+    },
+    {
+      "offset": "0x1e28",
+      "value": "0x13d08d8",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x1c66",
+          "instruction": "ldr r3, [pc, #0x1c0]"
+        }
+      ],
+      "classification": "firmware-relative-literal-fixed-by-candidate",
+      "evidence": "Exact official ELF base/GOT/PLT/dynsym pairing; ss001_candidate_profile.json."
+    },
+    {
+      "offset": "0x1e38",
+      "value": "0x13d0264",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x1c2c",
+          "instruction": "ldr.w sl, [pc, #0x208]"
+        }
+      ],
+      "classification": "firmware-relative-literal-fixed-by-candidate",
+      "evidence": "Exact official ELF base/GOT/PLT/dynsym pairing; ss001_candidate_profile.json."
+    },
+    {
+      "offset": "0x1e3c",
+      "value": "0x13d0e04",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x1c48",
+          "instruction": "ldr.w r8, [pc, #0x1f0]"
+        }
+      ],
+      "classification": "firmware-relative-literal-fixed-by-candidate",
+      "evidence": "Exact official ELF base/GOT/PLT/dynsym pairing; ss001_candidate_profile.json."
+    },
+    {
+      "offset": "0x1e94",
+      "value": "0xffffe67b",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x1da8",
+          "instruction": "ldr.w fp, [pc, #0xe8]"
+        }
+      ],
+      "classification": "module-local-pc-displacement",
+      "evidence": "0x1db2 + signed(0xffffe67b) == code+0x42d."
+    },
+    {
+      "offset": "0x1ea0",
+      "value": "0xfffffae3",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x1dd4",
+          "instruction": "ldr r3, [pc, #0xc8]"
+        }
+      ],
+      "classification": "module-local-pc-displacement",
+      "evidence": "0x1dde + signed(0xfffffae3) == code+0x18c1."
+    },
+    {
+      "offset": "0x2500",
+      "value": "0x101002",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x2316",
+          "instruction": "ldr r1, [pc, #0x1e8]"
+        }
+      ],
+      "classification": "linux-open-flags",
+      "evidence": "0x101002 passed as r1 to SVC open('/dev/mem'): O_RDWR | O_SYNC."
+    },
+    {
+      "offset": "0x2504",
+      "value": "0x43525353",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x2418",
+          "instruction": "ldr r2, [pc, #0xe8]"
+        }
+      ],
+      "classification": "audio-cache-header-magic",
+      "evidence": "SSRC magic compared/written in cache metadata and FNV validation, not an address."
+    },
+    {
+      "offset": "0x2508",
+      "value": "0x1000193",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x242e",
+          "instruction": "ldr r0, [pc, #0xd8]"
+        }
+      ],
+      "classification": "fnv-prime",
+      "evidence": "0x01000193 FNV-1a prime used by multiplication in hash loops."
+    },
+    {
+      "offset": "0x277c",
+      "value": "0x10602",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x2568",
+          "instruction": "ldr r3, [pc, #0x210]"
+        }
+      ],
+      "classification": "audio-memory-header-marker",
+      "evidence": "0x10602 compared with mapped audio metadata fields at code+0x1216/+0x2568. Not a function/GOT/PLT address; physical audio-layout compatibility is separate."
+    },
+    {
+      "offset": "0x2780",
+      "value": "0x427ffe0",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x2602",
+          "instruction": "ldr r2, [pc, #0x17c]"
+        }
+      ],
+      "classification": "physical-audio-memory-bound",
+      "evidence": "0x0427ffe0 bounds /dev/mem audio-region scanning. This is a physical data address, not an old library RVA; hardware compatibility is not proved by classification."
+    },
+    {
+      "offset": "0x2784",
+      "value": "0x43525353",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x2642",
+          "instruction": "ldr r3, [pc, #0x140]"
+        }
+      ],
+      "classification": "audio-cache-header-magic",
+      "evidence": "SSRC magic compared/written in cache metadata and FNV validation, not an address."
+    },
+    {
+      "offset": "0x2788",
+      "value": "0x1000193",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x2650",
+          "instruction": "ldr r0, [pc, #0x134]"
+        }
+      ],
+      "classification": "fnv-prime",
+      "evidence": "0x01000193 FNV-1a prime used by multiplication in hash loops."
+    },
+    {
+      "offset": "0x278c",
+      "value": "0x811c9dc5",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x2656",
+          "instruction": "ldr r3, [pc, #0x134]"
+        }
+      ],
+      "classification": "fnv-offset-basis",
+      "evidence": "0x811c9dc5 FNV-1a seed."
+    },
+    {
+      "offset": "0x2b38",
+      "value": "0x53533231",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x28fe",
+          "instruction": "ldr r3, [pc, #0x238]"
+        }
+      ],
+      "classification": "module-state-magic",
+      "evidence": "SS21 state marker compared with BSS+0x14."
+    },
+    {
+      "offset": "0x2e50",
+      "value": "0x53533231",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x2b7e",
+          "instruction": "ldr r2, [pc, #0x2d0]"
+        }
+      ],
+      "classification": "module-state-magic",
+      "evidence": "SS21 state marker compared with BSS+0x14."
+    },
+    {
+      "offset": "0x2e54",
+      "value": "0x14ea8",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x2c08",
+          "instruction": "ldr r1, [pc, #0x248]"
+        }
+      ],
+      "classification": "bss-clear-length",
+      "evidence": "0x14ea8 byte count passed to internal memzero; fits declared 0x18000 BSS."
+    },
+    {
+      "offset": "0x2e70",
+      "value": "0x207a00f",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x2d28",
+          "instruction": "ldr r3, [pc, #0x144]"
+        }
+      ],
+      "classification": "font-resource-identifier",
+      "evidence": "Font/resource IDs assembled into UI parameters, not code pointers or firmware offsets."
+    },
+    {
+      "offset": "0x2e74",
+      "value": "0x2076002",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x2d2a",
+          "instruction": "ldr r2, [pc, #0x148]"
+        }
+      ],
+      "classification": "font-resource-identifier",
+      "evidence": "Font/resource IDs assembled into UI parameters, not code pointers or firmware offsets."
+    },
+    {
+      "offset": "0x2ebc",
+      "value": "0x2076000",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x2d14",
+          "instruction": "ldr.w sl, [pc, #0x1a4]"
+        }
+      ],
+      "classification": "font-resource-identifier",
+      "evidence": "Font/resource IDs assembled into UI parameters, not code pointers or firmware offsets."
+    },
+    {
+      "offset": "0x2ec4",
+      "value": "0x2066005",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x2d62",
+          "instruction": "ldr.w fp, [pc, #0x160]"
+        }
+      ],
+      "classification": "font-resource-identifier",
+      "evidence": "Font/resource IDs assembled into UI parameters, not code pointers or firmware offsets."
+    },
+    {
+      "offset": "0x2ecc",
+      "value": "0xfffffb0b",
+      "rlc": false,
+      "uses": [
+        {
+          "pc": "0x2de6",
+          "instruction": "ldr r3, [pc, #0xe4]"
+        }
+      ],
+      "classification": "module-local-pc-displacement",
+      "evidence": "0x2dee + signed(0xfffffb0b) == code+0x28f9."
+    }
+  ],
+  "aligned_code_words_examined": 3367,
+  "raw_address_range_hits": [
+    {
+      "code_offset": "0x120",
+      "file_offset": "0x164",
+      "word": "0x62783f0",
+      "classification": "instruction-encoding-coincidence",
+      "instructions": [
+        {
+          "start": 286,
+          "end": 290,
+          "instruction": "pop.w {r4, r5, r6, r7, r8, sb, pc}"
+        },
+        {
+          "start": 290,
+          "end": 292,
+          "instruction": "lsls r7, r4, #0x18"
+        }
+      ]
+    },
+    {
+      "code_offset": "0x1b8",
+      "file_offset": "0x1fc",
+      "word": "0x60eeba6",
+      "classification": "instruction-encoding-coincidence",
+      "instructions": [
+        {
+          "start": 440,
+          "end": 444,
+          "instruction": "subls.w r6, r6, lr"
+        }
+      ]
+    },
+    {
+      "code_offset": "0x258",
+      "file_offset": "0x29c",
+      "word": "0x6317025",
+      "classification": "RLC-covered-address"
+    },
+    {
+      "code_offset": "0x2b0",
+      "file_offset": "0x2f4",
+      "word": "0x6313751",
+      "classification": "RLC-covered-address"
+    },
+    {
+      "code_offset": "0x2b4",
+      "file_offset": "0x2f8",
+      "word": "0x5e646b3",
+      "classification": "RLC-covered-address"
+    },
+    {
+      "code_offset": "0x2e0",
+      "file_offset": "0x324",
+      "word": "0x5e641a9",
+      "classification": "RLC-covered-address"
+    },
+    {
+      "code_offset": "0x2e4",
+      "file_offset": "0x328",
+      "word": "0x5e64697",
+      "classification": "RLC-covered-address"
+    },
+    {
+      "code_offset": "0x2e8",
+      "file_offset": "0x32c",
+      "word": "0x5e64173",
+      "classification": "RLC-covered-address"
+    },
+    {
+      "code_offset": "0x360",
+      "file_offset": "0x3a4",
+      "word": "0x6313751",
+      "classification": "RLC-covered-address"
+    },
+    {
+      "code_offset": "0x364",
+      "file_offset": "0x3a8",
+      "word": "0x5e16021",
+      "classification": "RLC-covered-address"
+    },
+    {
+      "code_offset": "0x368",
+      "file_offset": "0x3ac",
+      "word": "0x63137a5",
+      "classification": "RLC-covered-address"
+    },
+    {
+      "code_offset": "0x36c",
+      "file_offset": "0x3b0",
+      "word": "0x6313789",
+      "classification": "RLC-covered-address"
+    },
+    {
+      "code_offset": "0x390",
+      "file_offset": "0x3d4",
+      "word": "0x6318d49",
+      "classification": "RLC-covered-address"
+    },
+    {
+      "code_offset": "0x394",
+      "file_offset": "0x3d8",
+      "word": "0x6318d67",
+      "classification": "RLC-covered-address"
+    },
+    {
+      "code_offset": "0x40c",
+      "file_offset": "0x450",
+      "word": "0x13d04c0",
+      "classification": "firmware-relative-literal-fixed-by-candidate",
+      "evidence": "Exact official ELF base/GOT/PLT/dynsym pairing; ss001_candidate_profile.json."
+    },
+    {
+      "code_offset": "0x410",
+      "file_offset": "0x454",
+      "word": "0x1076b4",
+      "classification": "firmware-relative-literal-fixed-by-candidate",
+      "evidence": "Exact official ELF base/GOT/PLT/dynsym pairing; ss001_candidate_profile.json."
+    },
+    {
+      "code_offset": "0x414",
+      "file_offset": "0x458",
+      "word": "0x10f50c",
+      "classification": "firmware-relative-literal-fixed-by-candidate",
+      "evidence": "Exact official ELF base/GOT/PLT/dynsym pairing; ss001_candidate_profile.json."
+    },
+    {
+      "code_offset": "0x770",
+      "file_offset": "0x7b4",
+      "word": "0x6315423",
+      "classification": "RLC-covered-address"
+    },
+    {
+      "code_offset": "0x774",
+      "file_offset": "0x7b8",
+      "word": "0x632cc49",
+      "classification": "RLC-covered-address"
+    },
+    {
+      "code_offset": "0x77c",
+      "file_offset": "0x7c0",
+      "word": "0x5e641e1",
+      "classification": "RLC-covered-address"
+    },
+    {
+      "code_offset": "0x784",
+      "file_offset": "0x7c8",
+      "word": "0x631385d",
+      "classification": "RLC-covered-address"
+    },
+    {
+      "code_offset": "0x7a0",
+      "file_offset": "0x7e4",
+      "word": "0x5e16411",
+      "classification": "RLC-covered-address"
+    },
+    {
+      "code_offset": "0x974",
+      "file_offset": "0x9b8",
+      "word": "0x13cf108",
+      "classification": "instruction-encoding-coincidence",
+      "instructions": [
+        {
+          "start": 2420,
+          "end": 2424,
+          "instruction": "add.w r1, r8, #0x3c"
+        }
+      ]
+    },
+    {
+      "code_offset": "0xa80",
+      "file_offset": "0xac4",
+      "word": "0x610f103",
+      "classification": "instruction-encoding-coincidence",
+      "instructions": [
+        {
+          "start": 2688,
+          "end": 2692,
+          "instruction": "add.w r6, r3, #0x10"
+        }
+      ]
+    },
+    {
+      "code_offset": "0xb2c",
+      "file_offset": "0xb70",
+      "word": "0x5e1556f",
+      "classification": "RLC-covered-address"
+    },
+    {
+      "code_offset": "0xfac",
+      "file_offset": "0xff0",
+      "word": "0x6e3d0d4",
+      "classification": "instruction-encoding-coincidence",
+      "instructions": [
+        {
+          "start": 4012,
+          "end": 4014,
+          "instruction": "beq #0xf58"
+        },
+        {
+          "start": 4014,
+          "end": 4016,
+          "instruction": "lsls r3, r4, #0x1b"
+        }
+      ]
+    },
+    {
+      "code_offset": "0x11c8",
+      "file_offset": "0x120c",
+      "word": "0x13d0264",
+      "classification": "firmware-relative-literal-fixed-by-candidate",
+      "evidence": "Exact official ELF base/GOT/PLT/dynsym pairing; ss001_candidate_profile.json."
+    },
+    {
+      "code_offset": "0x11cc",
+      "file_offset": "0x1210",
+      "word": "0x13d0e08",
+      "classification": "firmware-relative-literal-fixed-by-candidate",
+      "evidence": "Exact official ELF base/GOT/PLT/dynsym pairing; ss001_candidate_profile.json."
+    },
+    {
+      "code_offset": "0x1448",
+      "file_offset": "0x148c",
+      "word": "0x6315423",
+      "classification": "RLC-covered-address"
+    },
+    {
+      "code_offset": "0x144c",
+      "file_offset": "0x1490",
+      "word": "0x6327629",
+      "classification": "RLC-covered-address"
+    },
+    {
+      "code_offset": "0x1a98",
+      "file_offset": "0x1adc",
+      "word": "0x601f046",
+      "classification": "instruction-encoding-coincidence",
+      "instructions": [
+        {
+          "start": 6808,
+          "end": 6812,
+          "instruction": "orr r6, r6, #1"
+        }
+      ]
+    },
+    {
+      "code_offset": "0x1e1c",
+      "file_offset": "0x1e60",
+      "word": "0x13d0268",
+      "classification": "firmware-relative-literal-fixed-by-candidate",
+      "evidence": "Exact official ELF base/GOT/PLT/dynsym pairing; ss001_candidate_profile.json."
+    },
+    {
+      "code_offset": "0x1e20",
+      "file_offset": "0x1e64",
+      "word": "0x13d0e08",
+      "classification": "firmware-relative-literal-fixed-by-candidate",
+      "evidence": "Exact official ELF base/GOT/PLT/dynsym pairing; ss001_candidate_profile.json."
+    },
+    {
+      "code_offset": "0x1e24",
+      "file_offset": "0x1e68",
+      "word": "0x13d08d4",
+      "classification": "firmware-relative-literal-fixed-by-candidate",
+      "evidence": "Exact official ELF base/GOT/PLT/dynsym pairing; ss001_candidate_profile.json."
+    },
+    {
+      "code_offset": "0x1e28",
+      "file_offset": "0x1e6c",
+      "word": "0x13d08d8",
+      "classification": "firmware-relative-literal-fixed-by-candidate",
+      "evidence": "Exact official ELF base/GOT/PLT/dynsym pairing; ss001_candidate_profile.json."
+    },
+    {
+      "code_offset": "0x1e38",
+      "file_offset": "0x1e7c",
+      "word": "0x13d0264",
+      "classification": "firmware-relative-literal-fixed-by-candidate",
+      "evidence": "Exact official ELF base/GOT/PLT/dynsym pairing; ss001_candidate_profile.json."
+    },
+    {
+      "code_offset": "0x1e3c",
+      "file_offset": "0x1e80",
+      "word": "0x13d0e04",
+      "classification": "firmware-relative-literal-fixed-by-candidate",
+      "evidence": "Exact official ELF base/GOT/PLT/dynsym pairing; ss001_candidate_profile.json."
+    },
+    {
+      "code_offset": "0x2548",
+      "file_offset": "0x258c",
+      "word": "0x60cf100",
+      "classification": "instruction-encoding-coincidence",
+      "instructions": [
+        {
+          "start": 9544,
+          "end": 9548,
+          "instruction": "add.w r6, r0, #0xc"
+        }
+      ]
+    },
+    {
+      "code_offset": "0x2608",
+      "file_offset": "0x264c",
+      "word": "0x604f106",
+      "classification": "instruction-encoding-coincidence",
+      "instructions": [
+        {
+          "start": 9736,
+          "end": 9740,
+          "instruction": "add.w r6, r6, #4"
+        }
+      ]
+    },
+    {
+      "code_offset": "0x2934",
+      "file_offset": "0x2978",
+      "word": "0x10e9c4",
+      "classification": "instruction-encoding-coincidence",
+      "instructions": [
+        {
+          "start": 10548,
+          "end": 10552,
+          "instruction": "strd r0, r0, [r4, #0x40]"
+        }
+      ]
+    },
+    {
+      "code_offset": "0x2b3c",
+      "file_offset": "0x2b80",
+      "word": "0x6327629",
+      "classification": "RLC-covered-address"
+    },
+    {
+      "code_offset": "0x2b40",
+      "file_offset": "0x2b84",
+      "word": "0x6315423",
+      "classification": "RLC-covered-address"
+    },
+    {
+      "code_offset": "0x2b44",
+      "file_offset": "0x2b88",
+      "word": "0x631730d",
+      "classification": "RLC-covered-address"
+    },
+    {
+      "code_offset": "0x2b48",
+      "file_offset": "0x2b8c",
+      "word": "0x6317339",
+      "classification": "RLC-covered-address"
+    },
+    {
+      "code_offset": "0x2e58",
+      "file_offset": "0x2e9c",
+      "word": "0x6317025",
+      "classification": "RLC-covered-address"
+    },
+    {
+      "code_offset": "0x2e5c",
+      "file_offset": "0x2ea0",
+      "word": "0x633cbfd",
+      "classification": "RLC-covered-address"
+    },
+    {
+      "code_offset": "0x2e60",
+      "file_offset": "0x2ea4",
+      "word": "0x631723d",
+      "classification": "RLC-covered-address"
+    },
+    {
+      "code_offset": "0x2e64",
+      "file_offset": "0x2ea8",
+      "word": "0x631544d",
+      "classification": "RLC-covered-address"
+    },
+    {
+      "code_offset": "0x2e68",
+      "file_offset": "0x2eac",
+      "word": "0x5e64271",
+      "classification": "RLC-covered-address"
+    },
+    {
+      "code_offset": "0x2e6c",
+      "file_offset": "0x2eb0",
+      "word": "0x5e159e1",
+      "classification": "RLC-covered-address"
+    },
+    {
+      "code_offset": "0x2e78",
+      "file_offset": "0x2ebc",
+      "word": "0x5e155dd",
+      "classification": "RLC-covered-address"
+    },
+    {
+      "code_offset": "0x2e7c",
+      "file_offset": "0x2ec0",
+      "word": "0x5e1572b",
+      "classification": "RLC-covered-address"
+    },
+    {
+      "code_offset": "0x2e80",
+      "file_offset": "0x2ec4",
+      "word": "0x6313801",
+      "classification": "RLC-covered-address"
+    },
+    {
+      "code_offset": "0x2e84",
+      "file_offset": "0x2ec8",
+      "word": "0x63138a1",
+      "classification": "RLC-covered-address"
+    },
+    {
+      "code_offset": "0x2e88",
+      "file_offset": "0x2ecc",
+      "word": "0x632c8eb",
+      "classification": "RLC-covered-address"
+    },
+    {
+      "code_offset": "0x2e8c",
+      "file_offset": "0x2ed0",
+      "word": "0x632cc49",
+      "classification": "RLC-covered-address"
+    },
+    {
+      "code_offset": "0x2eac",
+      "file_offset": "0x2ef0",
+      "word": "0x6315423",
+      "classification": "RLC-covered-address"
+    },
+    {
+      "code_offset": "0x2ec0",
+      "file_offset": "0x2f04",
+      "word": "0x5e1564f",
+      "classification": "RLC-covered-address"
+    }
+  ],
+  "unclassified_raw_address_range_hits": [],
+  "movw_movt_count": 15,
+  "classified_movw_movt": [
+    {
+      "pc": "0x91a",
+      "instruction": "movw r1, #0x19d",
+      "immediate": 413,
+      "purpose": "UI widget/resource scalar identifier 0x19d, passed as r1 to internal UI builder."
+    },
+    {
+      "pc": "0x12a6",
+      "instruction": "movw r1, #0x441",
+      "immediate": 1089,
+      "purpose": "open flags 0x441: write/create/append diagnostic log."
+    },
+    {
+      "pc": "0x2086",
+      "instruction": "movw r3, #0x101",
+      "immediate": 257,
+      "purpose": "Fsys scanning API argument flags 0x101, not used as a target address."
+    },
+    {
+      "pc": "0x222c",
+      "instruction": "movw r0, #0x4bec",
+      "immediate": 19436,
+      "purpose": "Module-local BSS array offset 0x4bec + index*0x58."
+    },
+    {
+      "pc": "0x266c",
+      "instruction": "movw r1, #0x241",
+      "immediate": 577,
+      "purpose": "open flags 0x241: write/create/truncate cache."
+    },
+    {
+      "pc": "0x13bc",
+      "instruction": "movw r0, #0x107",
+      "immediate": 263,
+      "purpose": "ARM EABI clock_gettime syscall number 0x107 via internal syscall helper."
+    },
+    {
+      "pc": "0x16a0",
+      "instruction": "movw r1, #0x241",
+      "immediate": 577,
+      "purpose": "open flags 0x241 in diagnostics/cleanup."
+    },
+    {
+      "pc": "0x17da",
+      "instruction": "movw r1, #0x3410",
+      "immediate": 13328,
+      "purpose": "MWF audio message scalar identifier 0x3410."
+    },
+    {
+      "pc": "0x1824",
+      "instruction": "movw r1, #0x1001",
+      "immediate": 4097,
+      "purpose": "MWF message parameter/tag scalar 0x1001."
+    },
+    {
+      "pc": "0x1832",
+      "instruction": "movw r1, #0x1002",
+      "immediate": 4098,
+      "purpose": "MWF message parameter/tag scalar 0x1002."
+    },
+    {
+      "pc": "0x490",
+      "instruction": "movw r3, #0x200a",
+      "immediate": 8202,
+      "purpose": "Audio/event packet scalar field comparison 0x200a."
+    },
+    {
+      "pc": "0x498",
+      "instruction": "movw r3, #0x1026",
+      "immediate": 4134,
+      "purpose": "Audio/event packet scalar field comparison 0x1026."
+    },
+    {
+      "pc": "0x29e4",
+      "instruction": "movw r3, #0x7fff",
+      "immediate": 32767,
+      "purpose": "Mouse-coordinate int16 sentinel 0x7fff stored on stack."
+    },
+    {
+      "pc": "0x18cc",
+      "instruction": "movw r4, #0x9118",
+      "immediate": 37144,
+      "purpose": "Actual im.elf ARM PLT address; repaired from 0x9118 to 0x8fe8."
+    },
+    {
+      "pc": "0x2cee",
+      "instruction": "movw r3, #0x1b58",
+      "immediate": 7000,
+      "purpose": "UI object initialization loop upper byte count 0x1b58 == 10*0x2bc."
+    }
+  ],
+  "movw_movt_classification": "15 reachable MOVW, no MOVT. Only code+0x18cc constructs an im.elf address; other immediates are scalar IDs, flags, bounds or syscall number. No decoded internal BX PC or immediate BLX ARM target.",
+  "scope": "Complete within the aligned-code-word range scan and the 315-literal selected CFG inventory; dynamic indirect targets, physical audio ABI and unseeded callbacks remain outside proof."
+}

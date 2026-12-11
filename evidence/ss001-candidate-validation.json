@@ -1,0 +1,26 @@
+{
+  "scope": "offline only; no camera, USB, or SD writes",
+  "full_unittest_suite": {
+    "command": "python -m unittest discover -s tests -v",
+    "passed": 77,
+    "skipped": 0
+  },
+  "candidate": {
+    "archive": "A7C-v0.4.0-FW2.03-SS001-Candidate-14site.zip",
+    "archive_bytes": 167986,
+    "archive_sha256": "b985ad1a04a45ef1e611972f6166f0d3aca4178020adbe6b3f54e2e91f12436a",
+    "component_sha256": "5d1c7eac295e466ef1579fff37f746b9f7e02496a1c033cd2805c94df11d270b",
+    "precise_edits": 14,
+    "full_components_verified": 11,
+    "sd_files_verified": 9,
+    "runtime_manifest_entries_verified": 15,
+    "changed_runtime_paths": [
+      "sd_card_files/mods/ShutterSound.mod"
+    ],
+    "camera_verified": false,
+    "hardware_issue_resolved": false
+  },
+  "original_runtime_archive_sha256_unchanged": "7ffa99a954ca8d25c180455e068f9fcb0f5ab8f84a377732d4ddacf1178d988d",
+  "installation_hold": "prepare-sd and install remain blocked before USB/SD access",
+  "menu_latency": "No hardware timing or verified fix; see docs/SYSTEM_AUDIT.md"
+}

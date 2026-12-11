@@ -1,0 +1,17 @@
+test_actual_arm_plt_exposes_wrong_dlopen_fallback_and_corrects_it (test_ss001_callbacks.SS001Callbacks.test_actual_arm_plt_exposes_wrong_dlopen_fallback_and_corrects_it) ... ok
+test_actual_base_helper_exposes_ported_negative_rva_regression (test_ss001_callbacks.SS001Callbacks.test_actual_base_helper_exposes_ported_negative_rva_regression) ... ok
+test_audio_resolver_fourteen_site_candidate_reads_exact_target_slot (test_ss001_callbacks.SS001Callbacks.test_audio_resolver_fourteen_site_candidate_reads_exact_target_slot) ... ok
+test_audio_resolver_records_actual_wrong_slot_reads_before_fourteen_site_fix (test_ss001_callbacks.SS001Callbacks.test_audio_resolver_records_actual_wrong_slot_reads_before_fourteen_site_fix) ... ok
+test_base_only_patch_overwrites_wrong_slot_and_falsely_reports_success (test_ss001_callbacks.SS001Callbacks.test_base_only_patch_overwrites_wrong_slot_and_falsely_reports_success) ... ok
+test_candidate_adds_no_internal_retry_or_delay_to_event_installer (test_ss001_callbacks.SS001Callbacks.test_candidate_adds_no_internal_retry_or_delay_to_event_installer) ... ok
+test_candidate_offsets_are_paired_with_actual_official_elf_metadata (test_ss001_callbacks.SS001Callbacks.test_candidate_offsets_are_paired_with_actual_official_elf_metadata) ... ok
+test_corrected_hook_install_repeat_and_unhook_without_external_calls (test_ss001_callbacks.SS001Callbacks.test_corrected_hook_install_repeat_and_unhook_without_external_calls) ... ok
+test_lifecycle_actual_prefix_distinguishes_incomplete_retry_from_reuse (test_ss001_callbacks.SS001Callbacks.test_lifecycle_actual_prefix_distinguishes_incomplete_retry_from_reuse) ... ok
+test_readable_wrong_base_causes_first_and_second_hook_install_failure (test_ss001_callbacks.SS001Callbacks.test_readable_wrong_base_causes_first_and_second_hook_install_failure) ... ok
+test_resolved_original_skips_fallback_and_preserves_wait_arguments (test_ss001_callbacks.SS001Callbacks.test_resolved_original_skips_fallback_and_preserves_wait_arguments) ... ok
+test_unmapped_wrong_base_fault_is_an_environment_dependency (test_ss001_callbacks.SS001Callbacks.test_unmapped_wrong_base_fault_is_an_environment_dependency) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 1.866s
+
+OK

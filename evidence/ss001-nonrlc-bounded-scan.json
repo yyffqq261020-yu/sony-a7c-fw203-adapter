@@ -1,0 +1,144 @@
+{
+  "scope": "core and three non-ShutterSound module code: aligned u32 exact moved exported symbol RVA/absolute; PC-relative LDR candidates",
+  "limitations": [
+    "Does not cover private functions, field offsets, negative constants, MOVW/MOVT or arithmetic-derived pointers",
+    "An exact numerical match can be data or an instruction; no automatic patching",
+    "A relocated current pointer may equal a different old symbol; requires data-flow review"
+  ],
+  "libraries": {
+    "libObj.so": {
+      "source_sha256": "ac07a5dfb140381bf95813a76794d83437726231a740928e590be8d4ea5dfdbd",
+      "target_sha256": "a05b335ef505cc830d1f7fbead792eca4e77dbdb4e642d2225bd9983201ddfa8"
+    },
+    "viewUnified2.so": {
+      "source_sha256": "1e524d4e97e6f0a1fc45e45dbbabec2f5d1a84d59d27e2d22e76f5fad73e2abe",
+      "target_sha256": "236532d4434ceaf5b575aca284fbdca99c8bb4cf2eea638c3f2064feb3182d77"
+    },
+    "CautionConfig.so": {
+      "source_sha256": "aea39e6682ed11967c364968498c8140dd2a0c4f7b45b3fd90f1fa659ad8bc44",
+      "target_sha256": "4b236bb5f0cf858930a880a039377b13183a62eb9af4b3845914108910b7d841"
+    }
+  },
+  "files": [
+    {
+      "path": "payloads/boot_shell/core.bin",
+      "sha256": "049109962d9924f5d03a47ec1dabaa1f97c4fcdf6ff5f4f710e6bba9114fd312",
+      "hits": [
+        {
+          "file_offset": "0xa68",
+          "value": "0x65b82e9",
+          "form": "absolute",
+          "library": "libObj.so",
+          "matches": [
+            {
+              "symbol": "_ZN12ModelManager9pushEventEP5Event",
+              "target_rva": 9075393
+            }
+          ],
+          "ldr_candidates": [
+            "0xa48"
+          ],
+          "source_value": "0x65b0b11",
+          "correctly_migrated_from_symbols": [
+            {
+              "symbol": "_ZN5EventC1Emhh",
+              "target_rva": 9044713
+            }
+          ],
+          "classification": "already-correct migration; current value coincides with unrelated old symbol"
+        }
+      ],
+      "literal_hits": [
+        {
+          "file_offset": "0xa68",
+          "value": "0x65b82e9",
+          "form": "absolute",
+          "library": "libObj.so",
+          "matches": [
+            {
+              "symbol": "_ZN12ModelManager9pushEventEP5Event",
+              "target_rva": 9075393
+            }
+          ],
+          "ldr_candidates": [
+            "0xa48"
+          ],
+          "source_value": "0x65b0b11",
+          "correctly_migrated_from_symbols": [
+            {
+              "symbol": "_ZN5EventC1Emhh",
+              "target_rva": 9044713
+            }
+          ],
+          "classification": "already-correct migration; current value coincides with unrelated old symbol"
+        }
+      ]
+    },
+    {
+      "path": "sd_card_files/mods/AspectCrop.mod",
+      "sha256": "86f51ed690548096df700a1e296ac82b3cac870056ccff7fc4700c87f04d11ba",
+      "hits": [],
+      "literal_hits": []
+    },
+    {
+      "path": "sd_card_files/mods/LookPicker.mod",
+      "sha256": "50b5210f9f3d10c61a5c071681f0bf4c2013eb8969ac75672804d1a1d886efa3",
+      "hits": [],
+      "literal_hits": []
+    },
+    {
+      "path": "sd_card_files/mods/MenuTouchFull.mod",
+      "sha256": "02dafd3f9c05d4cf32ea72f1261e6a5fc542fbbbcf1b9611cfca1642f23bff19",
+      "hits": [
+        {
+          "file_offset": "0x1e8",
+          "value": "0x65a02e9",
+          "form": "absolute",
+          "library": "libObj.so",
+          "matches": [
+            {
+              "symbol": "_ZN12ModelManager9pushEventEP5Event",
+              "target_rva": 9075393
+            }
+          ],
+          "ldr_candidates": [
+            "0x1ca"
+          ],
+          "source_value": "0x6598b11",
+          "correctly_migrated_from_symbols": [
+            {
+              "symbol": "_ZN5EventC1Emhh",
+              "target_rva": 9044713
+            }
+          ],
+          "classification": "already-correct migration; current value coincides with unrelated old symbol"
+        }
+      ],
+      "literal_hits": [
+        {
+          "file_offset": "0x1e8",
+          "value": "0x65a02e9",
+          "form": "absolute",
+          "library": "libObj.so",
+          "matches": [
+            {
+              "symbol": "_ZN12ModelManager9pushEventEP5Event",
+              "target_rva": 9075393
+            }
+          ],
+          "ldr_candidates": [
+            "0x1ca"
+          ],
+          "source_value": "0x6598b11",
+          "correctly_migrated_from_symbols": [
+            {
+              "symbol": "_ZN5EventC1Emhh",
+              "target_rva": 9044713
+            }
+          ],
+          "classification": "already-correct migration; current value coincides with unrelated old symbol"
+        }
+      ]
+    }
+  ]
+}
