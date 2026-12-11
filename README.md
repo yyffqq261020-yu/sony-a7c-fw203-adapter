@@ -1,10 +1,12 @@
 # Sony A7C Open Plugin v0.4.0 — FW 2.03 移植适配版
 
+> **紧急维护（2026-12-11）：快门音效存在死机 BUG。首次点击菜单无响应，再点一次会死机；测试者取下电池后恢复。不要点击“快门音效”菜单或继续试听。当前整包暂停新安装及写卡，详见 [已知问题](KNOWN_ISSUES.md)。**
+
 本项目移植自 **waisiwei17 主仓库 `sony-a7c-open-plugin v0.4.0`**，目标是一代 Sony α7C（`ILCE-7C`）原厂 FW 2.03，内部版本 `39119_08.2026013101`。适配依据包括 tinthien7918 的 2.03 方案。
 
-**已实机测试：首次安装、回读校验、断电冷启动和 Mods 菜单通过；触控、照片输出、音效及回退也已获实机反馈确认。** 2026-12-11 测试记录与照片见 [实机报告](docs/HARDWARE_TEST.md)。EVF/LCD 切换、滤镜实时预览/导入的逐项结果及长期稳定性待补充；60 项开发离线测试另行记录。
+**已实机测试：首次安装、回读校验、断电冷启动和 Mods 菜单通过；触控、照片输出及回退已获实机反馈确认。**快门音效随后报告死机，现已撤回该项通过结论并暂停整包新安装。**** 2026-12-11 测试记录与照片见 [实机报告](docs/HARDWARE_TEST.md)。EVF/LCD 切换、滤镜实时预览/导入的逐项结果及长期稳定性待补充；60 项开发离线测试另行记录。
 
-想直接安装已适配成品，可复制 [AI 安装指令](docs/AI_INSTALL.md) 给 Codex，按阶段准备、核验并安装。成功经验重点是：**文件准备完整、两种 USB 模式驱动匹配、严格回读校验、真正断电冷启动。**
+可复制 [AI 安装指令](docs/AI_INSTALL.md) 给 Codex，目前只进行离线核验与日志整理，等待修复后再恢复安装。成功经验重点是：**文件准备完整、两种 USB 模式驱动匹配、严格回读校验、真正断电冷启动。**
 
 原项目：[waisiwei17/sony-a7c-open-plugin](https://github.com/waisiwei17/sony-a7c-open-plugin)；2.03 参考：[tinthien7918/sony-a7c-lut-and-menu](https://github.com/tinthien7918/sony-a7c-lut-and-menu)；Jiritsu 连接依据：[dino2048/zv-e10-toolkit](https://github.com/dino2048/zv-e10-toolkit)。固定版本见 [SOURCES.json](SOURCES.json)。
 
@@ -14,12 +16,12 @@
 | --- | --- |
 | 一键适配工具、源码、测试和研究记录 | 包含 |
 | 已完成的 v0.4.0 → FW 2.03 精确适配规则 | 包含，绑定原版文件 SHA-256 |
-| 适配完成的插件运行包 | 包含于 `artifacts/`，已取得本页所列实机验证 |
+| 适配完成的插件运行包 | 保留于 `artifacts/` 供核对；含快门音效已知死机问题，暂停新安装 |
 | Sony 官方 2.03 固件、原版预编译输入 | 不入库 |
 
 因此，本仓库既提供可复用的适配工具，也保存本次已完成的适配方案。它处理原版发布二进制并生成在原厂 2.03 上使用的插件；未从闭源组件源码重新编译，也不生成 Sony 固件。新版本若改变组件，会停止并要求重新研究。
 
-已适配成品：[A7C-v0.4.0-FW2.03-Runtime-Experimental.zip](artifacts/A7C-v0.4.0-FW2.03-Runtime-Experimental.zip)，校验值见 [SHA256SUMS.txt](artifacts/SHA256SUMS.txt)。将成品包解压到本仓库的 `output/v0.4.0-fw203-final/`，再按 [本版安装说明](docs/INSTALLER.md) 从本地验证开始。本次保留经过实测的原 ZIP 字节与哈希；包内“未实机测试”是首次打包时的历史文字，当前状态以 [实机报告](docs/HARDWARE_TEST.md) 为准。
+已适配成品：[A7C-v0.4.0-FW2.03-Runtime-Experimental.zip](artifacts/A7C-v0.4.0-FW2.03-Runtime-Experimental.zip)，校验值见 [SHA256SUMS.txt](artifacts/SHA256SUMS.txt)。将成品包解压到本仓库的 `output/v0.4.0-fw203-final/`，可按 [本版安装说明](docs/INSTALLER.md) 做离线验证，当前不要写卡或安装。本次保留经过实测的原 ZIP 字节与哈希；包内“未实机测试”是首次打包时的历史文字，当前状态以 [实机报告](docs/HARDWARE_TEST.md) 为准。
 
 ## 实机预览
 
