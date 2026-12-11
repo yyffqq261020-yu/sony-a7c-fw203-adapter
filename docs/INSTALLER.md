@@ -1,5 +1,7 @@
 # FW 2.03 安装说明
 
+> **紧急维护（2026-12-11）：快门音效存在死机 BUG。首次点击菜单无响应，再点一次会死机；测试者取下电池后恢复。不要点击“快门音效”菜单或继续试听。当前整包暂停新安装及写卡，详见 [已知问题](../KNOWN_ISSUES.md)。**
+
 `install_fw203.py` 使用 `fw203_transport.py` 的 Jiritsu 连接层。默认只验证本地包，不接触 USB。本版已获得实机安装、回读、断电冷启动和功能反馈；具体范围见 [实机记录](HARDWARE_TEST.md)。每台相机仍需完成自身的校验和验收。
 
 **已有实机测试记录。** 本项目为 waisiwei17 主仓库 v0.4.0 的 2.03 移植，感谢原作者与提供 2.03 参考的 tinthien7918。原版教程见 [v0.4.0 手动指南](https://github.com/waisiwei17/sony-a7c-open-plugin/blob/v0.4.0/docs/MANUAL_INSTALL.md) 和 [使用/升级说明](https://github.com/waisiwei17/sony-a7c-open-plugin/blob/v0.4.0/docs/UPGRADE_AND_FAQ.md)。原教程针对 FW 2.00，本页补充本移植版的 2.03 操作差异。
@@ -8,7 +10,7 @@
 
 希望用 Codex 协助时，可复制 [AI 安装指令](AI_INSTALL.md)。经实测 ZIP 保持原哈希不变，包内旧状态说明以在线实机记录为准。
 
-以下命令均在仓库根目录执行。先准备本地输入并建立 USB 虚拟环境：
+**下方写卡/安装命令保留作历史流程参考，目前被维护暂停拦截，不要执行或绕过。** 以下命令均在仓库根目录执行。先准备本地输入并建立 USB 虚拟环境：
 
 ```powershell
 python tools/prepare_inputs.py --download
