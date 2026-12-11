@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "research_only": true,
+  "deployment_blocked": true,
+  "issue": "SS-001",
+  "files": [
+    {
+      "path": "sd_card_files/mods/ShutterSound.mod",
+      "sha256_before": "c45174b9f1d79602f6c7d8d40cb785919ee00033259ff53e5c166dd5db2b49a8",
+      "sha256_after": "5d1c7eac295e466ef1579fff37f746b9f7e02496a1c033cd2805c94df11d270b",
+      "edits": [
+        {
+          "offset": 672,
+          "before": "8f359eff",
+          "after": "db8f9eff",
+          "reason": "The relocated WidgetSystem anchor must subtract its target RVA, not its FW2.00 RVA."
+        },
+        {
+          "offset": 1104,
+          "before": "c0043d01",
+          "after": "bc423d01",
+          "reason": "Exact EventManager::push R_ARM_JUMP_SLOT."
+        },
+        {
+          "offset": 1108,
+          "before": "b4761000",
+          "after": "0c7e1000",
+          "reason": "Actual libObj .plt lower bound."
+        },
+        {
+          "offset": 1112,
+          "before": "0cf51000",
+          "after": "0cfd1000",
+          "reason": "Actual libObj .plt upper bound."
+        },
+        {
+          "offset": 1116,
+          "before": "bda08900",
+          "after": "95188a00",
+          "reason": "Exact exported EventManager::push Thumb RVA."
+        },
+        {
+          "offset": 6416,
+          "before": "49f21814",
+          "after": "48f6e874",
+          "reason": "MOVW r4,#0x9118 -> #0x8fe8: FW2.03 im.elf osal_wai_sem_tmo ARM PLT; stale entry reaches dlopen GOT."
+        },
+        {
+          "offset": 4620,
+          "before": "64023d01",
+          "after": "5c403d01",
+          "reason": "Audio maps validation lower GOT bound: exact MWF::ObjPin::Send slot."
+        },
+        {
+          "offset": 4624,
+          "before": "080e3d01",
+          "after": "104c3d01",
+          "reason": "Audio maps validation upper bound: exclusive end of semaphore slot."
+        },
+        {
+          "offset": 7776,
+          "before": "68023d01",
+          "after": "60403d01",
+          "reason": "Audio installer: exclusive end of MWF::ObjPin::Send GOT slot."
+        },
+        {
+          "offset": 7780,
+          "before": "080e3d01",
+          "after": "104c3d01",
+          "reason": "Audio installer: exclusive end of semaphore GOT slot."
+        },
+        {
+          "offset": 7784,
+          "before": "d4083d01",
+          "after": "d4463d01",
+          "reason": "Audio resolver: exact dlsym R_ARM_JUMP_SLOT."
+        },
+        {
+          "offset": 7788,
+          "before": "d8083d01",
+          "after": "d8463d01",
+          "reason": "Audio resolver: exclusive end of dlsym GOT slot."
+        },
+        {
+          "offset": 7804,
+          "before": "64023d01",
+          "after": "5c403d01",
+          "reason": "Audio installer: exact MWF::ObjPin::Send R_ARM_JUMP_SLOT."
+        },
+        {
+          "offset": 7808,
+          "before": "040e3d01",
+          "after": "0c4c3d01",
+          "reason": "Audio installer: exact osal_wai_sem_tmo R_ARM_JUMP_SLOT."
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    "Candidate fixes five EventManager/base literals, one im.elf semaphore PLT instruction and eight audio GOT/boundary literals.",
+    "Dynamic audio hooks, pending audio drain and real wait timing remain unverified.",
+    "Full first/second click, widgets, audio and hardware crash are not reproduced.",
+    "SS-001 hold remains in effect; no production profile or output was changed."
+  ]
+}

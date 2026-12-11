@@ -1,0 +1,18 @@
+{
+  "files": [
+    {
+      "path": "payloads/boot_shell/core.bin",
+      "sha256_before": "049109962d9924f5d03a47ec1dabaa1f97c4fcdf6ff5f4f710e6bba9114fd312",
+      "sha256_after": "1ab62b2b6b02bc06589ce7f2561584481beeeff80c1c8b03752f9a7a652c5ea2",
+      "edits": [
+        {
+          "offset": 244,
+          "before": "00f5aa60",
+          "after": "00f5f850",
+          "reason": "core_init derived V1_ANCHOR mprotect argument: 0x16384550 -> 0x16385f00; 3 ADD instructions preserved"
+        }
+      ]
+    }
+  ],
+  "deployment_blocked": true
+}
