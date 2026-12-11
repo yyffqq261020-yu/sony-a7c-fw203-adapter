@@ -1,10 +1,12 @@
-# FW 2.03 候选安装入口
+# FW 2.03 安装说明
 
-`install_fw203.py` 使用 `fw203_transport.py` 的 Jiritsu 连接层。默认只验证本地包，不接触 USB。本次尚未执行相机连接或安装，离线测试不能证明真机功能已通过。
+`install_fw203.py` 使用 `fw203_transport.py` 的 Jiritsu 连接层。默认只验证本地包，不接触 USB。本版已获得实机安装、回读、断电冷启动和功能反馈；具体范围见 [实机记录](HARDWARE_TEST.md)。每台相机仍需完成自身的校验和验收。
 
-**未实机测试，仅模拟通过。** 本项目为 waisiwei17 主仓库 v0.4.0 的 2.03 移植，感谢原作者与提供 2.03 参考的 tinthien7918。原版教程见 [v0.4.0 手动指南](https://github.com/waisiwei17/sony-a7c-open-plugin/blob/v0.4.0/docs/MANUAL_INSTALL.md) 和 [使用/升级说明](https://github.com/waisiwei17/sony-a7c-open-plugin/blob/v0.4.0/docs/UPGRADE_AND_FAQ.md)。原教程针对 FW 2.00，本页补充本移植版的 2.03 操作差异。
+**已有实机测试记录。** 本项目为 waisiwei17 主仓库 v0.4.0 的 2.03 移植，感谢原作者与提供 2.03 参考的 tinthien7918。原版教程见 [v0.4.0 手动指南](https://github.com/waisiwei17/sony-a7c-open-plugin/blob/v0.4.0/docs/MANUAL_INSTALL.md) 和 [使用/升级说明](https://github.com/waisiwei17/sony-a7c-open-plugin/blob/v0.4.0/docs/UPGRADE_AND_FAQ.md)。原教程针对 FW 2.00，本页补充本移植版的 2.03 操作差异。
 
 使用已适配成品时，将 `artifacts/A7C-v0.4.0-FW2.03-Runtime-Experimental.zip` 解压到仓库根目录下的 `output/v0.4.0-fw203-final/`。源码、安装器与依赖仍在本仓库中。
+
+希望用 Codex 协助时，可复制 [AI 安装指令](AI_INSTALL.md)。经实测 ZIP 保持原哈希不变，包内旧状态说明以在线实机记录为准。
 
 以下命令均在仓库根目录执行。先准备本地输入并建立 USB 虚拟环境：
 
@@ -24,7 +26,7 @@ python -m venv .venv
 
 ## 准备 SD 卡
 
-此候选保留 v0.4.0 的引导与 SD 同步逻辑，只修改固件锁和已核对的运行时位置。本工具统一准备并校验 **完整九件**：
+本版保留 v0.4.0 的引导与 SD 同步逻辑，只修改固件锁和已核对的运行时位置。本工具统一准备并校验 **完整九件**：
 
 | 目录 | 文件 |
 | --- | --- |
@@ -44,6 +46,8 @@ python -m venv .venv
 
 `tools/prepare_inputs.py` 会把固定 toolkit 与原版发布包中的 PMCA 源码准备到被忽略的本地目录。USB Python 依赖见 `requirements-usb.txt`。相机操作前需按 [TRANSPORT.md](TRANSPORT.md) 核对实际驱动。本脚本不安装或替换驱动。
 
+成功案例在正常大容量存储 `054C:0D29` 与服务模式 `054C:0336` 均使用 libusb-win32 1.4.0.0。模式切换后会出现另一种身份，只准备正常模式的驱动可能导致超时。先核对 VID/PID/接口和当前驱动；需要变更时由用户手动操作 Zadig，AI 只读复核，不自动点选或替换设备。超时后先停止并保存日志，查明原因后依据授权使用新 session；不要自动重试。
+
 | 模式 | 行为 |
 | --- | --- |
 | `check-only` | 检查双固件版本、内核、`/tmp_bt`、冲突与引导状态 |
@@ -53,13 +57,13 @@ python -m venv .venv
 
 `check-only/status` 的业务读取仍通过需要临时写 `/tmp/jiritsu` 的 Jiritsu 启动流程，不能称为相机端零写入。所有相机操作都在同一个服务 callback 内完成。USB 超时不会自动重试。
 
-先执行连接体检（本次没有运行）：
+先确认两种模式的驱动及连接体检授权，再执行一次体检；每次使用新的会话目录：
 
 ```powershell
 .\.venv\Scripts\python.exe install_fw203.py --mode check-only --session-dir sessions/a7c-check-001
 ```
 
-体检通过后，明确决定安装时使用：
+体检通过且服务正常清理后，按提示关机、断 USB、取电池物理断电。重新连接前核对 SD 九件和备份位置；明确决定安装时使用：
 
 ```powershell
 .\.venv\Scripts\python.exe install_fw203.py --mode install --confirm-install --sd-dir X:\ --session-dir sessions/a7c-install-001
@@ -84,3 +88,9 @@ python -m venv .venv
 ```
 
 测试使用状态化相机 mock，覆盖最后激活、完整备份、中途部分写失败、显式备份回滚、错误固件无业务写、未知文件/第三方行保留、SD 九件/漏件、未知包和 unresolved 拒绝、默认零 USB。连接层有独立的 `test_fw203_transport.py`。
+
+## 完成安装后的实机验收
+
+先检查安装退出码 0、`installed-readback-verified` 与 `preload_active_verified=true`，保存备份和 journal。正常清理会话后关机、断 USB，安全弹出 SD 并插回相机；取电池等待约 30 秒后再开机，确认正常启动与 Mods 页。
+
+依次记录触控、滤镜实时预览/导入、构图遮罩与照片输出、音效、EVF/LCD 及所需回退方式。已有案例的结果不自动代表本机通过；安装日志固定的 `not-performed` 等字段保持原样，人工观察单独写入报告。[实机经验](HARDWARE_TEST.md) 包含两种驱动、超时定位和照片。
