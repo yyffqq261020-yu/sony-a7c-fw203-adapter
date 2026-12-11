@@ -2,7 +2,7 @@
 
 本项目移植自 **waisiwei17 主仓库 `sony-a7c-open-plugin v0.4.0`**，目标是一代 Sony α7C（`ILCE-7C`）原厂 FW 2.03，内部版本 `39119_08.2026013101`。适配依据包括 tinthien7918 的 2.03 方案。
 
-**实验版本，暂未实机测试，仅离线校验、模拟测试通过。** 53 项本地测试包含 ARM 关键片段仿真和安装事务 mock，不能证明真实相机功能已经可用。
+**实验版本，暂未实机测试，仅离线校验、模拟测试通过。** 60 项本地测试包含 ARM 关键片段仿真、安装事务 mock 和依赖准备校验，不能证明真实相机功能已经可用。
 
 原项目：[waisiwei17/sony-a7c-open-plugin](https://github.com/waisiwei17/sony-a7c-open-plugin)；2.03 参考：[tinthien7918/sony-a7c-lut-and-menu](https://github.com/tinthien7918/sony-a7c-lut-and-menu)；Jiritsu 连接依据：[dino2048/zv-e10-toolkit](https://github.com/dino2048/zv-e10-toolkit)。固定版本见 [SOURCES.json](SOURCES.json)。
 
@@ -56,6 +56,8 @@ python tools/prepare_inputs.py --download
 
 该脚本只下载、校验、提取到被 `.gitignore` 排除的目录；不会执行下载文件、安装驱动或连接相机。
 
+上游同名 v0.4.0 ZIP 于 2026-12-11 重新打包，本工具接受已逐文件核验的两份压缩包：`6647d712…66c6aa` 与 `db0f7108…f4ee09`。两包内 79 个文件内容完全一致，详见 [依赖包核验记录](evidence/dependency-archive-validation.json)。未知 ZIP 仍会停止，并输出预期/实收 SHA-256、字节数和可能的 HTML 错误页提示；不要跳过校验。若旧脚本仍只显示 `SHA-256 mismatch`，先更新本仓库再运行准备命令。
+
 连接层使用 Jiritsu；即使业务模式叫 `check-only`，启动连接也会在相机 `/tmp/jiritsu` 暂存 helper，不能视作零写入。安装需要单独执行带 `--confirm-install` 的命令，先备份、逐文件回读，再最后启用引导。默认安装脚本仅验证本地包。
 
 ## 验证与研究
@@ -68,7 +70,7 @@ python -m venv .venv
 
 缺少本地输入时，依赖上游发布包、固定 transport 或原厂固件的测试会明确跳过；跳过不能算作通过。`tools/prepare_inputs.py --download` 可准备发布包与 transport 的本地输入。FSYS 的研究测试另需自行提供原厂 2.00/2.03 解包库。
 
-原工作区完整测试为 53 项；包含真实输入的结构校验、未知版本拦截、备份/安装事务 mock、ARM 关键代码片段仿真。相机冷启动、SD 同步、LUT、裁图、音效、EVF/LCD 及回退仍需机主实测。
+原适配测试 53 项，加上依赖准备校验 7 项，共 60 项；包含真实输入的结构校验、未知版本拦截、备份/安装事务 mock、ARM 关键代码片段仿真，以及新旧依赖包、HTML 错误页、未知哈希与 ZIP 越界拦截。相机冷启动、SD 同步、LUT、裁图、音效、EVF/LCD 及回退仍需机主实测。
 
 - [四插件位置迁移](evidence/smod-fw203-port-report.md)
 - [FSYS 桥接补充](evidence/fsys-fw203-port-report.md)

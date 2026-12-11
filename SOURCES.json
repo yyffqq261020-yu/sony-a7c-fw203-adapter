@@ -3,7 +3,12 @@
     "url": "https://github.com/waisiwei17/sony-a7c-open-plugin",
     "tag": "v0.4.0",
     "commit": "953e7a5a0a4f5737d0cf2e9d2b463e5134f8742c",
-    "license": "PolyForm Noncommercial 1.0.0; see LICENSE and NOTICE"
+    "license": "PolyForm Noncommercial 1.0.0; see LICENSE and NOTICE",
+    "release_archives_sha256": [
+      "6647d712de4dbbe25ed249880e2997b2718224f436d36c4a0907b33a6c66c6aa",
+      "db0f7108f0bef9a3743b6ea0897aa80dff4d24d480f01e8cb5a391721ef4ee09"
+    ],
+    "archive_comparison": "evidence/dependency-archive-validation.json"
   },
   "reference": {
     "url": "https://github.com/tinthien7918/sony-a7c-lut-and-menu",
@@ -20,6 +25,8 @@
     "camera_validation": "NOT PERFORMED",
     "source_only": false,
     "runtime_artifact": "artifacts/A7C-v0.4.0-FW2.03-Runtime-Experimental.zip",
-    "runtime_sha256": "7ffa99a954ca8d25c180455e068f9fcb0f5ab8f84a377732d4ddacf1178d988d"
+    "runtime_sha256": "7ffa99a954ca8d25c180455e068f9fcb0f5ab8f84a377732d4ddacf1178d988d",
+    "latest_local_tests_passed": 60,
+    "fresh_public_dependency_download_test": "passed; no camera access"
   }
 }
