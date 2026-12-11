@@ -11,7 +11,7 @@
     "report": "Tester-supplied REPORT.md; public curated version in docs/HARDWARE_TEST.md",
     "original_report_sha256": "ca98ff0be98c05a4693be62f239dc389f8121a96255b53a2dfba2e49584265df",
     "raw_install_logs_independently_reviewed_here": false,
-    "later_maintainer_confirmation": "触控、照片输出、音效及回退我已经验证了"
+    "later_maintainer_confirmation": "触控、照片输出、音效及回退我已经验证了；随后撤回音效通过结论，报告菜单重复点击死机"
   },
   "reported_installation": {
     "status": "installed-readback-verified",
@@ -27,7 +27,6 @@
   "confirmed_by_maintainer_followup": [
     "touch_control",
     "photo_output",
-    "shutter_sound",
     "reversion"
   ],
   "visible_in_photos": [
@@ -81,6 +80,17 @@
     }
   ],
   "public_report": "docs/HARDWARE_TEST.md",
-  "ai_install_instructions": "docs/AI_INSTALL.md",
-  "raw_report_and_private_machine_paths_published": false
+  "ai_install_instructions": "docs/AI_INSTALL.md (offline-only during SS-001 hold)",
+  "raw_report_and_private_machine_paths_published": false,
+  "known_issues": [
+    {
+      "id": "SS-001",
+      "status": "unfixed",
+      "trigger_reported": "First click on shutter-sound menu has no response; second click freezes camera",
+      "recovery_reported": "Battery removal restores operation",
+      "new_installations_and_sd_preparation": "paused",
+      "earlier_sound_pass_withdrawn": true,
+      "root_cause": "not established"
+    }
+  ]
 }
