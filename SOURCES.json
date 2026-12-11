@@ -26,7 +26,7 @@
     "source_only": false,
     "runtime_artifact": "artifacts/A7C-v0.4.0-FW2.03-Runtime-Experimental.zip",
     "runtime_sha256": "7ffa99a954ca8d25c180455e068f9fcb0f5ab8f84a377732d4ddacf1178d988d",
-    "latest_local_tests_passed": 62,
+    "latest_local_tests_passed": 77,
     "fresh_public_dependency_download_test": "passed; no camera access",
     "hardware_record": "evidence/hardware-test-2026-12-11.json",
     "hardware_report": "docs/HARDWARE_TEST.md",
@@ -34,6 +34,17 @@
     "installation_status": "PAUSED: SS-001",
     "known_issues": "KNOWN_ISSUES.md",
     "ss001_hold_tests_passed": 2,
-    "ss001_fixed": false
+    "ss001_fixed": false,
+    "ss001_candidate": {
+      "artifact": "artifacts/A7C-v0.4.0-FW2.03-SS001-Candidate-14site.zip",
+      "artifact_sha256": "b985ad1a04a45ef1e611972f6166f0d3aca4178020adbe6b3f54e2e91f12436a",
+      "component": "sd_card_files/mods/ShutterSound.mod",
+      "component_sha256": "5d1c7eac295e466ef1579fff37f746b9f7e02496a1c033cd2805c94df11d270b",
+      "address_corrections": 14,
+      "status": "offline candidate; not hardware tested",
+      "test_steps": "docs/SS001_CANDIDATE_TEST.md"
+    },
+    "menu_latency": "Reported for Mods paging/plugin entry; no same-condition hardware timing, root cause or verified performance fix yet",
+    "core_anchor_research": "Confirmed stale init-time mprotect page in core.bin; separate deployment-blocked research profile, not in SS-001 test package"
   }
 }
