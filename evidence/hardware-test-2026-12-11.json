@@ -1,0 +1,86 @@
+{
+  "record_date": "2026-12-11",
+  "model": "ILCE-7C (first generation)",
+  "firmware": "2.03",
+  "internal_version_reported": "39119_08.2026013101",
+  "tested_source_commit": "1763b01a7096409fc2b0c78114a0d73d0cd743c2",
+  "runtime_zip_sha256": "7ffa99a954ca8d25c180455e068f9fcb0f5ab8f84a377732d4ddacf1178d988d",
+  "runtime_zip_bytes": 188185,
+  "runtime_zip_unchanged_in_documentation_update": true,
+  "provenance": {
+    "report": "Tester-supplied REPORT.md; public curated version in docs/HARDWARE_TEST.md",
+    "original_report_sha256": "ca98ff0be98c05a4693be62f239dc389f8121a96255b53a2dfba2e49584265df",
+    "raw_install_logs_independently_reviewed_here": false,
+    "later_maintainer_confirmation": "触控、照片输出、音效及回退我已经验证了"
+  },
+  "reported_installation": {
+    "status": "installed-readback-verified",
+    "preload_active_verified": true,
+    "offline_installer_tests": 11,
+    "offline_transport_tests": 8,
+    "skipped": 0
+  },
+  "confirmed_by_tester_report": [
+    "physical_power_off_cold_boot",
+    "mods_menu"
+  ],
+  "confirmed_by_maintainer_followup": [
+    "touch_control",
+    "photo_output",
+    "shutter_sound",
+    "reversion"
+  ],
+  "visible_in_photos": [
+    "ILCE-7C Ver. 2.03",
+    "Mods menu",
+    "AspectCrop interface",
+    "LookPicker interface"
+  ],
+  "not_established": [
+    "EVF/LCD switching",
+    "long-term stability",
+    "itemized LUT import and realtime preview comparison",
+    "exact reversion method"
+  ],
+  "driver_configuration_reported": {
+    "normal_usb_id": "054C:0D29",
+    "service_usb_id": "054C:0336",
+    "driver": "libusb-win32 1.4.0.0",
+    "ui_operated_manually": true
+  },
+  "photos": [
+    {
+      "path": "docs/images/experience-summary.png",
+      "sha256": "d00658572fd38b86ea994c82f204904c92f6e610d20bdec0f6728e51e07d02ce",
+      "bytes": 155456,
+      "visual_content_modified": false
+    },
+    {
+      "path": "docs/images/mods-menu.jpg",
+      "sha256": "385705cb59f485ce9182bbfc9822a5b9aa3e0ef6889b6c58404a37f49b6c25f9",
+      "bytes": 150769,
+      "visual_content_modified": false
+    },
+    {
+      "path": "docs/images/aspect-crop.jpg",
+      "sha256": "2b0f02e1cf8d86c3ef149144c03956fe9956a889343bb7040897528565fadbeb",
+      "bytes": 151820,
+      "visual_content_modified": false
+    },
+    {
+      "path": "docs/images/look-picker.jpg",
+      "sha256": "a56d7638fba4213cd53eee48d22e217ecfd61ca0a84be1a6d27a11eb12e6888b",
+      "bytes": 148050,
+      "visual_content_modified": false
+    },
+    {
+      "path": "docs/images/fw203-version.jpg",
+      "sha256": "eb9e6b2a0c1c7c08e5277e1ed09c0cbfb629c1eda99c2f68946c5e50c0cc7763",
+      "bytes": 136062,
+      "visual_content_modified": false
+    }
+  ],
+  "public_report": "docs/HARDWARE_TEST.md",
+  "ai_install_instructions": "docs/AI_INSTALL.md",
+  "raw_report_and_private_machine_paths_published": false
+}
