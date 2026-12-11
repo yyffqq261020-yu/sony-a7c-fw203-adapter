@@ -1,0 +1,1806 @@
+{
+  "mappings": {
+    "libObj.so:0x61919d": {
+      "value": 6371153,
+      "reason": "dynsym _ZN2ux6wgtsys6Widget11setLocalPosERKNS_4core7Vector2E",
+      "basis": [
+        {
+          "name": "_ZN2ux6wgtsys6Widget11setLocalPosERKNS_4core7Vector2E",
+          "source_symbol_value": "0x61919d",
+          "source_symbol_size": 14,
+          "target_symbol_value": "0x613751",
+          "target_symbol_size": 14,
+          "intra_symbol_offset": 0,
+          "target_value": "0x613751",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x43643b": {
+      "value": 1459891,
+      "reason": "dynsym _ZN9GEN_Panel7setSizeEff",
+      "basis": [
+        {
+          "name": "_ZN9GEN_Panel7setSizeEff",
+          "source_symbol_value": "0x43643b",
+          "source_symbol_size": 20,
+          "target_symbol_value": "0x1646b3",
+          "target_symbol_size": 20,
+          "intra_symbol_offset": 0,
+          "target_value": "0x1646b3",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x43641f": {
+      "value": 1459863,
+      "reason": "dynsym _ZN9GEN_Panel11setEdgeSizeEff",
+      "basis": [
+        {
+          "name": "_ZN9GEN_Panel11setEdgeSizeEff",
+          "source_symbol_value": "0x43641f",
+          "source_symbol_size": 28,
+          "target_symbol_value": "0x164697",
+          "target_symbol_size": 28,
+          "intra_symbol_offset": 0,
+          "target_value": "0x164697",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x619000": {
+      "value": 6370740,
+      "reason": "compiler anchor: _ZN2ux6wgtsys6Widget11setLocalPosERKNS_4core7Vector2E, _ZN2ux6wgtsys6Widget13setLocalScaleERKNS_4core7Vector2E, _ZN2ux6wgtsys6Widget14setFilterColorERKN6stella6CColorE",
+      "basis": {
+        "kind": "compiler-anchor-plus-retained-immediates",
+        "source_anchor_rva": "0x619000",
+        "target_anchor_rva": "0x6135b4",
+        "symbol_checks": [
+          {
+            "immediate_retained": "0x19d",
+            "symbol": "_ZN2ux6wgtsys6Widget11setLocalPosERKNS_4core7Vector2E",
+            "source_effective_rva": "0x61919d",
+            "target_effective_rva": "0x613751"
+          },
+          {
+            "immediate_retained": "0x1f1",
+            "symbol": "_ZN2ux6wgtsys6Widget13setLocalScaleERKNS_4core7Vector2E",
+            "source_effective_rva": "0x6191f1",
+            "target_effective_rva": "0x6137a5"
+          },
+          {
+            "immediate_retained": "0x1d5",
+            "symbol": "_ZN2ux6wgtsys6Widget14setFilterColorERKN6stella6CColorE",
+            "source_effective_rva": "0x6191d5",
+            "target_effective_rva": "0x613789"
+          }
+        ]
+      }
+    },
+    "libObj.so:0x3e90e9": {
+      "value": 1138721,
+      "reason": "dynsym _ZN9GEN_Label7setSizeEff",
+      "basis": [
+        {
+          "name": "_ZN9GEN_Label7setSizeEff",
+          "source_symbol_value": "0x3e90e9",
+          "source_symbol_size": 72,
+          "target_symbol_value": "0x116021",
+          "target_symbol_size": 72,
+          "intra_symbol_offset": 0,
+          "target_value": "0x116021",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x61e791": {
+      "value": 6393161,
+      "reason": "dynsym _ZNK2ux6wgtsys12WidgetSystem8getLayerERKNS_4core2IDE",
+      "basis": [
+        {
+          "name": "_ZNK2ux6wgtsys12WidgetSystem8getLayerERKNS_4core2IDE",
+          "source_symbol_value": "0x61e791",
+          "source_symbol_size": 30,
+          "target_symbol_value": "0x618d49",
+          "target_symbol_size": 30,
+          "intra_symbol_offset": 0,
+          "target_value": "0x618d49",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x433d6d": {
+      "value": 1449957,
+      "reason": "dynsym _ZN20LayoutableWidgetBase12getDispStateEv",
+      "basis": [
+        {
+          "name": "_ZN20LayoutableWidgetBase12getDispStateEv",
+          "source_symbol_value": "0x433d6d",
+          "source_symbol_size": 10,
+          "target_symbol_value": "0x161fe5",
+          "target_symbol_size": 10,
+          "intra_symbol_offset": 0,
+          "target_value": "0x161fe5",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x433f45": {
+      "value": 1450429,
+      "reason": "dynsym _ZN20LayoutableWidgetBase12setDispStateEb",
+      "basis": [
+        {
+          "name": "_ZN20LayoutableWidgetBase12setDispStateEb",
+          "source_symbol_value": "0x433f45",
+          "source_symbol_size": 48,
+          "target_symbol_value": "0x1621bd",
+          "target_symbol_size": 48,
+          "intra_symbol_offset": 0,
+          "target_value": "0x1621bd",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "viewUnified2.so:0x56250d": {
+      "value": 5658653,
+      "reason": "dynsym _ZN23CmnViewDisplayIfWrapper9getWidgetEj",
+      "basis": [
+        {
+          "name": "_ZN23CmnViewDisplayIfWrapper9getWidgetEj",
+          "source_symbol_value": "0x56250d",
+          "source_symbol_size": 36,
+          "target_symbol_value": "0x56581d",
+          "target_symbol_size": 36,
+          "intra_symbol_offset": 0,
+          "target_value": "0x56581d",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "viewUnified2.so:0x7751ed": {
+      "value": 7833317,
+      "reason": "dynsym _ZN16ACT_IconGridLine4castEPN2ux6wgtsys6WidgetE",
+      "basis": [
+        {
+          "name": "_ZN16ACT_IconGridLine4castEPN2ux6wgtsys6WidgetE",
+          "source_symbol_value": "0x7751ed",
+          "source_symbol_size": 44,
+          "target_symbol_value": "0x7786e5",
+          "target_symbol_size": 44,
+          "intra_symbol_offset": 0,
+          "target_value": "0x7786e5",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x619901": {
+      "value": 6373045,
+      "reason": "dynsym _ZN2ux6wgtsys6Widget17calcWorldClipAreaERfS2_S2_S2_",
+      "basis": [
+        {
+          "name": "_ZN2ux6wgtsys6Widget17calcWorldClipAreaERfS2_S2_S2_",
+          "source_symbol_value": "0x619901",
+          "source_symbol_size": 74,
+          "target_symbol_value": "0x613eb5",
+          "target_symbol_size": 74,
+          "intra_symbol_offset": 0,
+          "target_value": "0x613eb5",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x617d29": {
+      "value": 6365917,
+      "reason": "dynsym _ZN2ux6gfxeng14GraphicsEngine15sys_getInstanceEv",
+      "basis": [
+        {
+          "name": "_ZN2ux6gfxeng14GraphicsEngine15sys_getInstanceEv",
+          "source_symbol_value": "0x617d29",
+          "source_symbol_size": 24,
+          "target_symbol_value": "0x6122dd",
+          "target_symbol_size": 24,
+          "intra_symbol_offset": 0,
+          "target_value": "0x6122dd",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x617d41": {
+      "value": 6365941,
+      "reason": "dynsym _ZNK2ux6gfxeng14GraphicsEngine19getFramebufferWidthEv",
+      "basis": [
+        {
+          "name": "_ZNK2ux6gfxeng14GraphicsEngine19getFramebufferWidthEv",
+          "source_symbol_value": "0x617d41",
+          "source_symbol_size": 12,
+          "target_symbol_value": "0x6122f5",
+          "target_symbol_size": 12,
+          "intra_symbol_offset": 0,
+          "target_value": "0x6122f5",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x617d4d": {
+      "value": 6365953,
+      "reason": "dynsym _ZNK2ux6gfxeng14GraphicsEngine20getFramebufferHeightEv",
+      "basis": [
+        {
+          "name": "_ZNK2ux6gfxeng14GraphicsEngine20getFramebufferHeightEv",
+          "source_symbol_value": "0x617d4d",
+          "source_symbol_size": 12,
+          "target_symbol_value": "0x612301",
+          "target_symbol_size": 12,
+          "intra_symbol_offset": 0,
+          "target_value": "0x612301",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "viewUnified2.so:0x55a385": {
+      "value": 5625493,
+      "reason": "dynsym _ZN12CmnViewFocus11isOutputEvfEv",
+      "basis": [
+        {
+          "name": "_ZN12CmnViewFocus11isOutputEvfEv",
+          "source_symbol_value": "0x55a385",
+          "source_symbol_size": 88,
+          "target_symbol_value": "0x55d695",
+          "target_symbol_size": 88,
+          "intra_symbol_offset": 0,
+          "target_value": "0x55d695",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x61ae6f": {
+      "value": 6378531,
+      "reason": "dynsym _ZN2ux6wgtsys5Layer9setActiveEb",
+      "basis": [
+        {
+          "name": "_ZN2ux6wgtsys5Layer9setActiveEb",
+          "source_symbol_value": "0x61ae6f",
+          "source_symbol_size": 14,
+          "target_symbol_value": "0x615423",
+          "target_symbol_size": 14,
+          "intra_symbol_offset": 0,
+          "target_value": "0x615423",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x3e8637": {
+      "value": 1135983,
+      "reason": "dynsym _ZN9GEN_Label13setTextDirectEPKc",
+      "basis": [
+        {
+          "name": "_ZN9GEN_Label13setTextDirectEPKc",
+          "source_symbol_value": "0x3e8637",
+          "source_symbol_size": 50,
+          "target_symbol_value": "0x11556f",
+          "target_symbol_size": 50,
+          "intra_symbol_offset": 0,
+          "target_value": "0x11556f",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x62d071": {
+      "value": 6452777,
+      "reason": "dynsym _ZN2ux6wgtsys9LayerBase8moveLastEv",
+      "basis": [
+        {
+          "name": "_ZN2ux6wgtsys9LayerBase8moveLastEv",
+          "source_symbol_value": "0x62d071",
+          "source_symbol_size": 24,
+          "target_symbol_value": "0x627629",
+          "target_symbol_size": 24,
+          "intra_symbol_offset": 0,
+          "target_value": "0x627629",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x435ff9": {
+      "value": 1458801,
+      "reason": "dynsym _ZN9GEN_PanelC1Ev",
+      "basis": [
+        {
+          "name": "_ZN9GEN_PanelC1Ev",
+          "source_symbol_value": "0x435ff9",
+          "source_symbol_size": 136,
+          "target_symbol_value": "0x164271",
+          "target_symbol_size": 136,
+          "intra_symbol_offset": 0,
+          "target_value": "0x164271",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x61924d": {
+      "value": 6371329,
+      "reason": "dynsym _ZN2ux6wgtsys6Widget10setLayerIDERKNS_4core2IDE",
+      "basis": [
+        {
+          "name": "_ZN2ux6wgtsys6Widget10setLayerIDERKNS_4core2IDE",
+          "source_symbol_value": "0x61924d",
+          "source_symbol_size": 92,
+          "target_symbol_value": "0x613801",
+          "target_symbol_size": 92,
+          "intra_symbol_offset": 0,
+          "target_value": "0x613801",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x3e8aa9": {
+      "value": 1137121,
+      "reason": "dynsym _ZN9GEN_LabelC1Ev",
+      "basis": [
+        {
+          "name": "_ZN9GEN_LabelC1Ev",
+          "source_symbol_value": "0x3e8aa9",
+          "source_symbol_size": 220,
+          "target_symbol_value": "0x1159e1",
+          "target_symbol_size": 220,
+          "intra_symbol_offset": 0,
+          "target_value": "0x1159e1",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x3e8717": {
+      "value": 1136207,
+      "reason": "dynsym _ZN9GEN_Label7setFontEj",
+      "basis": [
+        {
+          "name": "_ZN9GEN_Label7setFontEj",
+          "source_symbol_value": "0x3e8717",
+          "source_symbol_size": 38,
+          "target_symbol_value": "0x11564f",
+          "target_symbol_size": 38,
+          "intra_symbol_offset": 0,
+          "target_value": "0x11564f",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x3e86a5": {
+      "value": 1136093,
+      "reason": "dynsym _ZN9GEN_Label18setHorizontalAlignEj",
+      "basis": [
+        {
+          "name": "_ZN9GEN_Label18setHorizontalAlignEj",
+          "source_symbol_value": "0x3e86a5",
+          "source_symbol_size": 38,
+          "target_symbol_value": "0x1155dd",
+          "target_symbol_size": 38,
+          "intra_symbol_offset": 0,
+          "target_value": "0x1155dd",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x3e87f3": {
+      "value": 1136427,
+      "reason": "dynsym _ZN9GEN_Label16setVerticalAlignE17WGT_VerticalAlign",
+      "basis": [
+        {
+          "name": "_ZN9GEN_Label16setVerticalAlignE17WGT_VerticalAlign",
+          "source_symbol_value": "0x3e87f3",
+          "source_symbol_size": 120,
+          "target_symbol_value": "0x11572b",
+          "target_symbol_size": 120,
+          "intra_symbol_offset": 0,
+          "target_value": "0x11572b",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "viewUnified2.so:0x4a0d79": {
+      "value": 4866085,
+      "reason": "dynsym _ZN27CmnForUseMultipleViewStatus22getMenuExistenceStatusEv",
+      "basis": [
+        {
+          "name": "_ZN27CmnForUseMultipleViewStatus22getMenuExistenceStatusEv",
+          "source_symbol_value": "0x4a0d79",
+          "source_symbol_size": 28,
+          "target_symbol_value": "0x4a4025",
+          "target_symbol_size": 28,
+          "intra_symbol_offset": 0,
+          "target_value": "0x4a4025",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "viewUnified2.so:0x4a15d1": {
+      "value": 4868221,
+      "reason": "dynsym _ZN27CmnForUseMultipleViewStatus24getFnMenuExistenceStatusEv",
+      "basis": [
+        {
+          "name": "_ZN27CmnForUseMultipleViewStatus24getFnMenuExistenceStatusEv",
+          "source_symbol_value": "0x4a15d1",
+          "source_symbol_size": 28,
+          "target_symbol_value": "0x4a487d",
+          "target_symbol_size": 28,
+          "intra_symbol_offset": 0,
+          "target_value": "0x4a487d",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "viewUnified2.so:0x4a1535": {
+      "value": 4868065,
+      "reason": "dynsym _ZN27CmnForUseMultipleViewStatus20getPbExistenceStatusEv",
+      "basis": [
+        {
+          "name": "_ZN27CmnForUseMultipleViewStatus20getPbExistenceStatusEv",
+          "source_symbol_value": "0x4a1535",
+          "source_symbol_size": 16,
+          "target_symbol_value": "0x4a47e1",
+          "target_symbol_size": 16,
+          "intra_symbol_offset": 0,
+          "target_value": "0x4a47e1",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x61cd85": {
+      "value": 6386489,
+      "reason": "dynsym _ZNK2ux6wgtsys12WidgetSystem13getMouseStateEhh",
+      "basis": [
+        {
+          "name": "_ZNK2ux6wgtsys12WidgetSystem13getMouseStateEhh",
+          "source_symbol_value": "0x61cd85",
+          "source_symbol_size": 48,
+          "target_symbol_value": "0x617339",
+          "target_symbol_size": 48,
+          "intra_symbol_offset": 0,
+          "target_value": "0x617339",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x61cd59": {
+      "value": 6386445,
+      "reason": "dynsym _ZNK2ux6wgtsys12WidgetSystem24getMousePosInFramebufferEhRsS2_",
+      "basis": [
+        {
+          "name": "_ZNK2ux6wgtsys12WidgetSystem24getMousePosInFramebufferEhRsS2_",
+          "source_symbol_value": "0x61cd59",
+          "source_symbol_size": 44,
+          "target_symbol_value": "0x61730d",
+          "target_symbol_size": 44,
+          "intra_symbol_offset": 0,
+          "target_value": "0x61730d",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x632691": {
+      "value": 6474825,
+      "reason": "dynsym _ZN2ux6wgtsys10WidgetBase10setAnimateEb",
+      "basis": [
+        {
+          "name": "_ZN2ux6wgtsys10WidgetBase10setAnimateEb",
+          "source_symbol_value": "0x632691",
+          "source_symbol_size": 80,
+          "target_symbol_value": "0x62cc49",
+          "target_symbol_size": 80,
+          "intra_symbol_offset": 0,
+          "target_value": "0x62cc49",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x3e94d9": {
+      "value": 1139729,
+      "reason": "dynsym _ZN9GEN_LabelD1Ev",
+      "basis": [
+        {
+          "name": "_ZN9GEN_LabelD1Ev",
+          "source_symbol_value": "0x3e94d9",
+          "source_symbol_size": 120,
+          "target_symbol_value": "0x116411",
+          "target_symbol_size": 120,
+          "intra_symbol_offset": 0,
+          "target_value": "0x116411",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x435f69": {
+      "value": 1458657,
+      "reason": "dynsym _ZN9GEN_PanelD1Ev",
+      "basis": [
+        {
+          "name": "_ZN9GEN_PanelD1Ev",
+          "source_symbol_value": "0x435f69",
+          "source_symbol_size": 56,
+          "target_symbol_value": "0x1641e1",
+          "target_symbol_size": 56,
+          "intra_symbol_offset": 0,
+          "target_value": "0x1641e1",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x6192a9": {
+      "value": 6371421,
+      "reason": "dynsym _ZN2ux6wgtsys6WidgetD2Ev",
+      "basis": [
+        {
+          "name": "_ZN2ux6wgtsys6WidgetD2Ev",
+          "source_symbol_value": "0x6192a9",
+          "source_symbol_size": 52,
+          "target_symbol_value": "0x61385d",
+          "target_symbol_size": 52,
+          "intra_symbol_offset": 0,
+          "target_value": "0x61385d",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x61ca71": {
+      "value": 6385701,
+      "reason": "dynsym _ZN2ux6wgtsys12WidgetSystem15sys_getInstanceEv",
+      "basis": [
+        {
+          "name": "_ZN2ux6wgtsys12WidgetSystem15sys_getInstanceEv",
+          "source_symbol_value": "0x61ca71",
+          "source_symbol_size": 24,
+          "target_symbol_value": "0x617025",
+          "target_symbol_size": 24,
+          "intra_symbol_offset": 0,
+          "target_value": "0x617025",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x6192ed": {
+      "value": 6371489,
+      "reason": "dynsym _ZN2ux6wgtsys6WidgetC1Ev",
+      "basis": [
+        {
+          "name": "_ZN2ux6wgtsys6WidgetC1Ev",
+          "source_symbol_value": "0x6192ed",
+          "source_symbol_size": 172,
+          "target_symbol_value": "0x6138a1",
+          "target_symbol_size": 172,
+          "intra_symbol_offset": 0,
+          "target_value": "0x6138a1",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x632333": {
+      "value": 6473963,
+      "reason": "dynsym _ZN2ux6wgtsys10WidgetBase9onAnimateEv",
+      "basis": [
+        {
+          "name": "_ZN2ux6wgtsys10WidgetBase9onAnimateEv",
+          "source_symbol_value": "0x632333",
+          "source_symbol_size": 6,
+          "target_symbol_value": "0x62c8eb",
+          "target_symbol_size": 6,
+          "intra_symbol_offset": 0,
+          "target_value": "0x62c8eb",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x66d49d": {
+      "value": 6540285,
+      "reason": "dynsym _ZN2ux4core2ID5genIDEPKc",
+      "basis": [
+        {
+          "name": "_ZN2ux4core2ID5genIDEPKc",
+          "source_symbol_value": "0x66d49d",
+          "source_symbol_size": 52,
+          "target_symbol_value": "0x63cbfd",
+          "target_symbol_size": 52,
+          "intra_symbol_offset": 0,
+          "target_value": "0x63cbfd",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x61cc89": {
+      "value": 6386237,
+      "reason": "dynsym _ZN2ux6wgtsys12WidgetSystem11createLayerERKNS_4core2IDE",
+      "basis": [
+        {
+          "name": "_ZN2ux6wgtsys12WidgetSystem11createLayerERKNS_4core2IDE",
+          "source_symbol_value": "0x61cc89",
+          "source_symbol_size": 26,
+          "target_symbol_value": "0x61723d",
+          "target_symbol_size": 26,
+          "intra_symbol_offset": 0,
+          "target_value": "0x61723d",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x61ae99": {
+      "value": 6378573,
+      "reason": "dynsym _ZN2ux6wgtsys5Layer8setClearEb",
+      "basis": [
+        {
+          "name": "_ZN2ux6wgtsys5Layer8setClearEb",
+          "source_symbol_value": "0x61ae99",
+          "source_symbol_size": 14,
+          "target_symbol_value": "0x61544d",
+          "target_symbol_size": 14,
+          "intra_symbol_offset": 0,
+          "target_value": "0x61544d",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x3f14a9": {
+      "value": 1172497,
+      "reason": "dynsym _ZN12InputService15pushFilterEventEP5Event",
+      "basis": [
+        {
+          "name": "_ZN12InputService15pushFilterEventEP5Event",
+          "source_symbol_value": "0x3f149d",
+          "source_symbol_size": 124,
+          "target_symbol_value": "0x11e405",
+          "target_symbol_size": 124,
+          "intra_symbol_offset": 12,
+          "target_value": "0x11e411",
+          "type": "STT_FUNC",
+          "basis": "dynsym-name-and-interior-offset"
+        }
+      ]
+    },
+    "libObj.so:0x435f31": {
+      "value": 1458601,
+      "reason": "dynsym _ZN9GEN_Panel14setColorDirectERKN6stella6CColorE",
+      "basis": [
+        {
+          "name": "_ZN9GEN_Panel14setColorDirectERKN6stella6CColorE",
+          "source_symbol_value": "0x435f31",
+          "source_symbol_size": 20,
+          "target_symbol_value": "0x1641a9",
+          "target_symbol_size": 20,
+          "intra_symbol_offset": 0,
+          "target_value": "0x1641a9",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x435efb": {
+      "value": 1458547,
+      "reason": "dynsym _ZN9GEN_Panel18setEdgeColorDirectERKN6stella6CColorE",
+      "basis": [
+        {
+          "name": "_ZN9GEN_Panel18setEdgeColorDirectERKN6stella6CColorE",
+          "source_symbol_value": "0x435efb",
+          "source_symbol_size": 54,
+          "target_symbol_value": "0x164173",
+          "target_symbol_size": 54,
+          "intra_symbol_offset": 0,
+          "target_value": "0x164173",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x6191f1": {
+      "value": 6371237,
+      "reason": "dynsym _ZN2ux6wgtsys6Widget13setLocalScaleERKNS_4core7Vector2E",
+      "basis": [
+        {
+          "name": "_ZN2ux6wgtsys6Widget13setLocalScaleERKNS_4core7Vector2E",
+          "source_symbol_value": "0x6191f1",
+          "source_symbol_size": 14,
+          "target_symbol_value": "0x6137a5",
+          "target_symbol_size": 14,
+          "intra_symbol_offset": 0,
+          "target_value": "0x6137a5",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x6191d5": {
+      "value": 6371209,
+      "reason": "dynsym _ZN2ux6wgtsys6Widget14setFilterColorERKN6stella6CColorE",
+      "basis": [
+        {
+          "name": "_ZN2ux6wgtsys6Widget14setFilterColorERKN6stella6CColorE",
+          "source_symbol_value": "0x6191d5",
+          "source_symbol_size": 14,
+          "target_symbol_value": "0x613789",
+          "target_symbol_size": 14,
+          "intra_symbol_offset": 0,
+          "target_value": "0x613789",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x8b925d": {
+      "value": 9185985,
+      "reason": "dynsym _ZN10InfraInput14GetEventStatusEiiP16_InfraInputEvent",
+      "basis": [
+        {
+          "name": "_ZN10InfraInput14GetEventStatusEiiP16_InfraInputEvent",
+          "source_symbol_value": "0x8b925d",
+          "source_symbol_size": 296,
+          "target_symbol_value": "0x8c2ac1",
+          "target_symbol_size": 296,
+          "intra_symbol_offset": 0,
+          "target_value": "0x8c2ac1",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x8b8afd": {
+      "value": 9184097,
+      "reason": "dynsym _ZN10InfraInput11GetInstanceEv",
+      "basis": [
+        {
+          "name": "_ZN10InfraInput11GetInstanceEv",
+          "source_symbol_value": "0x8b8afd",
+          "source_symbol_size": 184,
+          "target_symbol_value": "0x8c2361",
+          "target_symbol_size": 184,
+          "intra_symbol_offset": 0,
+          "target_value": "0x8c2361",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x89a0c9": {
+      "value": 9050273,
+      "reason": "dynsym _ZN12EventManager4pushEP5Eventb",
+      "basis": [
+        {
+          "name": "_ZN12EventManager4pushEP5Eventb",
+          "source_symbol_value": "0x89a0bd",
+          "source_symbol_size": 180,
+          "target_symbol_value": "0x8a1895",
+          "target_symbol_size": 180,
+          "intra_symbol_offset": 12,
+          "target_value": "0x8a18a1",
+          "type": "STT_FUNC",
+          "basis": "dynsym-name-and-interior-offset"
+        }
+      ]
+    },
+    "libObj.so:0x5f7273": {
+      "value": 6227439,
+      "reason": "dynsym _ZN2ux6wgtlay14WidgetLayouter9getWidgetEjjjRNS0_9ErrorCodeE",
+      "basis": [
+        {
+          "name": "_ZN2ux6wgtlay14WidgetLayouter9getWidgetEjjjRNS0_9ErrorCodeE",
+          "source_symbol_value": "0x5f7273",
+          "source_symbol_size": 40,
+          "target_symbol_value": "0x5f05ef",
+          "target_symbol_size": 40,
+          "intra_symbol_offset": 0,
+          "target_value": "0x5f05ef",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x898b11": {
+      "value": 9044713,
+      "reason": "dynsym _ZN5EventC1Emhh",
+      "basis": [
+        {
+          "name": "_ZN5EventC1Emhh",
+          "source_symbol_value": "0x898b11",
+          "source_symbol_size": 54,
+          "target_symbol_value": "0x8a02e9",
+          "target_symbol_size": 54,
+          "intra_symbol_offset": 0,
+          "target_value": "0x8a02e9",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x89a0bd": {
+      "value": 9050261,
+      "reason": "dynsym _ZN12EventManager4pushEP5Eventb",
+      "basis": [
+        {
+          "name": "_ZN12EventManager4pushEP5Eventb",
+          "source_symbol_value": "0x89a0bd",
+          "source_symbol_size": 180,
+          "target_symbol_value": "0x8a1895",
+          "target_symbol_size": 180,
+          "intra_symbol_offset": 0,
+          "target_value": "0x8a1895",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x40c705": {
+      "value": 1283865,
+      "reason": "dynsym _ZN8ViewBase9getWidgetEj",
+      "basis": [
+        {
+          "name": "_ZN8ViewBase9getWidgetEj",
+          "source_symbol_value": "0x40c705",
+          "source_symbol_size": 72,
+          "target_symbol_value": "0x139719",
+          "target_symbol_size": 72,
+          "intra_symbol_offset": 0,
+          "target_value": "0x139719",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "viewUnified2.so:0x831f61": {
+      "value": 8620097,
+      "reason": "dynsym _Z26Check_PAS_MenuSelectBeltFnPN2ux6wgtsys6WidgetE",
+      "basis": [
+        {
+          "name": "_Z26Check_PAS_MenuSelectBeltFnPN2ux6wgtsys6WidgetE",
+          "source_symbol_value": "0x831f61",
+          "source_symbol_size": 12,
+          "target_symbol_value": "0x838841",
+          "target_symbol_size": 12,
+          "intra_symbol_offset": 0,
+          "target_value": "0x838841",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "viewUnified2.so:0x820c01": {
+      "value": 8549601,
+      "reason": "dynsym _Z19Check_PAS_BtnFnMenuPN2ux6wgtsys6WidgetE",
+      "basis": [
+        {
+          "name": "_Z19Check_PAS_BtnFnMenuPN2ux6wgtsys6WidgetE",
+          "source_symbol_value": "0x820c01",
+          "source_symbol_size": 12,
+          "target_symbol_value": "0x8274e1",
+          "target_symbol_size": 12,
+          "intra_symbol_offset": 0,
+          "target_value": "0x8274e1",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x618dc1": {
+      "value": 6370165,
+      "reason": "dynsym _ZN2ux6wgtsys6Widget5isHitERKNS_4core7Vector2E",
+      "basis": [
+        {
+          "name": "_ZN2ux6wgtsys6Widget5isHitERKNS_4core7Vector2E",
+          "source_symbol_value": "0x618dc1",
+          "source_symbol_size": 218,
+          "target_symbol_value": "0x613375",
+          "target_symbol_size": 218,
+          "intra_symbol_offset": 0,
+          "target_value": "0x613375",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "viewUnified2.so:0x7f9f71": {
+      "value": 8390737,
+      "reason": "dynsym _ZN15PAS_MenuListTab12setPopupNextEv",
+      "basis": [
+        {
+          "name": "_ZN15PAS_MenuListTab12setPopupNextEv",
+          "source_symbol_value": "0x7f9f71",
+          "source_symbol_size": 54,
+          "target_symbol_value": "0x800851",
+          "target_symbol_size": 54,
+          "intra_symbol_offset": 0,
+          "target_value": "0x800851",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "viewUnified2.so:0x7f9f47": {
+      "value": 8390695,
+      "reason": "dynsym _ZN15PAS_MenuListTab12setPopupPrevEv",
+      "basis": [
+        {
+          "name": "_ZN15PAS_MenuListTab12setPopupPrevEv",
+          "source_symbol_value": "0x7f9f47",
+          "source_symbol_size": 42,
+          "target_symbol_value": "0x800827",
+          "target_symbol_size": 42,
+          "intra_symbol_offset": 0,
+          "target_value": "0x800827",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "CautionConfig.so:0xea7fd8": {
+      "value": 15372248,
+      "reason": "dynsym _ZTV18CmnViewSettingNode",
+      "basis": [
+        {
+          "name": "_ZTV18CmnViewSettingNode",
+          "source_symbol_value": "0xea7fd0",
+          "source_symbol_size": 268,
+          "target_symbol_value": "0xea8fd0",
+          "target_symbol_size": 268,
+          "intra_symbol_offset": 8,
+          "target_value": "0xea8fd8",
+          "type": "STT_OBJECT",
+          "basis": "dynsym-name-and-interior-offset"
+        }
+      ]
+    },
+    "CautionConfig.so:0xac7065": {
+      "value": 11302205,
+      "reason": "dynsym _ZN18CmnViewSettingNode20getSRNumSelectedItemERi",
+      "basis": [
+        {
+          "name": "_ZN18CmnViewSettingNode20getSRNumSelectedItemERi",
+          "source_symbol_value": "0xac7065",
+          "source_symbol_size": 36,
+          "target_symbol_value": "0xac753d",
+          "target_symbol_size": 36,
+          "intra_symbol_offset": 0,
+          "target_value": "0xac753d",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "CautionConfig.so:0xac7537": {
+      "value": 11303439,
+      "reason": "dynsym _ZN18CmnViewSettingNode22setItemSelectedBySRNumEi",
+      "basis": [
+        {
+          "name": "_ZN18CmnViewSettingNode22setItemSelectedBySRNumEi",
+          "source_symbol_value": "0xac7537",
+          "source_symbol_size": 34,
+          "target_symbol_value": "0xac7a0f",
+          "target_symbol_size": 34,
+          "intra_symbol_offset": 0,
+          "target_value": "0xac7a0f",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "CautionConfig.so:0xac7001": {
+      "value": 11302105,
+      "reason": "dynsym _ZN18CmnViewSettingNode17getSubItemBySRNumEiPPS_",
+      "basis": [
+        {
+          "name": "_ZN18CmnViewSettingNode17getSubItemBySRNumEiPPS_",
+          "source_symbol_value": "0xac7001",
+          "source_symbol_size": 12,
+          "target_symbol_value": "0xac74d9",
+          "target_symbol_size": 12,
+          "intra_symbol_offset": 0,
+          "target_value": "0xac74d9",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "viewUnified2.so:0x7facdd": {
+      "value": 8394173,
+      "reason": "dynsym _ZN15PAS_MenuListTab15openLevel2PopupEP18CmnViewSettingNode",
+      "basis": [
+        {
+          "name": "_ZN15PAS_MenuListTab15openLevel2PopupEP18CmnViewSettingNode",
+          "source_symbol_value": "0x7facdd",
+          "source_symbol_size": 204,
+          "target_symbol_value": "0x8015bd",
+          "target_symbol_size": 204,
+          "intra_symbol_offset": 0,
+          "target_value": "0x8015bd",
+          "type": "STT_FUNC",
+          "basis": "exact-dynsym-name"
+        }
+      ]
+    },
+    "libObj.so:0x61e7af": {
+      "value": 6393191,
+      "reason": "WidgetSystem::destroyLayer (donor FN_WS_DESTROY_LAYER)",
+      "basis": {
+        "kind": "instruction-prefix-comparison",
+        "source_rva": "0x61e7af",
+        "target_rva": "0x618d67",
+        "requested_bytes": 34,
+        "decoded_bytes": 34,
+        "instruction_count": 14,
+        "changed_direct_branches": [
+          {
+            "offset": "0x1e",
+            "instruction": "b.w",
+            "source_target": "0x10cf84",
+            "target_target": "0x10d748"
+          }
+        ],
+        "scope": "The selected prefix has the same register/memory/arithmetic instructions; direct call targets are recorded separately."
+      }
+    },
+    "libObj.so:0x61b525": {
+      "value": 6380249,
+      "reason": "Layer viewport helper (unique 24-byte native signature; matching 132-byte body)",
+      "basis": {
+        "kind": "instruction-prefix-comparison",
+        "source_rva": "0x61b525",
+        "target_rva": "0x615ad9",
+        "requested_bytes": 132,
+        "decoded_bytes": 132,
+        "instruction_count": 41,
+        "changed_direct_branches": [
+          {
+            "offset": "0x1a",
+            "instruction": "blx",
+            "source_target": "0x10e224",
+            "target_target": "0x10ea00"
+          },
+          {
+            "offset": "0x1e",
+            "instruction": "bl",
+            "source_target": "0x670b6c",
+            "target_target": "0x6402cc"
+          },
+          {
+            "offset": "0x2c",
+            "instruction": "blx",
+            "source_target": "0x10e224",
+            "target_target": "0x10ea00"
+          },
+          {
+            "offset": "0x30",
+            "instruction": "bl",
+            "source_target": "0x670b6c",
+            "target_target": "0x6402cc"
+          }
+        ],
+        "scope": "The selected prefix has the same register/memory/arithmetic instructions; direct call targets are recorded separately.",
+        "unique_native_prefix_file_offsets": [
+          "0x615ad8"
+        ]
+      }
+    },
+    "libObj.so:0x632555": {
+      "value": 6474509,
+      "reason": "Widget inherited mode (donor MT_WGT_INH_MODE)",
+      "basis": {
+        "kind": "instruction-prefix-comparison",
+        "source_rva": "0x632555",
+        "target_rva": "0x62cb0d",
+        "requested_bytes": 32,
+        "decoded_bytes": 32,
+        "instruction_count": 13,
+        "changed_direct_branches": [],
+        "scope": "The selected prefix has the same register/memory/arithmetic instructions; direct call targets are recorded separately."
+      }
+    },
+    "viewUnified2.so:0x7e26f1": {
+      "value": 8294337,
+      "reason": "PAS_MenuListPopup::isOpen (donor MT_POPUP_OPEN)",
+      "basis": {
+        "kind": "instruction-prefix-comparison",
+        "source_rva": "0x7e26f1",
+        "target_rva": "0x7e8fc1",
+        "requested_bytes": 28,
+        "decoded_bytes": 28,
+        "instruction_count": 11,
+        "changed_direct_branches": [],
+        "scope": "The selected prefix has the same register/memory/arithmetic instructions; direct call targets are recorded separately."
+      }
+    },
+    "viewUnified2.so:0x7f90f5": {
+      "value": 8387029,
+      "reason": "PAS_MenuListTab main_state (donor MT_MENU_MAIN_STATE)",
+      "basis": {
+        "kind": "instruction-prefix-comparison",
+        "source_rva": "0x7f90f5",
+        "target_rva": "0x7ff9d5",
+        "requested_bytes": 80,
+        "decoded_bytes": 78,
+        "instruction_count": 29,
+        "changed_direct_branches": [],
+        "scope": "The selected prefix has the same register/memory/arithmetic instructions; direct call targets are recorded separately."
+      }
+    },
+    "viewUnified2.so:0x7e2f75": {
+      "value": 8296517,
+      "reason": "PAS_MenuListPopup item count (donor MT_POPUP_GET_COUNT)",
+      "basis": {
+        "kind": "instruction-prefix-comparison",
+        "source_rva": "0x7e2f75",
+        "target_rva": "0x7e9845",
+        "requested_bytes": 32,
+        "decoded_bytes": 32,
+        "instruction_count": 11,
+        "changed_direct_branches": [],
+        "scope": "The selected prefix has the same register/memory/arithmetic instructions; direct call targets are recorded separately."
+      }
+    },
+    "viewUnified2.so:0x7e3aa1": {
+      "value": 8299377,
+      "reason": "PAS_MenuListPopup set row (donor MT_POPUP_SET_ROW)",
+      "basis": {
+        "kind": "instruction-prefix-comparison",
+        "source_rva": "0x7e3aa1",
+        "target_rva": "0x7ea371",
+        "requested_bytes": 52,
+        "decoded_bytes": 52,
+        "instruction_count": 20,
+        "changed_direct_branches": [],
+        "scope": "The selected prefix has the same register/memory/arithmetic instructions; direct call targets are recorded separately."
+      }
+    },
+    "viewUnified2.so:0x7e2f1b": {
+      "value": 8296427,
+      "reason": "PAS_MenuListPopup confirm (donor MT_POPUP_CONFIRM)",
+      "basis": {
+        "kind": "instruction-prefix-comparison",
+        "source_rva": "0x7e2f1b",
+        "target_rva": "0x7e97eb",
+        "requested_bytes": 64,
+        "decoded_bytes": 62,
+        "instruction_count": 23,
+        "changed_direct_branches": [
+          {
+            "offset": "0xa",
+            "instruction": "blx",
+            "source_target": "0x181770",
+            "target_target": "0x181cd8"
+          },
+          {
+            "offset": "0x12",
+            "instruction": "blx",
+            "source_target": "0x1869c4",
+            "target_target": "0x186f48"
+          },
+          {
+            "offset": "0x18",
+            "instruction": "blx",
+            "source_target": "0x1825d4",
+            "target_target": "0x182b3c"
+          },
+          {
+            "offset": "0x20",
+            "instruction": "blx",
+            "source_target": "0x18530c",
+            "target_target": "0x185884"
+          },
+          {
+            "offset": "0x28",
+            "instruction": "blx",
+            "source_target": "0x181770",
+            "target_target": "0x181cd8"
+          },
+          {
+            "offset": "0x30",
+            "instruction": "bl",
+            "source_target": "0x18b430",
+            "target_target": "0x18b9c8"
+          },
+          {
+            "offset": "0x3a",
+            "instruction": "blx",
+            "source_target": "0x185ea8",
+            "target_target": "0x18642c"
+          }
+        ],
+        "scope": "The selected prefix has the same register/memory/arithmetic instructions; direct call targets are recorded separately."
+      }
+    },
+    "viewUnified2.so:0x7fa4d9": {
+      "value": 8392121,
+      "reason": "PAS_MenuListTab cancel popup (donor MT_POPUP_CANCEL)",
+      "basis": {
+        "kind": "instruction-prefix-comparison",
+        "source_rva": "0x7fa4d9",
+        "target_rva": "0x800db9",
+        "requested_bytes": 68,
+        "decoded_bytes": 68,
+        "instruction_count": 26,
+        "changed_direct_branches": [
+          {
+            "offset": "0xe",
+            "instruction": "blx",
+            "source_target": "0x18735c",
+            "target_target": "0x1878e0"
+          }
+        ],
+        "scope": "The selected prefix has the same register/memory/arithmetic instructions; direct call targets are recorded separately."
+      }
+    },
+    "viewUnified2.so:0x7fa02d": {
+      "value": 8390925,
+      "reason": "PAS_MenuListTab binding (donor MT_MENU_BINDING)",
+      "basis": {
+        "kind": "instruction-prefix-comparison",
+        "source_rva": "0x7fa02d",
+        "target_rva": "0x80090d",
+        "requested_bytes": 80,
+        "decoded_bytes": 80,
+        "instruction_count": 35,
+        "changed_direct_branches": [],
+        "scope": "The selected prefix has the same register/memory/arithmetic instructions; direct call targets are recorded separately."
+      }
+    },
+    "viewUnified2.so:0x7fa719": {
+      "value": 8392697,
+      "reason": "PAS_MenuListTab refresh rows (donor MT_MENU_REFRESH)",
+      "basis": {
+        "kind": "instruction-prefix-comparison",
+        "source_rva": "0x7fa719",
+        "target_rva": "0x800ff9",
+        "requested_bytes": 96,
+        "decoded_bytes": 94,
+        "instruction_count": 35,
+        "changed_direct_branches": [
+          {
+            "offset": "0x18",
+            "instruction": "blx",
+            "source_target": "0x18372c",
+            "target_target": "0x183ca4"
+          }
+        ],
+        "scope": "The selected prefix has the same register/memory/arithmetic instructions; direct call targets are recorded separately."
+      }
+    },
+    "libObj.so:0x61da95": {
+      "value": 6389837,
+      "reason": "Mouse release hook continuation +12|1",
+      "basis": {
+        "kind": "instruction-prefix-comparison",
+        "source_rva": "0x61da95",
+        "target_rva": "0x61804d",
+        "requested_bytes": 20,
+        "decoded_bytes": 20,
+        "instruction_count": 8,
+        "changed_direct_branches": [],
+        "scope": "The selected prefix has the same register/memory/arithmetic instructions; direct call targets are recorded separately."
+      }
+    },
+    "libObj.so:0x61dba1": {
+      "value": 6390105,
+      "reason": "Mouse press hook continuation +12|1",
+      "basis": {
+        "kind": "instruction-prefix-comparison",
+        "source_rva": "0x61dba1",
+        "target_rva": "0x618159",
+        "requested_bytes": 20,
+        "decoded_bytes": 20,
+        "instruction_count": 8,
+        "changed_direct_branches": [],
+        "scope": "The selected prefix has the same register/memory/arithmetic instructions; direct call targets are recorded separately."
+      }
+    },
+    "viewUnified2.so:0xb132c0": {
+      "value": 11621744,
+      "reason": "vtable RTTI 15ViewSettingMenu",
+      "basis": {
+        "kind": "vtable-rtti-name",
+        "source_rva": "0xb132c0",
+        "target_rva": "0xb15570",
+        "exact_class_name": "15ViewSettingMenu"
+      }
+    },
+    "viewUnified2.so:0xb70e50": {
+      "value": 12002624,
+      "reason": "vtable RTTI 15PAS_MenuListTab",
+      "basis": {
+        "kind": "vtable-rtti-name",
+        "source_rva": "0xb70e50",
+        "target_rva": "0xb72540",
+        "exact_class_name": "15PAS_MenuListTab"
+      }
+    },
+    "libObj.so:0x1084d1": {
+      "value": 1084481,
+      "reason": "Thumb/ARM PLT veneer resolves _Znwj",
+      "basis": {
+        "kind": "thumb-arm-plt-to-relocation",
+        "symbol": "_Znwj",
+        "images": [
+          {
+            "library_sha256": "ac07a5dfb140381bf95813a76794d83437726231a740928e590be8d4ea5dfdbd",
+            "thumb_rva": "0x1084d1",
+            "got_rva": "0x13cf420",
+            "relocation_symbol": "_Znwj"
+          },
+          {
+            "library_sha256": "a05b335ef505cc830d1f7fbead792eca4e77dbdb4e642d2225bd9983201ddfa8",
+            "thumb_rva": "0x108c41",
+            "got_rva": "0x13d3208",
+            "relocation_symbol": "_Znwj"
+          }
+        ]
+      }
+    },
+    "libObj.so:0x435000": {
+      "value": 1454712,
+      "reason": "compiler anchor: _ZN9GEN_Panel14setColorDirectERKN6stella6CColorE, _ZN9GEN_Panel18setEdgeColorDirectERKN6stella6CColorE",
+      "basis": {
+        "kind": "compiler-anchor-plus-retained-immediates",
+        "source_anchor_rva": "0x435000",
+        "target_anchor_rva": "0x163278",
+        "symbol_checks": [
+          {
+            "immediate_retained": "0xf31",
+            "symbol": "_ZN9GEN_Panel14setColorDirectERKN6stella6CColorE",
+            "source_effective_rva": "0x435f31",
+            "target_effective_rva": "0x1641a9"
+          },
+          {
+            "immediate_retained": "0xefb",
+            "symbol": "_ZN9GEN_Panel18setEdgeColorDirectERKN6stella6CColorE",
+            "source_effective_rva": "0x435efb",
+            "target_effective_rva": "0x164173"
+          }
+        ]
+      }
+    },
+    "libObj.so:0x1488000": {
+      "value": 21545840,
+      "reason": "compiler anchor: pViewManager, g_pEvtMgr",
+      "basis": {
+        "kind": "compiler-anchor-plus-retained-immediates",
+        "source_anchor_rva": "0x1488000",
+        "target_anchor_rva": "0x148c370",
+        "symbol_checks": [
+          {
+            "immediate_retained": "0xfdc",
+            "symbol": "pViewManager",
+            "source_effective_rva": "0x1488fdc",
+            "target_effective_rva": "0x148d34c"
+          },
+          {
+            "immediate_retained": "0xea0",
+            "symbol": "g_pEvtMgr",
+            "source_effective_rva": "0x1488ea0",
+            "target_effective_rva": "0x148d210"
+          }
+        ]
+      }
+    },
+    "viewUnified2.so:0x7fa000": {
+      "value": 8390880,
+      "reason": "menu binding/refresh-tabs compiler anchor",
+      "basis": {
+        "kind": "compiler-anchor-plus-verified-private-methods",
+        "source_anchor_rva": "0x7fa000",
+        "target_anchor_rva": "0x8008e0",
+        "pairs": [
+          {
+            "immediate_retained": "0x2d",
+            "source_rva": "0x7fa02d",
+            "target_rva": "0x80090d"
+          },
+          {
+            "immediate_retained": "0x971",
+            "source_rva": "0x7fa971",
+            "target_rva": "0x801251"
+          }
+        ]
+      }
+    }
+  },
+  "proofs": [
+    {
+      "kind": "instruction-prefix-comparison",
+      "source_rva": "0x61e7af",
+      "target_rva": "0x618d67",
+      "requested_bytes": 34,
+      "decoded_bytes": 34,
+      "instruction_count": 14,
+      "changed_direct_branches": [
+        {
+          "offset": "0x1e",
+          "instruction": "b.w",
+          "source_target": "0x10cf84",
+          "target_target": "0x10d748"
+        }
+      ],
+      "scope": "The selected prefix has the same register/memory/arithmetic instructions; direct call targets are recorded separately."
+    },
+    {
+      "kind": "instruction-prefix-comparison",
+      "source_rva": "0x61b525",
+      "target_rva": "0x615ad9",
+      "requested_bytes": 132,
+      "decoded_bytes": 132,
+      "instruction_count": 41,
+      "changed_direct_branches": [
+        {
+          "offset": "0x1a",
+          "instruction": "blx",
+          "source_target": "0x10e224",
+          "target_target": "0x10ea00"
+        },
+        {
+          "offset": "0x1e",
+          "instruction": "bl",
+          "source_target": "0x670b6c",
+          "target_target": "0x6402cc"
+        },
+        {
+          "offset": "0x2c",
+          "instruction": "blx",
+          "source_target": "0x10e224",
+          "target_target": "0x10ea00"
+        },
+        {
+          "offset": "0x30",
+          "instruction": "bl",
+          "source_target": "0x670b6c",
+          "target_target": "0x6402cc"
+        }
+      ],
+      "scope": "The selected prefix has the same register/memory/arithmetic instructions; direct call targets are recorded separately.",
+      "unique_native_prefix_file_offsets": [
+        "0x615ad8"
+      ]
+    },
+    {
+      "kind": "instruction-prefix-comparison",
+      "source_rva": "0x632555",
+      "target_rva": "0x62cb0d",
+      "requested_bytes": 32,
+      "decoded_bytes": 32,
+      "instruction_count": 13,
+      "changed_direct_branches": [],
+      "scope": "The selected prefix has the same register/memory/arithmetic instructions; direct call targets are recorded separately."
+    },
+    {
+      "kind": "instruction-prefix-comparison",
+      "source_rva": "0x7e26f1",
+      "target_rva": "0x7e8fc1",
+      "requested_bytes": 28,
+      "decoded_bytes": 28,
+      "instruction_count": 11,
+      "changed_direct_branches": [],
+      "scope": "The selected prefix has the same register/memory/arithmetic instructions; direct call targets are recorded separately."
+    },
+    {
+      "kind": "instruction-prefix-comparison",
+      "source_rva": "0x7f90f5",
+      "target_rva": "0x7ff9d5",
+      "requested_bytes": 80,
+      "decoded_bytes": 78,
+      "instruction_count": 29,
+      "changed_direct_branches": [],
+      "scope": "The selected prefix has the same register/memory/arithmetic instructions; direct call targets are recorded separately."
+    },
+    {
+      "kind": "instruction-prefix-comparison",
+      "source_rva": "0x7e2f75",
+      "target_rva": "0x7e9845",
+      "requested_bytes": 32,
+      "decoded_bytes": 32,
+      "instruction_count": 11,
+      "changed_direct_branches": [],
+      "scope": "The selected prefix has the same register/memory/arithmetic instructions; direct call targets are recorded separately."
+    },
+    {
+      "kind": "instruction-prefix-comparison",
+      "source_rva": "0x7e3aa1",
+      "target_rva": "0x7ea371",
+      "requested_bytes": 52,
+      "decoded_bytes": 52,
+      "instruction_count": 20,
+      "changed_direct_branches": [],
+      "scope": "The selected prefix has the same register/memory/arithmetic instructions; direct call targets are recorded separately."
+    },
+    {
+      "kind": "instruction-prefix-comparison",
+      "source_rva": "0x7e2f1b",
+      "target_rva": "0x7e97eb",
+      "requested_bytes": 64,
+      "decoded_bytes": 62,
+      "instruction_count": 23,
+      "changed_direct_branches": [
+        {
+          "offset": "0xa",
+          "instruction": "blx",
+          "source_target": "0x181770",
+          "target_target": "0x181cd8"
+        },
+        {
+          "offset": "0x12",
+          "instruction": "blx",
+          "source_target": "0x1869c4",
+          "target_target": "0x186f48"
+        },
+        {
+          "offset": "0x18",
+          "instruction": "blx",
+          "source_target": "0x1825d4",
+          "target_target": "0x182b3c"
+        },
+        {
+          "offset": "0x20",
+          "instruction": "blx",
+          "source_target": "0x18530c",
+          "target_target": "0x185884"
+        },
+        {
+          "offset": "0x28",
+          "instruction": "blx",
+          "source_target": "0x181770",
+          "target_target": "0x181cd8"
+        },
+        {
+          "offset": "0x30",
+          "instruction": "bl",
+          "source_target": "0x18b430",
+          "target_target": "0x18b9c8"
+        },
+        {
+          "offset": "0x3a",
+          "instruction": "blx",
+          "source_target": "0x185ea8",
+          "target_target": "0x18642c"
+        }
+      ],
+      "scope": "The selected prefix has the same register/memory/arithmetic instructions; direct call targets are recorded separately."
+    },
+    {
+      "kind": "instruction-prefix-comparison",
+      "source_rva": "0x7fa4d9",
+      "target_rva": "0x800db9",
+      "requested_bytes": 68,
+      "decoded_bytes": 68,
+      "instruction_count": 26,
+      "changed_direct_branches": [
+        {
+          "offset": "0xe",
+          "instruction": "blx",
+          "source_target": "0x18735c",
+          "target_target": "0x1878e0"
+        }
+      ],
+      "scope": "The selected prefix has the same register/memory/arithmetic instructions; direct call targets are recorded separately."
+    },
+    {
+      "kind": "instruction-prefix-comparison",
+      "source_rva": "0x7fa02d",
+      "target_rva": "0x80090d",
+      "requested_bytes": 80,
+      "decoded_bytes": 80,
+      "instruction_count": 35,
+      "changed_direct_branches": [],
+      "scope": "The selected prefix has the same register/memory/arithmetic instructions; direct call targets are recorded separately."
+    },
+    {
+      "kind": "instruction-prefix-comparison",
+      "source_rva": "0x7fa719",
+      "target_rva": "0x800ff9",
+      "requested_bytes": 96,
+      "decoded_bytes": 94,
+      "instruction_count": 35,
+      "changed_direct_branches": [
+        {
+          "offset": "0x18",
+          "instruction": "blx",
+          "source_target": "0x18372c",
+          "target_target": "0x183ca4"
+        }
+      ],
+      "scope": "The selected prefix has the same register/memory/arithmetic instructions; direct call targets are recorded separately."
+    },
+    {
+      "kind": "instruction-prefix-comparison",
+      "source_rva": "0x61da95",
+      "target_rva": "0x61804d",
+      "requested_bytes": 20,
+      "decoded_bytes": 20,
+      "instruction_count": 8,
+      "changed_direct_branches": [],
+      "scope": "The selected prefix has the same register/memory/arithmetic instructions; direct call targets are recorded separately."
+    },
+    {
+      "kind": "instruction-prefix-comparison",
+      "source_rva": "0x61dba1",
+      "target_rva": "0x618159",
+      "requested_bytes": 20,
+      "decoded_bytes": 20,
+      "instruction_count": 8,
+      "changed_direct_branches": [],
+      "scope": "The selected prefix has the same register/memory/arithmetic instructions; direct call targets are recorded separately."
+    },
+    {
+      "kind": "vtable-rtti-name",
+      "source_rva": "0xb132c0",
+      "target_rva": "0xb15570",
+      "exact_class_name": "15ViewSettingMenu"
+    },
+    {
+      "kind": "vtable-rtti-name",
+      "source_rva": "0xb70e50",
+      "target_rva": "0xb72540",
+      "exact_class_name": "15PAS_MenuListTab"
+    },
+    {
+      "kind": "thumb-arm-plt-to-relocation",
+      "symbol": "_Znwj",
+      "images": [
+        {
+          "library_sha256": "ac07a5dfb140381bf95813a76794d83437726231a740928e590be8d4ea5dfdbd",
+          "thumb_rva": "0x1084d1",
+          "got_rva": "0x13cf420",
+          "relocation_symbol": "_Znwj"
+        },
+        {
+          "library_sha256": "a05b335ef505cc830d1f7fbead792eca4e77dbdb4e642d2225bd9983201ddfa8",
+          "thumb_rva": "0x108c41",
+          "got_rva": "0x13d3208",
+          "relocation_symbol": "_Znwj"
+        }
+      ]
+    },
+    {
+      "kind": "compiler-anchor-plus-retained-immediates",
+      "source_anchor_rva": "0x435000",
+      "target_anchor_rva": "0x163278",
+      "symbol_checks": [
+        {
+          "immediate_retained": "0xf31",
+          "symbol": "_ZN9GEN_Panel14setColorDirectERKN6stella6CColorE",
+          "source_effective_rva": "0x435f31",
+          "target_effective_rva": "0x1641a9"
+        },
+        {
+          "immediate_retained": "0xefb",
+          "symbol": "_ZN9GEN_Panel18setEdgeColorDirectERKN6stella6CColorE",
+          "source_effective_rva": "0x435efb",
+          "target_effective_rva": "0x164173"
+        }
+      ]
+    },
+    {
+      "kind": "compiler-anchor-plus-retained-immediates",
+      "source_anchor_rva": "0x619000",
+      "target_anchor_rva": "0x6135b4",
+      "symbol_checks": [
+        {
+          "immediate_retained": "0x19d",
+          "symbol": "_ZN2ux6wgtsys6Widget11setLocalPosERKNS_4core7Vector2E",
+          "source_effective_rva": "0x61919d",
+          "target_effective_rva": "0x613751"
+        },
+        {
+          "immediate_retained": "0x1f1",
+          "symbol": "_ZN2ux6wgtsys6Widget13setLocalScaleERKNS_4core7Vector2E",
+          "source_effective_rva": "0x6191f1",
+          "target_effective_rva": "0x6137a5"
+        },
+        {
+          "immediate_retained": "0x1d5",
+          "symbol": "_ZN2ux6wgtsys6Widget14setFilterColorERKN6stella6CColorE",
+          "source_effective_rva": "0x6191d5",
+          "target_effective_rva": "0x613789"
+        }
+      ]
+    },
+    {
+      "kind": "compiler-anchor-plus-retained-immediates",
+      "source_anchor_rva": "0x1488000",
+      "target_anchor_rva": "0x148c370",
+      "symbol_checks": [
+        {
+          "immediate_retained": "0xfdc",
+          "symbol": "pViewManager",
+          "source_effective_rva": "0x1488fdc",
+          "target_effective_rva": "0x148d34c"
+        },
+        {
+          "immediate_retained": "0xea0",
+          "symbol": "g_pEvtMgr",
+          "source_effective_rva": "0x1488ea0",
+          "target_effective_rva": "0x148d210"
+        }
+      ]
+    },
+    {
+      "kind": "compiler-anchor-plus-verified-private-methods",
+      "source_anchor_rva": "0x7fa000",
+      "target_anchor_rva": "0x8008e0",
+      "pairs": [
+        {
+          "immediate_retained": "0x2d",
+          "source_rva": "0x7fa02d",
+          "target_rva": "0x80090d"
+        },
+        {
+          "immediate_retained": "0x971",
+          "source_rva": "0x7fa971",
+          "target_rva": "0x801251"
+        }
+      ]
+    },
+    {
+      "kind": "exact-hook-prologue",
+      "mod": "AspectCrop.mod",
+      "source_rva": "0x3f149c",
+      "target_rva": "0x11e404",
+      "bytes": "f0b583b000af064619487960"
+    },
+    {
+      "kind": "hook-pc-relative-load-replay",
+      "mod": "AspectCrop.mod",
+      "source_literal_rva": "0x3f150c",
+      "target_literal_rva": "0x11e474",
+      "trampoline_code_offset": "0x5814",
+      "unchanged_bytes": "5e030701"
+    },
+    {
+      "kind": "exact-hook-prologue",
+      "mod": "LookPicker.mod",
+      "source_rva": "0x89a0bc",
+      "target_rva": "0x8a1894",
+      "bytes": "2de9f04184b0044602af0846"
+    },
+    {
+      "kind": "exact-hook-prologue",
+      "mod": "MenuTouchFull.mod",
+      "source_rva": "0x61da88",
+      "target_rva": "0x618040",
+      "bytes": "2de9f04788b04ff014080122"
+    },
+    {
+      "kind": "exact-hook-prologue",
+      "mod": "MenuTouchFull.mod",
+      "source_rva": "0x61db94",
+      "target_rva": "0x61814c",
+      "bytes": "2de9f04788b04ff014090122"
+    }
+  ]
+}

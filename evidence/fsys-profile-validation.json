@@ -1,0 +1,1044 @@
+{
+  "status": "passed",
+  "scope": "actual adapter.apply_bytes chained fragments; offline payload integrity validation",
+  "files": [
+    {
+      "path": "sd_card_files/mods/LookPicker.mod",
+      "stage_sha256": "19b8a08792072e717c7913ecd824d0bfb58c9a5399280d853fe0946415e75db6",
+      "final_sha256": "50b5210f9f3d10c61a5c071681f0bf4c2013eb8969ac75672804d1a1d886efa3",
+      "before_sha_matches": true,
+      "after_sha_matches": true,
+      "source_unchanged": true,
+      "checks": {
+        "format": "SMOD-v2",
+        "validation": "structure-and-checksums",
+        "version": 2,
+        "flags": 20,
+        "name": "Look Picker",
+        "bss_size": 49152,
+        "on_offset": 21661,
+        "off_offset": 0,
+        "code_offset": 108,
+        "code_size": 62720,
+        "hooks": [
+          {
+            "offset": 68,
+            "target": 106567828,
+            "patch_size": 12,
+            "fixup_offset": 8,
+            "original": "2de9f04184b0044602af084600000000",
+            "template": "dff804f000bf00bf4d5d000000000000"
+          }
+        ],
+        "rlc": {
+          "offset": 62828,
+          "size": 216,
+          "libraries": [
+            {
+              "offset": 62836,
+              "name": "libObj.so",
+              "ref_lo": 97517568,
+              "ref_hi": 119078912
+            }
+          ],
+          "relocations": [
+            {
+              "table_offset": 62868,
+              "offset": 996,
+              "library_index": 0,
+              "value": 103888721
+            },
+            {
+              "table_offset": 62872,
+              "offset": 1000,
+              "library_index": 0,
+              "value": 98977459
+            },
+            {
+              "table_offset": 62876,
+              "offset": 1044,
+              "library_index": 0,
+              "value": 98976169
+            },
+            {
+              "table_offset": 62880,
+              "offset": 1048,
+              "library_index": 0,
+              "value": 98977431
+            },
+            {
+              "table_offset": 62884,
+              "offset": 1052,
+              "library_index": 0,
+              "value": 98976115
+            },
+            {
+              "table_offset": 62888,
+              "offset": 1172,
+              "library_index": 0,
+              "value": 103888721
+            },
+            {
+              "table_offset": 62892,
+              "offset": 1176,
+              "library_index": 0,
+              "value": 98656289
+            },
+            {
+              "table_offset": 62896,
+              "offset": 1180,
+              "library_index": 0,
+              "value": 103888805
+            },
+            {
+              "table_offset": 62900,
+              "offset": 1184,
+              "library_index": 0,
+              "value": 103888777
+            },
+            {
+              "table_offset": 62904,
+              "offset": 1328,
+              "library_index": 0,
+              "value": 103910729
+            },
+            {
+              "table_offset": 62908,
+              "offset": 1332,
+              "library_index": 0,
+              "value": 103910759
+            },
+            {
+              "table_offset": 62912,
+              "offset": 4804,
+              "library_index": 0,
+              "value": 98653551
+            },
+            {
+              "table_offset": 62916,
+              "offset": 5840,
+              "library_index": 0,
+              "value": 98653551
+            },
+            {
+              "table_offset": 62920,
+              "offset": 10616,
+              "library_index": 0,
+              "value": 98653551
+            },
+            {
+              "table_offset": 62924,
+              "offset": 11796,
+              "library_index": 0,
+              "value": 98653551
+            },
+            {
+              "table_offset": 62928,
+              "offset": 12660,
+              "library_index": 0,
+              "value": 103896099
+            },
+            {
+              "table_offset": 62932,
+              "offset": 12664,
+              "library_index": 0,
+              "value": 103970345
+            },
+            {
+              "table_offset": 62936,
+              "offset": 19560,
+              "library_index": 0,
+              "value": 103970345
+            },
+            {
+              "table_offset": 62940,
+              "offset": 19564,
+              "library_index": 0,
+              "value": 103896099
+            },
+            {
+              "table_offset": 62944,
+              "offset": 19572,
+              "library_index": 0,
+              "value": 103904013
+            },
+            {
+              "table_offset": 62948,
+              "offset": 19576,
+              "library_index": 0,
+              "value": 103904057
+            },
+            {
+              "table_offset": 62952,
+              "offset": 19608,
+              "library_index": 0,
+              "value": 106703553
+            },
+            {
+              "table_offset": 62956,
+              "offset": 22092,
+              "library_index": 0,
+              "value": 103896099
+            },
+            {
+              "table_offset": 62960,
+              "offset": 22096,
+              "library_index": 0,
+              "value": 103992393
+            },
+            {
+              "table_offset": 62964,
+              "offset": 22100,
+              "library_index": 0,
+              "value": 98976225
+            },
+            {
+              "table_offset": 62968,
+              "offset": 22104,
+              "library_index": 0,
+              "value": 103888989
+            },
+            {
+              "table_offset": 62972,
+              "offset": 22120,
+              "library_index": 0,
+              "value": 98657297
+            },
+            {
+              "table_offset": 62976,
+              "offset": 23744,
+              "library_index": 0,
+              "value": 103903269
+            },
+            {
+              "table_offset": 62980,
+              "offset": 23748,
+              "library_index": 0,
+              "value": 106701665
+            },
+            {
+              "table_offset": 62984,
+              "offset": 23752,
+              "library_index": 0,
+              "value": 104057853
+            },
+            {
+              "table_offset": 62988,
+              "offset": 23756,
+              "library_index": 0,
+              "value": 103903805
+            },
+            {
+              "table_offset": 62992,
+              "offset": 23760,
+              "library_index": 0,
+              "value": 98976369
+            },
+            {
+              "table_offset": 62996,
+              "offset": 23764,
+              "library_index": 0,
+              "value": 103888897
+            },
+            {
+              "table_offset": 63000,
+              "offset": 23768,
+              "library_index": 0,
+              "value": 98654689
+            },
+            {
+              "table_offset": 63004,
+              "offset": 23780,
+              "library_index": 0,
+              "value": 98653661
+            },
+            {
+              "table_offset": 63008,
+              "offset": 23784,
+              "library_index": 0,
+              "value": 98653995
+            },
+            {
+              "table_offset": 63012,
+              "offset": 23788,
+              "library_index": 0,
+              "value": 103889057
+            },
+            {
+              "table_offset": 63016,
+              "offset": 23792,
+              "library_index": 0,
+              "value": 103991531
+            },
+            {
+              "table_offset": 63020,
+              "offset": 23796,
+              "library_index": 0,
+              "value": 103992393
+            },
+            {
+              "table_offset": 63024,
+              "offset": 23836,
+              "library_index": 0,
+              "value": 103896099
+            },
+            {
+              "table_offset": 63028,
+              "offset": 23840,
+              "library_index": 0,
+              "value": 103896141
+            },
+            {
+              "table_offset": 63032,
+              "offset": 23856,
+              "library_index": 0,
+              "value": 98653775
+            },
+            {
+              "table_offset": 63036,
+              "offset": 23904,
+              "library_index": 0,
+              "value": 106567841
+            }
+          ],
+          "checksum_offset": 63040
+        },
+        "submenu": null,
+        "checksums": [
+          {
+            "algorithm": "fnv1a-32",
+            "offset": 48,
+            "data_offset": 108,
+            "data_size": 62720,
+            "stored": 1863811186,
+            "calculated": 1863811186
+          },
+          {
+            "algorithm": "fnv1a-32",
+            "offset": 63040,
+            "data_offset": 62828,
+            "data_size": 212,
+            "stored": 1470134077,
+            "calculated": 1470134077
+          }
+        ],
+        "size": 63044,
+        "sha256": "50b5210f9f3d10c61a5c071681f0bf4c2013eb8969ac75672804d1a1d886efa3",
+        "execution_validated": false
+      }
+    },
+    {
+      "path": "sd_card_files/mods/ShutterSound.mod",
+      "stage_sha256": "84b184deadbc0a9d59fe5496e44ef4ff7a84fe241346e4a29bf0b5ba9ea6c103",
+      "final_sha256": "c45174b9f1d79602f6c7d8d40cb785919ee00033259ff53e5c166dd5db2b49a8",
+      "before_sha_matches": true,
+      "after_sha_matches": true,
+      "source_unchanged": true,
+      "checks": {
+        "format": "SMOD-v2",
+        "validation": "structure-and-checksums",
+        "version": 2,
+        "flags": 20,
+        "name": "\u5feb\u95e8\u97f3\u6548",
+        "bss_size": 98304,
+        "on_offset": 11121,
+        "off_offset": 0,
+        "code_offset": 68,
+        "code_size": 13468,
+        "hooks": [],
+        "rlc": {
+          "offset": 13536,
+          "size": 196,
+          "libraries": [
+            {
+              "offset": 13544,
+              "name": "libObj.so",
+              "ref_lo": 97517568,
+              "ref_hi": 119078912
+            }
+          ],
+          "relocations": [
+            {
+              "table_offset": 13576,
+              "offset": 600,
+              "library_index": 0,
+              "value": 103903269
+            },
+            {
+              "table_offset": 13580,
+              "offset": 688,
+              "library_index": 0,
+              "value": 103888721
+            },
+            {
+              "table_offset": 13584,
+              "offset": 692,
+              "library_index": 0,
+              "value": 98977459
+            },
+            {
+              "table_offset": 13588,
+              "offset": 736,
+              "library_index": 0,
+              "value": 98976169
+            },
+            {
+              "table_offset": 13592,
+              "offset": 740,
+              "library_index": 0,
+              "value": 98977431
+            },
+            {
+              "table_offset": 13596,
+              "offset": 744,
+              "library_index": 0,
+              "value": 98976115
+            },
+            {
+              "table_offset": 13600,
+              "offset": 864,
+              "library_index": 0,
+              "value": 103888721
+            },
+            {
+              "table_offset": 13604,
+              "offset": 868,
+              "library_index": 0,
+              "value": 98656289
+            },
+            {
+              "table_offset": 13608,
+              "offset": 872,
+              "library_index": 0,
+              "value": 103888805
+            },
+            {
+              "table_offset": 13612,
+              "offset": 876,
+              "library_index": 0,
+              "value": 103888777
+            },
+            {
+              "table_offset": 13616,
+              "offset": 912,
+              "library_index": 0,
+              "value": 103910729
+            },
+            {
+              "table_offset": 13620,
+              "offset": 916,
+              "library_index": 0,
+              "value": 103910759
+            },
+            {
+              "table_offset": 13624,
+              "offset": 1904,
+              "library_index": 0,
+              "value": 103896099
+            },
+            {
+              "table_offset": 13628,
+              "offset": 1908,
+              "library_index": 0,
+              "value": 103992393
+            },
+            {
+              "table_offset": 13632,
+              "offset": 1916,
+              "library_index": 0,
+              "value": 98976225
+            },
+            {
+              "table_offset": 13636,
+              "offset": 1924,
+              "library_index": 0,
+              "value": 103888989
+            },
+            {
+              "table_offset": 13640,
+              "offset": 1952,
+              "library_index": 0,
+              "value": 98657297
+            },
+            {
+              "table_offset": 13644,
+              "offset": 2860,
+              "library_index": 0,
+              "value": 98653551
+            },
+            {
+              "table_offset": 13648,
+              "offset": 5192,
+              "library_index": 0,
+              "value": 103896099
+            },
+            {
+              "table_offset": 13652,
+              "offset": 5196,
+              "library_index": 0,
+              "value": 103970345
+            },
+            {
+              "table_offset": 13656,
+              "offset": 11068,
+              "library_index": 0,
+              "value": 103970345
+            },
+            {
+              "table_offset": 13660,
+              "offset": 11072,
+              "library_index": 0,
+              "value": 103896099
+            },
+            {
+              "table_offset": 13664,
+              "offset": 11076,
+              "library_index": 0,
+              "value": 103904013
+            },
+            {
+              "table_offset": 13668,
+              "offset": 11080,
+              "library_index": 0,
+              "value": 103904057
+            },
+            {
+              "table_offset": 13672,
+              "offset": 11864,
+              "library_index": 0,
+              "value": 103903269
+            },
+            {
+              "table_offset": 13676,
+              "offset": 11868,
+              "library_index": 0,
+              "value": 104057853
+            },
+            {
+              "table_offset": 13680,
+              "offset": 11872,
+              "library_index": 0,
+              "value": 103903805
+            },
+            {
+              "table_offset": 13684,
+              "offset": 11876,
+              "library_index": 0,
+              "value": 103896141
+            },
+            {
+              "table_offset": 13688,
+              "offset": 11880,
+              "library_index": 0,
+              "value": 98976369
+            },
+            {
+              "table_offset": 13692,
+              "offset": 11884,
+              "library_index": 0,
+              "value": 98654689
+            },
+            {
+              "table_offset": 13696,
+              "offset": 11896,
+              "library_index": 0,
+              "value": 98653661
+            },
+            {
+              "table_offset": 13700,
+              "offset": 11900,
+              "library_index": 0,
+              "value": 98653995
+            },
+            {
+              "table_offset": 13704,
+              "offset": 11904,
+              "library_index": 0,
+              "value": 103888897
+            },
+            {
+              "table_offset": 13708,
+              "offset": 11908,
+              "library_index": 0,
+              "value": 103889057
+            },
+            {
+              "table_offset": 13712,
+              "offset": 11912,
+              "library_index": 0,
+              "value": 103991531
+            },
+            {
+              "table_offset": 13716,
+              "offset": 11916,
+              "library_index": 0,
+              "value": 103992393
+            },
+            {
+              "table_offset": 13720,
+              "offset": 11948,
+              "library_index": 0,
+              "value": 103896099
+            },
+            {
+              "table_offset": 13724,
+              "offset": 11968,
+              "library_index": 0,
+              "value": 98653775
+            }
+          ],
+          "checksum_offset": 13728
+        },
+        "submenu": null,
+        "checksums": [
+          {
+            "algorithm": "fnv1a-32",
+            "offset": 48,
+            "data_offset": 68,
+            "data_size": 13468,
+            "stored": 1730209357,
+            "calculated": 1730209357
+          },
+          {
+            "algorithm": "fnv1a-32",
+            "offset": 13728,
+            "data_offset": 13536,
+            "data_size": 192,
+            "stored": 3626360895,
+            "calculated": 3626360895
+          }
+        ],
+        "size": 13732,
+        "sha256": "c45174b9f1d79602f6c7d8d40cb785919ee00033259ff53e5c166dd5db2b49a8",
+        "execution_validated": false
+      }
+    },
+    {
+      "path": "sd_card_files/mods/AspectCrop.mod",
+      "stage_sha256": "3910c320a3c2c0b3c057b2197a4ee629704b6abcd58f4d3294657840fb07bed7",
+      "final_sha256": "86f51ed690548096df700a1e296ac82b3cac870056ccff7fc4700c87f04d11ba",
+      "before_sha_matches": true,
+      "after_sha_matches": true,
+      "source_unchanged": true,
+      "checks": {
+        "format": "SMOD-v2",
+        "validation": "structure-and-checksums",
+        "version": 2,
+        "flags": 20,
+        "name": "Aspect Crop",
+        "bss_size": 65536,
+        "on_offset": 20077,
+        "off_offset": 0,
+        "code_offset": 108,
+        "code_size": 23936,
+        "hooks": [
+          {
+            "offset": 68,
+            "target": 98690052,
+            "patch_size": 12,
+            "fixup_offset": 8,
+            "original": "f0b583b000af06461948796000000000",
+            "template": "dff804f000bf00bf0158000000000000"
+          }
+        ],
+        "rlc": {
+          "offset": 24044,
+          "size": 292,
+          "libraries": [
+            {
+              "offset": 24052,
+              "name": "libObj.so",
+              "ref_lo": 97517568,
+              "ref_hi": 119078912
+            },
+            {
+              "offset": 24084,
+              "name": "viewUnified2.so",
+              "ref_lo": 358506496,
+              "ref_hi": 372789248
+            }
+          ],
+          "relocations": [
+            {
+              "table_offset": 24116,
+              "offset": 1332,
+              "library_index": 0,
+              "value": 103888721
+            },
+            {
+              "table_offset": 24120,
+              "offset": 1336,
+              "library_index": 0,
+              "value": 98977459
+            },
+            {
+              "table_offset": 24124,
+              "offset": 1384,
+              "library_index": 0,
+              "value": 98972280
+            },
+            {
+              "table_offset": 24128,
+              "offset": 1388,
+              "library_index": 0,
+              "value": 98977431
+            },
+            {
+              "table_offset": 24132,
+              "offset": 1552,
+              "library_index": 0,
+              "value": 103888308
+            },
+            {
+              "table_offset": 24136,
+              "offset": 1556,
+              "library_index": 0,
+              "value": 98656289
+            },
+            {
+              "table_offset": 24140,
+              "offset": 1592,
+              "library_index": 0,
+              "value": 103910729
+            },
+            {
+              "table_offset": 24144,
+              "offset": 1596,
+              "library_index": 0,
+              "value": 103910759
+            },
+            {
+              "table_offset": 24148,
+              "offset": 1628,
+              "library_index": 0,
+              "value": 103897817
+            },
+            {
+              "table_offset": 24152,
+              "offset": 2588,
+              "library_index": 0,
+              "value": 98967525
+            },
+            {
+              "table_offset": 24156,
+              "offset": 2616,
+              "library_index": 0,
+              "value": 98967997
+            },
+            {
+              "table_offset": 24160,
+              "offset": 2624,
+              "library_index": 1,
+              "value": 364165149
+            },
+            {
+              "table_offset": 24164,
+              "offset": 2628,
+              "library_index": 1,
+              "value": 366339813
+            },
+            {
+              "table_offset": 24168,
+              "offset": 2644,
+              "library_index": 0,
+              "value": 103890613
+            },
+            {
+              "table_offset": 24172,
+              "offset": 2840,
+              "library_index": 0,
+              "value": 103883485
+            },
+            {
+              "table_offset": 24176,
+              "offset": 2844,
+              "library_index": 0,
+              "value": 103883509
+            },
+            {
+              "table_offset": 24180,
+              "offset": 2848,
+              "library_index": 0,
+              "value": 103883521
+            },
+            {
+              "table_offset": 24184,
+              "offset": 2852,
+              "library_index": 1,
+              "value": 364131989
+            },
+            {
+              "table_offset": 24188,
+              "offset": 3884,
+              "library_index": 0,
+              "value": 103896099
+            },
+            {
+              "table_offset": 24192,
+              "offset": 3888,
+              "library_index": 0,
+              "value": 98653551
+            },
+            {
+              "table_offset": 24196,
+              "offset": 3892,
+              "library_index": 0,
+              "value": 103970345
+            },
+            {
+              "table_offset": 24200,
+              "offset": 5368,
+              "library_index": 0,
+              "value": 98653551
+            },
+            {
+              "table_offset": 24204,
+              "offset": 5380,
+              "library_index": 0,
+              "value": 103896099
+            },
+            {
+              "table_offset": 24208,
+              "offset": 6376,
+              "library_index": 0,
+              "value": 98653551
+            },
+            {
+              "table_offset": 24212,
+              "offset": 8336,
+              "library_index": 0,
+              "value": 103970345
+            },
+            {
+              "table_offset": 24216,
+              "offset": 8340,
+              "library_index": 0,
+              "value": 103896099
+            },
+            {
+              "table_offset": 24220,
+              "offset": 8384,
+              "library_index": 0,
+              "value": 98653551
+            },
+            {
+              "table_offset": 24224,
+              "offset": 8544,
+              "library_index": 0,
+              "value": 98976369
+            },
+            {
+              "table_offset": 24228,
+              "offset": 8548,
+              "library_index": 0,
+              "value": 103888897
+            },
+            {
+              "table_offset": 24232,
+              "offset": 8704,
+              "library_index": 0,
+              "value": 98654689
+            },
+            {
+              "table_offset": 24236,
+              "offset": 8716,
+              "library_index": 0,
+              "value": 98653775
+            },
+            {
+              "table_offset": 24240,
+              "offset": 8724,
+              "library_index": 0,
+              "value": 98653661
+            },
+            {
+              "table_offset": 24244,
+              "offset": 8728,
+              "library_index": 0,
+              "value": 98653995
+            },
+            {
+              "table_offset": 24248,
+              "offset": 8732,
+              "library_index": 0,
+              "value": 103888897
+            },
+            {
+              "table_offset": 24252,
+              "offset": 18304,
+              "library_index": 1,
+              "value": 363372581
+            },
+            {
+              "table_offset": 24256,
+              "offset": 18308,
+              "library_index": 1,
+              "value": 363374717
+            },
+            {
+              "table_offset": 24260,
+              "offset": 18312,
+              "library_index": 1,
+              "value": 363374561
+            },
+            {
+              "table_offset": 24264,
+              "offset": 18316,
+              "library_index": 0,
+              "value": 103904057
+            },
+            {
+              "table_offset": 24268,
+              "offset": 18336,
+              "library_index": 0,
+              "value": 103904013
+            },
+            {
+              "table_offset": 24272,
+              "offset": 20772,
+              "library_index": 0,
+              "value": 103896099
+            },
+            {
+              "table_offset": 24276,
+              "offset": 20776,
+              "library_index": 0,
+              "value": 103992393
+            },
+            {
+              "table_offset": 24280,
+              "offset": 20780,
+              "library_index": 0,
+              "value": 98657297
+            },
+            {
+              "table_offset": 24284,
+              "offset": 20784,
+              "library_index": 0,
+              "value": 98976225
+            },
+            {
+              "table_offset": 24288,
+              "offset": 20788,
+              "library_index": 0,
+              "value": 103888989
+            },
+            {
+              "table_offset": 24292,
+              "offset": 22436,
+              "library_index": 0,
+              "value": 103903269
+            },
+            {
+              "table_offset": 24296,
+              "offset": 22444,
+              "library_index": 0,
+              "value": 103889057
+            },
+            {
+              "table_offset": 24300,
+              "offset": 22448,
+              "library_index": 0,
+              "value": 103991531
+            },
+            {
+              "table_offset": 24304,
+              "offset": 22452,
+              "library_index": 0,
+              "value": 103888897
+            },
+            {
+              "table_offset": 24308,
+              "offset": 22456,
+              "library_index": 0,
+              "value": 103992393
+            },
+            {
+              "table_offset": 24312,
+              "offset": 22476,
+              "library_index": 0,
+              "value": 104057853
+            },
+            {
+              "table_offset": 24316,
+              "offset": 22480,
+              "library_index": 0,
+              "value": 103903805
+            },
+            {
+              "table_offset": 24320,
+              "offset": 22484,
+              "library_index": 0,
+              "value": 103896099
+            },
+            {
+              "table_offset": 24324,
+              "offset": 22488,
+              "library_index": 0,
+              "value": 103896141
+            },
+            {
+              "table_offset": 24328,
+              "offset": 22552,
+              "library_index": 0,
+              "value": 98690065
+            }
+          ],
+          "checksum_offset": 24332
+        },
+        "submenu": null,
+        "checksums": [
+          {
+            "algorithm": "fnv1a-32",
+            "offset": 48,
+            "data_offset": 108,
+            "data_size": 23936,
+            "stored": 1431438544,
+            "calculated": 1431438544
+          },
+          {
+            "algorithm": "fnv1a-32",
+            "offset": 24332,
+            "data_offset": 24044,
+            "data_size": 288,
+            "stored": 2514121665,
+            "calculated": 2514121665
+          }
+        ],
+        "size": 24336,
+        "sha256": "86f51ed690548096df700a1e296ac82b3cac870056ccff7fc4700c87f04d11ba",
+        "execution_validated": false
+      }
+    },
+    {
+      "path": "payloads/boot_shell/core.bin",
+      "stage_sha256": "bdb0e40228634eb7b9ebd6f391aaf8d97174f7652af4eff3fba12538509a4e32",
+      "final_sha256": "049109962d9924f5d03a47ec1dabaa1f97c4fcdf6ff5f4f710e6bba9114fd312",
+      "before_sha_matches": true,
+      "after_sha_matches": true,
+      "source_unchanged": true,
+      "checks": {
+        "format": "MLCR-v2",
+        "validation": "structure-and-checksums",
+        "version": 2,
+        "code_offset": 20,
+        "code_size": 13796,
+        "entry_offset": 1,
+        "checksums": [
+          {
+            "algorithm": "fnv1a-32",
+            "offset": 12,
+            "data_offset": 20,
+            "data_size": 13796,
+            "stored": 779564935,
+            "calculated": 779564935
+          }
+        ],
+        "size": 13816,
+        "sha256": "049109962d9924f5d03a47ec1dabaa1f97c4fcdf6ff5f4f710e6bba9114fd312",
+        "execution_validated": false
+      }
+    }
+  ],
+  "hardware_tested": false
+}

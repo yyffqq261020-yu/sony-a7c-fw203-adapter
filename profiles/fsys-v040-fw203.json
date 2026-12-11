@@ -1,0 +1,323 @@
+{
+  "schema": 1,
+  "id": "fsys-v040-fw203",
+  "target_firmware": "39119_08.2026013101",
+  "apply_after": [
+    "smod-v040-fw203.json",
+    "boot-v040-fw203.json"
+  ],
+  "files": [
+    {
+      "path": "sd_card_files/mods/LookPicker.mod",
+      "bytes": 63044,
+      "sha256_before": "19b8a08792072e717c7913ecd824d0bfb58c9a5399280d853fe0946415e75db6",
+      "sha256_after": "50b5210f9f3d10c61a5c071681f0bf4c2013eb8969ac75672804d1a1d886efa3",
+      "edits": [
+        {
+          "offset": 48,
+          "before": "617c935b",
+          "after": "7280176f",
+          "reason": "Recompute payload code FNV after native Fsys instruction/literal changes"
+        },
+        {
+          "offset": 7494,
+          "before": "09f1a009",
+          "after": "09f20c29",
+          "reason": "Fsys native RVA: preserve high anchor, change low ADD immediate 0xa0->0x20c"
+        },
+        {
+          "offset": 7530,
+          "before": "05f1540a",
+          "after": "05f2c01a",
+          "reason": "Fsys native RVA: preserve high anchor, change low ADD immediate 0x54->0x1c0"
+        },
+        {
+          "offset": 7548,
+          "before": "05f58e75",
+          "after": "05f28825",
+          "reason": "Fsys native RVA: preserve high anchor, change low ADD immediate 0x11c->0x288"
+        },
+        {
+          "offset": 7570,
+          "before": "08f58e78",
+          "after": "08f28828",
+          "reason": "Fsys native RVA: preserve high anchor, change low ADD immediate 0x11c->0x288"
+        },
+        {
+          "offset": 7592,
+          "before": "02f58472",
+          "after": "02f27422",
+          "reason": "Fsys native RVA: preserve high anchor, change low ADD immediate 0x108->0x274"
+        },
+        {
+          "offset": 7612,
+          "before": "04f5f236",
+          "after": "05f5a846",
+          "reason": "Fsys_Open address: reuse already checked callee-saved API pointer as affine base; no code growth"
+        },
+        {
+          "offset": 7616,
+          "before": "1036",
+          "after": "f436",
+          "reason": "Fsys_Open address low immediate = 0xf4; preserves original 16-bit ADDS width"
+        },
+        {
+          "offset": 7712,
+          "before": "d0870600",
+          "after": "cc890600",
+          "reason": "Exact libInfraFsys.so file size from official FW2.03 ELF"
+        },
+        {
+          "offset": 7724,
+          "before": "f653b450",
+          "after": "8e86caaa",
+          "reason": "FNV4096 comparison value in the compiler's pre-final-multiply domain"
+        }
+      ]
+    },
+    {
+      "path": "sd_card_files/mods/ShutterSound.mod",
+      "bytes": 13732,
+      "sha256_before": "84b184deadbc0a9d59fe5496e44ef4ff7a84fe241346e4a29bf0b5ba9ea6c103",
+      "sha256_after": "c45174b9f1d79602f6c7d8d40cb785919ee00033259ff53e5c166dd5db2b49a8",
+      "edits": [
+        {
+          "offset": 48,
+          "before": "26a4ef7a",
+          "after": "4de62067",
+          "reason": "Recompute payload code FNV after native Fsys instruction/literal changes"
+        },
+        {
+          "offset": 6702,
+          "before": "09f1a009",
+          "after": "09f20c29",
+          "reason": "Fsys native RVA: preserve high anchor, change low ADD immediate 0xa0->0x20c"
+        },
+        {
+          "offset": 6744,
+          "before": "05f15403",
+          "after": "05f2c013",
+          "reason": "Fsys native RVA: preserve high anchor, change low ADD immediate 0x54->0x1c0"
+        },
+        {
+          "offset": 6764,
+          "before": "05f58e75",
+          "after": "05f28825",
+          "reason": "Fsys native RVA: preserve high anchor, change low ADD immediate 0x11c->0x288"
+        },
+        {
+          "offset": 6786,
+          "before": "08f58e78",
+          "after": "08f28828",
+          "reason": "Fsys native RVA: preserve high anchor, change low ADD immediate 0x11c->0x288"
+        },
+        {
+          "offset": 6808,
+          "before": "0af5847a",
+          "after": "0af2742a",
+          "reason": "Fsys native RVA: preserve high anchor, change low ADD immediate 0x108->0x274"
+        },
+        {
+          "offset": 6826,
+          "before": "04f5f236",
+          "after": "05f5a846",
+          "reason": "Fsys_Open address: reuse already checked callee-saved API pointer as affine base; no code growth"
+        },
+        {
+          "offset": 6830,
+          "before": "1036",
+          "after": "f436",
+          "reason": "Fsys_Open address low immediate = 0xf4; preserves original 16-bit ADDS width"
+        },
+        {
+          "offset": 6920,
+          "before": "d0870600",
+          "after": "cc890600",
+          "reason": "Exact libInfraFsys.so file size from official FW2.03 ELF"
+        },
+        {
+          "offset": 6928,
+          "before": "422ce001",
+          "after": "8ad1d16a",
+          "reason": "FNV4096 comparison value"
+        }
+      ]
+    },
+    {
+      "path": "sd_card_files/mods/AspectCrop.mod",
+      "bytes": 24336,
+      "sha256_before": "3910c320a3c2c0b3c057b2197a4ee629704b6abcd58f4d3294657840fb07bed7",
+      "sha256_after": "86f51ed690548096df700a1e296ac82b3cac870056ccff7fc4700c87f04d11ba",
+      "edits": [
+        {
+          "offset": 48,
+          "before": "b0b7a909",
+          "after": "d0045255",
+          "reason": "Recompute payload code FNV after native Fsys instruction/literal changes"
+        },
+        {
+          "offset": 10208,
+          "before": "0af1a00a",
+          "after": "0af20c2a",
+          "reason": "Fsys native RVA: preserve high anchor, change low ADD immediate 0xa0->0x20c"
+        },
+        {
+          "offset": 10252,
+          "before": "d0870600",
+          "after": "cc890600",
+          "reason": "Exact libInfraFsys.so file size from official FW2.03 ELF"
+        },
+        {
+          "offset": 10264,
+          "before": "422ce001",
+          "after": "8ad1d16a",
+          "reason": "FNV4096 comparison value"
+        },
+        {
+          "offset": 10292,
+          "before": "05f1540b",
+          "after": "05f2c01b",
+          "reason": "Fsys native RVA: preserve high anchor, change low ADD immediate 0x54->0x1c0"
+        },
+        {
+          "offset": 10310,
+          "before": "05f58e73",
+          "after": "05f28823",
+          "reason": "Fsys native RVA: preserve high anchor, change low ADD immediate 0x11c->0x288"
+        },
+        {
+          "offset": 10334,
+          "before": "09f59c79",
+          "after": "09f2a429",
+          "reason": "Fsys native RVA: preserve high anchor, change low ADD immediate 0x138->0x2a4"
+        },
+        {
+          "offset": 10356,
+          "before": "03f58e73",
+          "after": "03f28823",
+          "reason": "Fsys native RVA: preserve high anchor, change low ADD immediate 0x11c->0x288"
+        },
+        {
+          "offset": 10380,
+          "before": "06f58476",
+          "after": "06f27426",
+          "reason": "Fsys native RVA: preserve high anchor, change low ADD immediate 0x108->0x274"
+        },
+        {
+          "offset": 10398,
+          "before": "08f5d035",
+          "after": "06f20015",
+          "reason": "Fsys_Remove address: reuse already checked callee-saved API pointer as affine base; no code growth"
+        },
+        {
+          "offset": 10402,
+          "before": "7035",
+          "after": "6835",
+          "reason": "Fsys_Remove address low immediate = 0x68; preserves original 16-bit ADDS width"
+        },
+        {
+          "offset": 10422,
+          "before": "03f5ba73",
+          "after": "03f2e023",
+          "reason": "Fsys native RVA: preserve high anchor, change low ADD immediate 0x174->0x2e0"
+        },
+        {
+          "offset": 10444,
+          "before": "08f5f234",
+          "after": "05f58644",
+          "reason": "Fsys_Open address: reuse already checked callee-saved API pointer as affine base; no code growth"
+        },
+        {
+          "offset": 10448,
+          "before": "1034",
+          "after": "a034",
+          "reason": "Fsys_Open address low immediate = 0xa0; preserves original 16-bit ADDS width"
+        }
+      ]
+    },
+    {
+      "path": "payloads/boot_shell/core.bin",
+      "bytes": 13816,
+      "sha256_before": "bdb0e40228634eb7b9ebd6f391aaf8d97174f7652af4eff3fba12538509a4e32",
+      "sha256_after": "049109962d9924f5d03a47ec1dabaa1f97c4fcdf6ff5f4f710e6bba9114fd312",
+      "edits": [
+        {
+          "offset": 12,
+          "before": "bc9f1dad",
+          "after": "8737772e",
+          "reason": "Recompute payload code FNV after native Fsys instruction/literal changes"
+        },
+        {
+          "offset": 7074,
+          "before": "09f1a009",
+          "after": "09f20c29",
+          "reason": "Fsys native RVA: preserve high anchor, change low ADD immediate 0xa0->0x20c"
+        },
+        {
+          "offset": 7118,
+          "before": "05f15403",
+          "after": "05f2c013",
+          "reason": "Fsys native RVA: preserve high anchor, change low ADD immediate 0x54->0x1c0"
+        },
+        {
+          "offset": 7142,
+          "before": "05f58e75",
+          "after": "05f28825",
+          "reason": "Fsys native RVA: preserve high anchor, change low ADD immediate 0x11c->0x288"
+        },
+        {
+          "offset": 7168,
+          "before": "08f58e78",
+          "after": "08f28828",
+          "reason": "Fsys native RVA: preserve high anchor, change low ADD immediate 0x11c->0x288"
+        },
+        {
+          "offset": 7190,
+          "before": "03f58473",
+          "after": "03f27423",
+          "reason": "Fsys native RVA: preserve high anchor, change low ADD immediate 0x108->0x274"
+        },
+        {
+          "offset": 7210,
+          "before": "04f5f236",
+          "after": "05f5a846",
+          "reason": "Fsys_Open address: reuse already checked callee-saved API pointer as affine base; no code growth"
+        },
+        {
+          "offset": 7214,
+          "before": "1036",
+          "after": "f436",
+          "reason": "Fsys_Open address low immediate = 0xf4; preserves original 16-bit ADDS width"
+        },
+        {
+          "offset": 7360,
+          "before": "d0870600",
+          "after": "cc890600",
+          "reason": "Exact libInfraFsys.so file size from official FW2.03 ELF"
+        },
+        {
+          "offset": 7368,
+          "before": "422ce001",
+          "after": "8ad1d16a",
+          "reason": "FNV4096 comparison value"
+        }
+      ]
+    }
+  ],
+  "unknowns": [],
+  "runtime_unknowns": [
+    "Native SD import/sync/crop writes/audio file reads remain untested on a physical camera."
+  ],
+  "evidence": {
+    "200": {
+      "sha256": "cd5da9bd1698ff052b0fc721fa8740485a7db7852826aa7f6af14062ba880d9a",
+      "size": 427984,
+      "fnv4096": "0x1e02c42"
+    },
+    "203": {
+      "sha256": "90c6a1bf97c292634b00acb5b4c612e5120ed5996a281b683cec89010ace437b",
+      "size": 428492,
+      "fnv4096": "0x6ad1d18a"
+    }
+  }
+}

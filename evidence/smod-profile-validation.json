@@ -1,0 +1,54 @@
+{
+  "mode": "offline-only",
+  "files": [
+    {
+      "path": "sd_card_files/mods/AspectCrop.mod",
+      "sha256": "3910c320a3c2c0b3c057b2197a4ee629704b6abcd58f4d3294657840fb07bed7",
+      "edits": 56,
+      "changed_bytes": 156,
+      "hook_original_bytes_match_official_fw203": true,
+      "code_fnv": true,
+      "rlc1_fnv": true,
+      "rlc1_words": 54,
+      "layout_unchanged": true,
+      "source_unmodified": true
+    },
+    {
+      "path": "sd_card_files/mods/LookPicker.mod",
+      "sha256": "19b8a08792072e717c7913ecd824d0bfb58c9a5399280d853fe0946415e75db6",
+      "edits": 45,
+      "changed_bytes": 132,
+      "hook_original_bytes_match_official_fw203": true,
+      "code_fnv": true,
+      "rlc1_fnv": true,
+      "rlc1_words": 43,
+      "layout_unchanged": true,
+      "source_unmodified": true
+    },
+    {
+      "path": "sd_card_files/mods/MenuTouchFull.mod",
+      "sha256": "02dafd3f9c05d4cf32ea72f1261e6a5fc542fbbbcf1b9611cfca1642f23bff19",
+      "edits": 46,
+      "changed_bytes": 104,
+      "hook_original_bytes_match_official_fw203": true,
+      "code_fnv": true,
+      "rlc1_fnv": true,
+      "rlc1_words": 43,
+      "layout_unchanged": true,
+      "source_unmodified": true
+    },
+    {
+      "path": "sd_card_files/mods/ShutterSound.mod",
+      "sha256": "84b184deadbc0a9d59fe5496e44ef4ff7a84fe241346e4a29bf0b5ba9ea6c103",
+      "edits": 39,
+      "changed_bytes": 110,
+      "hook_original_bytes_match_official_fw203": true,
+      "code_fnv": true,
+      "rlc1_fnv": true,
+      "rlc1_words": 38,
+      "layout_unchanged": true,
+      "source_unmodified": true
+    }
+  ],
+  "hardware_tested": false
+}

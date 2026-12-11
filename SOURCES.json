@@ -1,0 +1,25 @@
+{
+  "upstream": {
+    "url": "https://github.com/waisiwei17/sony-a7c-open-plugin",
+    "tag": "v0.4.0",
+    "commit": "953e7a5a0a4f5737d0cf2e9d2b463e5134f8742c",
+    "license": "PolyForm Noncommercial 1.0.0; see LICENSE and NOTICE"
+  },
+  "reference": {
+    "url": "https://github.com/tinthien7918/sony-a7c-lut-and-menu",
+    "commit": "631068c03e4a43734347eb66503d55797da798a6",
+    "notice": "Reference license does not replace the original upstream terms"
+  },
+  "transport": {
+    "url": "https://github.com/dino2048/zv-e10-toolkit",
+    "commit": "7f1acbe6a8b5c7f074583d90663729ca30f4cdd4",
+    "license": "MIT"
+  },
+  "validation": {
+    "original_local_tests_passed": 53,
+    "camera_validation": "NOT PERFORMED",
+    "source_only": false,
+    "runtime_artifact": "artifacts/A7C-v0.4.0-FW2.03-Runtime-Experimental.zip",
+    "runtime_sha256": "7ffa99a954ca8d25c180455e068f9fcb0f5ab8f84a377732d4ddacf1178d988d"
+  }
+}

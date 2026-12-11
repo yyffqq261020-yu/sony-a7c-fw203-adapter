@@ -1,0 +1,804 @@
+{
+  "native_functions": {
+    "Fsys_GetMountDrives": {
+      "source_rva": "0x188a0",
+      "target_rva": "0x18a0c",
+      "function_size": 180,
+      "identical_prologue": "26490120f8b57944"
+    },
+    "Fsys_Close": {
+      "source_rva": "0x18e54",
+      "target_rva": "0x18fc0",
+      "function_size": 200,
+      "identical_prologue": "2c49f0b5044683b0"
+    },
+    "Fsys_Read": {
+      "source_rva": "0x18f1c",
+      "target_rva": "0x19088",
+      "function_size": 540,
+      "identical_prologue": "2de9f04f0e467f49"
+    },
+    "Fsys_Write": {
+      "source_rva": "0x19138",
+      "target_rva": "0x192a4",
+      "function_size": 248,
+      "identical_prologue": "2de9f0430e463749"
+    },
+    "Fsys_FindFirst": {
+      "source_rva": "0x19d1c",
+      "target_rva": "0x19e88",
+      "function_size": 492,
+      "identical_prologue": "2de9f0438846adf5"
+    },
+    "Fsys_FindNext": {
+      "source_rva": "0x19f08",
+      "target_rva": "0x1a074",
+      "function_size": 360,
+      "identical_prologue": "54492de9f8430446"
+    },
+    "Fsys_Remove": {
+      "source_rva": "0x1a070",
+      "target_rva": "0x1a1dc",
+      "function_size": 488,
+      "identical_prologue": "f0b5adf58a6d7349"
+    },
+    "Fsys_Mkdir": {
+      "source_rva": "0x1a774",
+      "target_rva": "0x1a8e0",
+      "function_size": 500,
+      "identical_prologue": "f0b5adf58a6d7649"
+    },
+    "Fsys_Open": {
+      "source_rva": "0x1e410",
+      "target_rva": "0x1e57c",
+      "function_size": 256,
+      "identical_prologue": "2de9f0430d463949"
+    }
+  },
+  "components": {
+    "LookPicker.mod": {
+      "source": {
+        "signature_checks": [
+          {
+            "call_offset": "0x1d52",
+            "symbol": "Fsys_GetMountDrives",
+            "rva": "0x188a0",
+            "guard_bytes": "26490120f8b57944"
+          },
+          {
+            "call_offset": "0x1d74",
+            "symbol": "Fsys_Close",
+            "rva": "0x18e54",
+            "guard_bytes": "2c49f0b5044683b0"
+          },
+          {
+            "call_offset": "0x1d86",
+            "symbol": "Fsys_Read",
+            "rva": "0x18f1c",
+            "guard_bytes": "2de9f04f0e467f49"
+          },
+          {
+            "call_offset": "0x1d9c",
+            "symbol": "Fsys_FindFirst",
+            "rva": "0x19d1c",
+            "guard_bytes": "2de9f0438846adf5"
+          },
+          {
+            "call_offset": "0x1db4",
+            "symbol": "Fsys_FindNext",
+            "rva": "0x19f08",
+            "guard_bytes": "54492de9f8430446"
+          },
+          {
+            "call_offset": "0x1dc8",
+            "symbol": "Fsys_Open",
+            "rva": "0x1e410",
+            "guard_bytes": "2de9f0430d463949"
+          }
+        ],
+        "api_pointer_stores": [
+          {
+            "instruction_offset": "0x1df2",
+            "value": "0x300188a1",
+            "rva": "0x188a1",
+            "instruction": "str.w sb, [r3, #0x240]"
+          },
+          {
+            "instruction_offset": "0x1df6",
+            "value": "0x30018e55",
+            "rva": "0x18e55",
+            "instruction": "str.w sl, [r3, #0x24c]"
+          },
+          {
+            "instruction_offset": "0x1dfa",
+            "value": "0x30018f1d",
+            "rva": "0x18f1d",
+            "instruction": "str.w r5, [r3, #0x248]"
+          },
+          {
+            "instruction_offset": "0x1dfe",
+            "value": "0x30019d1d",
+            "rva": "0x19d1d",
+            "instruction": "str.w r8, [r3, #0x250]"
+          },
+          {
+            "instruction_offset": "0x1e02",
+            "value": "0x30019f09",
+            "rva": "0x19f09",
+            "instruction": "str.w r2, [r3, #0x254]"
+          },
+          {
+            "instruction_offset": "0x1e06",
+            "value": "0x3001e411",
+            "rva": "0x1e411",
+            "instruction": "str.w r6, [r3, #0x244]"
+          }
+        ],
+        "steps": 59,
+        "scope": "Only the resolver's all-signatures-match control path, not hardware execution or filesystem operations."
+      },
+      "target": {
+        "signature_checks": [
+          {
+            "call_offset": "0x1d52",
+            "symbol": "Fsys_GetMountDrives",
+            "rva": "0x18a0c",
+            "guard_bytes": "26490120f8b57944"
+          },
+          {
+            "call_offset": "0x1d74",
+            "symbol": "Fsys_Close",
+            "rva": "0x18fc0",
+            "guard_bytes": "2c49f0b5044683b0"
+          },
+          {
+            "call_offset": "0x1d86",
+            "symbol": "Fsys_Read",
+            "rva": "0x19088",
+            "guard_bytes": "2de9f04f0e467f49"
+          },
+          {
+            "call_offset": "0x1d9c",
+            "symbol": "Fsys_FindFirst",
+            "rva": "0x19e88",
+            "guard_bytes": "2de9f0438846adf5"
+          },
+          {
+            "call_offset": "0x1db4",
+            "symbol": "Fsys_FindNext",
+            "rva": "0x1a074",
+            "guard_bytes": "54492de9f8430446"
+          },
+          {
+            "call_offset": "0x1dc8",
+            "symbol": "Fsys_Open",
+            "rva": "0x1e57c",
+            "guard_bytes": "2de9f0430d463949"
+          }
+        ],
+        "api_pointer_stores": [
+          {
+            "instruction_offset": "0x1df2",
+            "value": "0x30018a0d",
+            "rva": "0x18a0d",
+            "instruction": "str.w sb, [r3, #0x240]"
+          },
+          {
+            "instruction_offset": "0x1df6",
+            "value": "0x30018fc1",
+            "rva": "0x18fc1",
+            "instruction": "str.w sl, [r3, #0x24c]"
+          },
+          {
+            "instruction_offset": "0x1dfa",
+            "value": "0x30019089",
+            "rva": "0x19089",
+            "instruction": "str.w r5, [r3, #0x248]"
+          },
+          {
+            "instruction_offset": "0x1dfe",
+            "value": "0x30019e89",
+            "rva": "0x19e89",
+            "instruction": "str.w r8, [r3, #0x250]"
+          },
+          {
+            "instruction_offset": "0x1e02",
+            "value": "0x3001a075",
+            "rva": "0x1a075",
+            "instruction": "str.w r2, [r3, #0x254]"
+          },
+          {
+            "instruction_offset": "0x1e06",
+            "value": "0x3001e57d",
+            "rva": "0x1e57d",
+            "instruction": "str.w r6, [r3, #0x244]"
+          }
+        ],
+        "steps": 59,
+        "scope": "Only the resolver's all-signatures-match control path, not hardware execution or filesystem operations."
+      },
+      "hash_comparison": {
+        "file_offset": "0x1e2c",
+        "source": "0x50b453f6",
+        "target": "0xaaca868e",
+        "pre_multiply_domain": true
+      }
+    },
+    "ShutterSound.mod": {
+      "source": {
+        "signature_checks": [
+          {
+            "call_offset": "0x1a3a",
+            "symbol": "Fsys_GetMountDrives",
+            "rva": "0x188a0",
+            "guard_bytes": "26490120f8b57944"
+          },
+          {
+            "call_offset": "0x1a64",
+            "symbol": "Fsys_Close",
+            "rva": "0x18e54",
+            "guard_bytes": "2c49f0b5044683b0"
+          },
+          {
+            "call_offset": "0x1a76",
+            "symbol": "Fsys_Read",
+            "rva": "0x18f1c",
+            "guard_bytes": "2de9f04f0e467f49"
+          },
+          {
+            "call_offset": "0x1a8c",
+            "symbol": "Fsys_FindFirst",
+            "rva": "0x19d1c",
+            "guard_bytes": "2de9f0438846adf5"
+          },
+          {
+            "call_offset": "0x1aa2",
+            "symbol": "Fsys_FindNext",
+            "rva": "0x19f08",
+            "guard_bytes": "54492de9f8430446"
+          },
+          {
+            "call_offset": "0x1ab6",
+            "symbol": "Fsys_Open",
+            "rva": "0x1e410",
+            "guard_bytes": "2de9f0430d463949"
+          }
+        ],
+        "api_pointer_stores": [
+          {
+            "instruction_offset": "0x1ad0",
+            "value": "0x300188a1",
+            "rva": "0x188a1",
+            "instruction": "str.w r1, [r3, #0x3a4]"
+          },
+          {
+            "instruction_offset": "0x1ae0",
+            "value": "0x30018e55",
+            "rva": "0x18e55",
+            "instruction": "str.w r1, [r3, #0x3b0]"
+          },
+          {
+            "instruction_offset": "0x1ae4",
+            "value": "0x30019f09",
+            "rva": "0x19f09",
+            "instruction": "str.w r2, [r3, #0x3b8]"
+          },
+          {
+            "instruction_offset": "0x1af2",
+            "value": "0x30018f1d",
+            "rva": "0x18f1d",
+            "instruction": "str.w r5, [r3, #0x3ac]"
+          },
+          {
+            "instruction_offset": "0x1af6",
+            "value": "0x30019d1d",
+            "rva": "0x19d1d",
+            "instruction": "str.w r1, [r3, #0x3b4]"
+          },
+          {
+            "instruction_offset": "0x1afa",
+            "value": "0x3001e411",
+            "rva": "0x1e411",
+            "instruction": "str.w r6, [r3, #0x3a8]"
+          }
+        ],
+        "steps": 62,
+        "scope": "Only the resolver's all-signatures-match control path, not hardware execution or filesystem operations."
+      },
+      "target": {
+        "signature_checks": [
+          {
+            "call_offset": "0x1a3a",
+            "symbol": "Fsys_GetMountDrives",
+            "rva": "0x18a0c",
+            "guard_bytes": "26490120f8b57944"
+          },
+          {
+            "call_offset": "0x1a64",
+            "symbol": "Fsys_Close",
+            "rva": "0x18fc0",
+            "guard_bytes": "2c49f0b5044683b0"
+          },
+          {
+            "call_offset": "0x1a76",
+            "symbol": "Fsys_Read",
+            "rva": "0x19088",
+            "guard_bytes": "2de9f04f0e467f49"
+          },
+          {
+            "call_offset": "0x1a8c",
+            "symbol": "Fsys_FindFirst",
+            "rva": "0x19e88",
+            "guard_bytes": "2de9f0438846adf5"
+          },
+          {
+            "call_offset": "0x1aa2",
+            "symbol": "Fsys_FindNext",
+            "rva": "0x1a074",
+            "guard_bytes": "54492de9f8430446"
+          },
+          {
+            "call_offset": "0x1ab6",
+            "symbol": "Fsys_Open",
+            "rva": "0x1e57c",
+            "guard_bytes": "2de9f0430d463949"
+          }
+        ],
+        "api_pointer_stores": [
+          {
+            "instruction_offset": "0x1ad0",
+            "value": "0x30018a0d",
+            "rva": "0x18a0d",
+            "instruction": "str.w r1, [r3, #0x3a4]"
+          },
+          {
+            "instruction_offset": "0x1ae0",
+            "value": "0x30018fc1",
+            "rva": "0x18fc1",
+            "instruction": "str.w r1, [r3, #0x3b0]"
+          },
+          {
+            "instruction_offset": "0x1ae4",
+            "value": "0x3001a075",
+            "rva": "0x1a075",
+            "instruction": "str.w r2, [r3, #0x3b8]"
+          },
+          {
+            "instruction_offset": "0x1af2",
+            "value": "0x30019089",
+            "rva": "0x19089",
+            "instruction": "str.w r5, [r3, #0x3ac]"
+          },
+          {
+            "instruction_offset": "0x1af6",
+            "value": "0x30019e89",
+            "rva": "0x19e89",
+            "instruction": "str.w r1, [r3, #0x3b4]"
+          },
+          {
+            "instruction_offset": "0x1afa",
+            "value": "0x3001e57d",
+            "rva": "0x1e57d",
+            "instruction": "str.w r6, [r3, #0x3a8]"
+          }
+        ],
+        "steps": 62,
+        "scope": "Only the resolver's all-signatures-match control path, not hardware execution or filesystem operations."
+      },
+      "hash_comparison": {
+        "file_offset": "0x1b10",
+        "source": "0x1e02c42",
+        "target": "0x6ad1d18a",
+        "pre_multiply_domain": false
+      }
+    },
+    "AspectCrop.mod": {
+      "source": {
+        "signature_checks": [
+          {
+            "call_offset": "0x27ec",
+            "symbol": "Fsys_GetMountDrives",
+            "rva": "0x188a0",
+            "guard_bytes": "26490120f8b57944"
+          },
+          {
+            "call_offset": "0x283e",
+            "symbol": "Fsys_Close",
+            "rva": "0x18e54",
+            "guard_bytes": "2c49f0b5044683b0"
+          },
+          {
+            "call_offset": "0x2852",
+            "symbol": "Fsys_Read",
+            "rva": "0x18f1c",
+            "guard_bytes": "2de9f04f0e467f49"
+          },
+          {
+            "call_offset": "0x2868",
+            "symbol": "Fsys_Write",
+            "rva": "0x19138",
+            "guard_bytes": "2de9f0430e463749"
+          },
+          {
+            "call_offset": "0x2880",
+            "symbol": "Fsys_FindFirst",
+            "rva": "0x19d1c",
+            "guard_bytes": "2de9f0438846adf5"
+          },
+          {
+            "call_offset": "0x2896",
+            "symbol": "Fsys_FindNext",
+            "rva": "0x19f08",
+            "guard_bytes": "54492de9f8430446"
+          },
+          {
+            "call_offset": "0x28aa",
+            "symbol": "Fsys_Remove",
+            "rva": "0x1a070",
+            "guard_bytes": "f0b5adf58a6d7349"
+          },
+          {
+            "call_offset": "0x28c2",
+            "symbol": "Fsys_Mkdir",
+            "rva": "0x1a774",
+            "guard_bytes": "f0b5adf58a6d7649"
+          },
+          {
+            "call_offset": "0x28da",
+            "symbol": "Fsys_Open",
+            "rva": "0x1e410",
+            "guard_bytes": "2de9f0430d463949"
+          }
+        ],
+        "api_pointer_stores": [
+          {
+            "instruction_offset": "0x2914",
+            "value": "0x3001a775",
+            "rva": "0x1a775",
+            "instruction": "str.w r3, [r2, #0x1e8]"
+          },
+          {
+            "instruction_offset": "0x291a",
+            "value": "0x300188a1",
+            "rva": "0x188a1",
+            "instruction": "str.w sl, [r2, #0x1cc]"
+          },
+          {
+            "instruction_offset": "0x291e",
+            "value": "0x30018e55",
+            "rva": "0x18e55",
+            "instruction": "str.w fp, [r2, #0x1dc]"
+          },
+          {
+            "instruction_offset": "0x2922",
+            "value": "0x30018f1d",
+            "rva": "0x18f1d",
+            "instruction": "str.w r1, [r2, #0x1d4]"
+          },
+          {
+            "instruction_offset": "0x2926",
+            "value": "0x30019139",
+            "rva": "0x19139",
+            "instruction": "str.w sb, [r2, #0x1d8]"
+          },
+          {
+            "instruction_offset": "0x292a",
+            "value": "0x30019d1d",
+            "rva": "0x19d1d",
+            "instruction": "str.w r8, [r2, #0x1e0]"
+          },
+          {
+            "instruction_offset": "0x292e",
+            "value": "0x30019f09",
+            "rva": "0x19f09",
+            "instruction": "str.w r6, [r2, #0x1e4]"
+          },
+          {
+            "instruction_offset": "0x2932",
+            "value": "0x3001a071",
+            "rva": "0x1a071",
+            "instruction": "str.w r5, [r2, #0x1ec]"
+          },
+          {
+            "instruction_offset": "0x2936",
+            "value": "0x3001e411",
+            "rva": "0x1e411",
+            "instruction": "str.w r4, [r2, #0x1d0]"
+          }
+        ],
+        "steps": 94,
+        "scope": "Only the resolver's all-signatures-match control path, not hardware execution or filesystem operations."
+      },
+      "target": {
+        "signature_checks": [
+          {
+            "call_offset": "0x27ec",
+            "symbol": "Fsys_GetMountDrives",
+            "rva": "0x18a0c",
+            "guard_bytes": "26490120f8b57944"
+          },
+          {
+            "call_offset": "0x283e",
+            "symbol": "Fsys_Close",
+            "rva": "0x18fc0",
+            "guard_bytes": "2c49f0b5044683b0"
+          },
+          {
+            "call_offset": "0x2852",
+            "symbol": "Fsys_Read",
+            "rva": "0x19088",
+            "guard_bytes": "2de9f04f0e467f49"
+          },
+          {
+            "call_offset": "0x2868",
+            "symbol": "Fsys_Write",
+            "rva": "0x192a4",
+            "guard_bytes": "2de9f0430e463749"
+          },
+          {
+            "call_offset": "0x2880",
+            "symbol": "Fsys_FindFirst",
+            "rva": "0x19e88",
+            "guard_bytes": "2de9f0438846adf5"
+          },
+          {
+            "call_offset": "0x2896",
+            "symbol": "Fsys_FindNext",
+            "rva": "0x1a074",
+            "guard_bytes": "54492de9f8430446"
+          },
+          {
+            "call_offset": "0x28aa",
+            "symbol": "Fsys_Remove",
+            "rva": "0x1a1dc",
+            "guard_bytes": "f0b5adf58a6d7349"
+          },
+          {
+            "call_offset": "0x28c2",
+            "symbol": "Fsys_Mkdir",
+            "rva": "0x1a8e0",
+            "guard_bytes": "f0b5adf58a6d7649"
+          },
+          {
+            "call_offset": "0x28da",
+            "symbol": "Fsys_Open",
+            "rva": "0x1e57c",
+            "guard_bytes": "2de9f0430d463949"
+          }
+        ],
+        "api_pointer_stores": [
+          {
+            "instruction_offset": "0x2914",
+            "value": "0x3001a8e1",
+            "rva": "0x1a8e1",
+            "instruction": "str.w r3, [r2, #0x1e8]"
+          },
+          {
+            "instruction_offset": "0x291a",
+            "value": "0x30018a0d",
+            "rva": "0x18a0d",
+            "instruction": "str.w sl, [r2, #0x1cc]"
+          },
+          {
+            "instruction_offset": "0x291e",
+            "value": "0x30018fc1",
+            "rva": "0x18fc1",
+            "instruction": "str.w fp, [r2, #0x1dc]"
+          },
+          {
+            "instruction_offset": "0x2922",
+            "value": "0x30019089",
+            "rva": "0x19089",
+            "instruction": "str.w r1, [r2, #0x1d4]"
+          },
+          {
+            "instruction_offset": "0x2926",
+            "value": "0x300192a5",
+            "rva": "0x192a5",
+            "instruction": "str.w sb, [r2, #0x1d8]"
+          },
+          {
+            "instruction_offset": "0x292a",
+            "value": "0x30019e89",
+            "rva": "0x19e89",
+            "instruction": "str.w r8, [r2, #0x1e0]"
+          },
+          {
+            "instruction_offset": "0x292e",
+            "value": "0x3001a075",
+            "rva": "0x1a075",
+            "instruction": "str.w r6, [r2, #0x1e4]"
+          },
+          {
+            "instruction_offset": "0x2932",
+            "value": "0x3001a1dd",
+            "rva": "0x1a1dd",
+            "instruction": "str.w r5, [r2, #0x1ec]"
+          },
+          {
+            "instruction_offset": "0x2936",
+            "value": "0x3001e57d",
+            "rva": "0x1e57d",
+            "instruction": "str.w r4, [r2, #0x1d0]"
+          }
+        ],
+        "steps": 94,
+        "scope": "Only the resolver's all-signatures-match control path, not hardware execution or filesystem operations."
+      },
+      "hash_comparison": {
+        "file_offset": "0x2818",
+        "source": "0x1e02c42",
+        "target": "0x6ad1d18a",
+        "pre_multiply_domain": false
+      }
+    },
+    "core.bin": {
+      "source": {
+        "signature_checks": [
+          {
+            "call_offset": "0x1bac",
+            "symbol": "Fsys_GetMountDrives",
+            "rva": "0x188a0",
+            "guard_bytes": "26490120f8b57944"
+          },
+          {
+            "call_offset": "0x1bda",
+            "symbol": "Fsys_Close",
+            "rva": "0x18e54",
+            "guard_bytes": "2c49f0b5044683b0"
+          },
+          {
+            "call_offset": "0x1bf4",
+            "symbol": "Fsys_Read",
+            "rva": "0x18f1c",
+            "guard_bytes": "2de9f04f0e467f49"
+          },
+          {
+            "call_offset": "0x1c0a",
+            "symbol": "Fsys_FindFirst",
+            "rva": "0x19d1c",
+            "guard_bytes": "2de9f0438846adf5"
+          },
+          {
+            "call_offset": "0x1c22",
+            "symbol": "Fsys_FindNext",
+            "rva": "0x19f08",
+            "guard_bytes": "54492de9f8430446"
+          },
+          {
+            "call_offset": "0x1c36",
+            "symbol": "Fsys_Open",
+            "rva": "0x1e410",
+            "guard_bytes": "2de9f0430d463949"
+          }
+        ],
+        "api_pointer_stores": [
+          {
+            "instruction_offset": "0x1c4a",
+            "value": "0x300188a1",
+            "rva": "0x188a1",
+            "instruction": "str.w r1, [r2, #0xacc]"
+          },
+          {
+            "instruction_offset": "0x1c60",
+            "value": "0x30018e55",
+            "rva": "0x18e55",
+            "instruction": "str.w r1, [r2, #0xae0]"
+          },
+          {
+            "instruction_offset": "0x1c64",
+            "value": "0x30019f09",
+            "rva": "0x19f09",
+            "instruction": "str.w r3, [r2, #0xad4]"
+          },
+          {
+            "instruction_offset": "0x1c72",
+            "value": "0x30018f1d",
+            "rva": "0x18f1d",
+            "instruction": "str.w r5, [r2, #0xadc]"
+          },
+          {
+            "instruction_offset": "0x1c76",
+            "value": "0x30019d1d",
+            "rva": "0x19d1d",
+            "instruction": "str.w r1, [r2, #0xad0]"
+          },
+          {
+            "instruction_offset": "0x1c7a",
+            "value": "0x3001e411",
+            "rva": "0x1e411",
+            "instruction": "str.w r6, [r2, #0xad8]"
+          }
+        ],
+        "steps": 69,
+        "scope": "Only the resolver's all-signatures-match control path, not hardware execution or filesystem operations."
+      },
+      "target": {
+        "signature_checks": [
+          {
+            "call_offset": "0x1bac",
+            "symbol": "Fsys_GetMountDrives",
+            "rva": "0x18a0c",
+            "guard_bytes": "26490120f8b57944"
+          },
+          {
+            "call_offset": "0x1bda",
+            "symbol": "Fsys_Close",
+            "rva": "0x18fc0",
+            "guard_bytes": "2c49f0b5044683b0"
+          },
+          {
+            "call_offset": "0x1bf4",
+            "symbol": "Fsys_Read",
+            "rva": "0x19088",
+            "guard_bytes": "2de9f04f0e467f49"
+          },
+          {
+            "call_offset": "0x1c0a",
+            "symbol": "Fsys_FindFirst",
+            "rva": "0x19e88",
+            "guard_bytes": "2de9f0438846adf5"
+          },
+          {
+            "call_offset": "0x1c22",
+            "symbol": "Fsys_FindNext",
+            "rva": "0x1a074",
+            "guard_bytes": "54492de9f8430446"
+          },
+          {
+            "call_offset": "0x1c36",
+            "symbol": "Fsys_Open",
+            "rva": "0x1e57c",
+            "guard_bytes": "2de9f0430d463949"
+          }
+        ],
+        "api_pointer_stores": [
+          {
+            "instruction_offset": "0x1c4a",
+            "value": "0x30018a0d",
+            "rva": "0x18a0d",
+            "instruction": "str.w r1, [r2, #0xacc]"
+          },
+          {
+            "instruction_offset": "0x1c60",
+            "value": "0x30018fc1",
+            "rva": "0x18fc1",
+            "instruction": "str.w r1, [r2, #0xae0]"
+          },
+          {
+            "instruction_offset": "0x1c64",
+            "value": "0x3001a075",
+            "rva": "0x1a075",
+            "instruction": "str.w r3, [r2, #0xad4]"
+          },
+          {
+            "instruction_offset": "0x1c72",
+            "value": "0x30019089",
+            "rva": "0x19089",
+            "instruction": "str.w r5, [r2, #0xadc]"
+          },
+          {
+            "instruction_offset": "0x1c76",
+            "value": "0x30019e89",
+            "rva": "0x19e89",
+            "instruction": "str.w r1, [r2, #0xad0]"
+          },
+          {
+            "instruction_offset": "0x1c7a",
+            "value": "0x3001e57d",
+            "rva": "0x1e57d",
+            "instruction": "str.w r6, [r2, #0xad8]"
+          }
+        ],
+        "steps": 69,
+        "scope": "Only the resolver's all-signatures-match control path, not hardware execution or filesystem operations."
+      },
+      "hash_comparison": {
+        "file_offset": "0x1cc8",
+        "source": "0x1e02c42",
+        "target": "0x6ad1d18a",
+        "pre_multiply_domain": false
+      }
+    }
+  }
+}

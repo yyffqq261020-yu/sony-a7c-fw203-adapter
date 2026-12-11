@@ -1,0 +1,343 @@
+{
+  "files": [
+    {
+      "path": "payloads/boot_shell/a7c_preload.so",
+      "sha256_before": "1ec462778989084e71c918aada0051a17f05952cd0fa431599616eb0a02f1491",
+      "sha256_after": "86564e7ab648e5b829ceb463e9b3c445d6a0e94afabfa163a2201a72de08bf28",
+      "edits": [
+        {
+          "offset": 1227,
+          "before": "33393131395f30352e32303231313131353031",
+          "after": "33393131395f30382e32303236303133313031",
+          "reason": "Exact same-length embedded firmware lock; retain shipped v0.4.0 bsa_server and plan_a_plus behavior"
+        }
+      ]
+    },
+    {
+      "path": "payloads/boot_shell/a7c_bootd.elf",
+      "sha256_before": "edb3f4770e5b433c387df953a03ac832d795abe4a8f88cef3af7be7cd97fd803",
+      "sha256_after": "02f7135926376c3ad447ea3df67b32b4421bfdd711cbc022d63c9a50880dcc43",
+      "edits": [
+        {
+          "offset": 15243,
+          "before": "33393131395f30352e32303231313131353031",
+          "after": "33393131395f30382e32303236303133313031",
+          "reason": "Exact same-length embedded firmware lock; retain shipped v0.4.0 bsa_server and plan_a_plus behavior"
+        }
+      ]
+    },
+    {
+      "path": "payloads/boot_shell/core.bin",
+      "sha256_before": "1aa2cf7c56074a6eb5189587d4db5c13d206bb3e1911027095c3d5c2e58829d3",
+      "sha256_after": "bdb0e40228634eb7b9ebd6f391aaf8d97174f7652af4eff3fba12538509a4e32",
+      "edits": [
+        {
+          "offset": 620,
+          "before": "50453816",
+          "after": "005f3816",
+          "reason": "MLV2_V1_ANCHOR from paired A7C headers; reference base 0x155e6000"
+        },
+        {
+          "offset": 2660,
+          "before": "a00e1a07",
+          "after": "10521a07",
+          "reason": "g_pEvtMgr dynsym; core libObj reference base is 0x05d18000"
+        },
+        {
+          "offset": 2664,
+          "before": "110b5b06",
+          "after": "e9825b06",
+          "reason": "EventC1Emhh dynsym + core reference base"
+        },
+        {
+          "offset": 2672,
+          "before": "bd205b06",
+          "after": "95985b06",
+          "reason": "EventManager::push dynsym + core reference base"
+        },
+        {
+          "offset": 3380,
+          "before": "857c7615",
+          "after": "ed817615",
+          "reason": "SetText source macro 0x181c84 -> 0x1821ec; Thumb bit preserved"
+        },
+        {
+          "offset": 10896,
+          "before": "857c7615",
+          "after": "ed817615",
+          "reason": "Second independently loaded SetText literal"
+        },
+        {
+          "offset": 2612,
+          "before": "a3f19c73a3f6cf13",
+          "after": "40f64143c0f2e253",
+          "reason": "Replace old anchor-derived operator new calculation with MOVW/MOVT 0x05e20c41; 8 bytes, same registers/flags and no layout change"
+        }
+      ]
+    },
+    {
+      "path": "payloads/boot_shell/mlv2.req",
+      "sha256_before": "c82c08ae6ad6694d369d795d9e041574ab8496afc23b1c21e83b88c01c2a2e1e",
+      "sha256_after": "942be6ca8339e51fa26f87a360e3c1470b7495e42c358d4e4f144041ee117d5b",
+      "edits": [
+        {
+          "offset": 824,
+          "before": "7deb7615",
+          "after": "0df17615",
+          "reason": "MLV2_SET_MODE_OFF 0x188b7c -> 0x18910c, source and target function identity"
+        },
+        {
+          "offset": 912,
+          "before": "f102de15",
+          "after": "d16bde15",
+          "reason": "set_root continuation +0x11, paired hook bytes"
+        },
+        {
+          "offset": 916,
+          "before": "fd02de15",
+          "after": "dd6bde15",
+          "reason": "set_root branch continuation +0x1d"
+        },
+        {
+          "offset": 940,
+          "before": "2707de15",
+          "after": "0770de15",
+          "reason": "refresh continuation +0x0f"
+        },
+        {
+          "offset": 992,
+          "before": "e50cde15",
+          "after": "c575de15",
+          "reason": "openLevel2Popup continuation +9"
+        }
+      ]
+    },
+    {
+      "path": "payloads/boot_shell/mlv2_guard",
+      "sha256_before": "f31dd44b4998af4787d807fc737c4656eec2463ab20742797ddf2be9459ca5b5",
+      "sha256_after": "af4ff128466dd617882b4e304960408702d54f59f8de6467beeedcebcefb36d5",
+      "edits": [
+        {
+          "offset": 3540,
+          "before": "2e0ea0e3",
+          "after": "c00b06e3",
+          "reason": "ARM immediate for view hook/rectangle offset; reference mlv2_guard.c A7C branch; exact donor guard cross-check"
+        },
+        {
+          "offset": 3588,
+          "before": "080305e3",
+          "after": "600406e3",
+          "reason": "ARM immediate for view hook/rectangle offset; reference mlv2_guard.c A7C branch; exact donor guard cross-check"
+        },
+        {
+          "offset": 4272,
+          "before": "2e3ea0e3",
+          "after": "c03b06e3",
+          "reason": "ARM immediate for view hook/rectangle offset; reference mlv2_guard.c A7C branch; exact donor guard cross-check"
+        },
+        {
+          "offset": 4380,
+          "before": "183700e3",
+          "after": "f83f06e3",
+          "reason": "ARM immediate for view hook/rectangle offset; reference mlv2_guard.c A7C branch; exact donor guard cross-check"
+        },
+        {
+          "offset": 4424,
+          "before": "dc3c00e3",
+          "after": "bc3507e3",
+          "reason": "ARM immediate for view hook/rectangle offset; reference mlv2_guard.c A7C branch; exact donor guard cross-check"
+        },
+        {
+          "offset": 4468,
+          "before": "083305e3",
+          "after": "603406e3",
+          "reason": "ARM immediate for view hook/rectangle offset; reference mlv2_guard.c A7C branch; exact donor guard cross-check"
+        },
+        {
+          "offset": 4512,
+          "before": "883305e3",
+          "after": "e03406e3",
+          "reason": "ARM immediate for view hook/rectangle offset; reference mlv2_guard.c A7C branch; exact donor guard cross-check"
+        },
+        {
+          "offset": 5240,
+          "before": "088305e3",
+          "after": "608406e3",
+          "reason": "ARM immediate for view hook/rectangle offset; reference mlv2_guard.c A7C branch; exact donor guard cross-check"
+        },
+        {
+          "offset": 5244,
+          "before": "885305e3",
+          "after": "e05406e3",
+          "reason": "ARM immediate for view hook/rectangle offset; reference mlv2_guard.c A7C branch; exact donor guard cross-check"
+        },
+        {
+          "offset": 5268,
+          "before": "2e9ea0e3",
+          "after": "c09b06e3",
+          "reason": "ARM immediate for view hook/rectangle offset; reference mlv2_guard.c A7C branch; exact donor guard cross-check"
+        },
+        {
+          "offset": 5272,
+          "before": "18e700e3",
+          "after": "f8ef06e3",
+          "reason": "ARM immediate for view hook/rectangle offset; reference mlv2_guard.c A7C branch; exact donor guard cross-check"
+        },
+        {
+          "offset": 5276,
+          "before": "dc0c00e3",
+          "after": "bc0507e3",
+          "reason": "ARM immediate for view hook/rectangle offset; reference mlv2_guard.c A7C branch; exact donor guard cross-check"
+        },
+        {
+          "offset": 5796,
+          "before": "d83205e3",
+          "after": "303406e3",
+          "reason": "ARM immediate for view hook/rectangle offset; reference mlv2_guard.c A7C branch; exact donor guard cross-check"
+        },
+        {
+          "offset": 5856,
+          "before": "088305e3",
+          "after": "608406e3",
+          "reason": "ARM immediate for view hook/rectangle offset; reference mlv2_guard.c A7C branch; exact donor guard cross-check"
+        },
+        {
+          "offset": 5900,
+          "before": "583305e3",
+          "after": "b03406e3",
+          "reason": "ARM immediate for view hook/rectangle offset; reference mlv2_guard.c A7C branch; exact donor guard cross-check"
+        },
+        {
+          "offset": 5952,
+          "before": "885305e3",
+          "after": "e05406e3",
+          "reason": "ARM immediate for view hook/rectangle offset; reference mlv2_guard.c A7C branch; exact donor guard cross-check"
+        }
+      ]
+    },
+    {
+      "path": "payloads/boot_shell/zvc_fl4.ko",
+      "sha256_before": "cc8bc5de7c0db6a613d11c8b2556f6ad621f3a865814607bc5153db853649963",
+      "sha256_after": "fc3f551bcc72edf1d6a38dc0be80074ad302815d3f3cee5e6efe573872ba84f0",
+      "edits": [
+        {
+          "offset": 1964,
+          "before": "2ac5e363",
+          "after": "1ac0e363",
+          "reason": "Published donor FW2.03 RTOS address/branch/prologue delta; stock patch sites checked in av-cam.bin"
+        },
+        {
+          "offset": 2088,
+          "before": "dedcdf63",
+          "after": "06d2df63",
+          "reason": "Published donor FW2.03 RTOS address/branch/prologue delta; stock patch sites checked in av-cam.bin"
+        },
+        {
+          "offset": 6104,
+          "before": "8930c463",
+          "after": "252ac463",
+          "reason": "Published donor FW2.03 RTOS address/branch/prologue delta; stock patch sites checked in av-cam.bin"
+        },
+        {
+          "offset": 6444,
+          "before": "9fdedf63",
+          "after": "5fd9df63",
+          "reason": "Published donor FW2.03 RTOS address/branch/prologue delta; stock patch sites checked in av-cam.bin"
+        },
+        {
+          "offset": 6448,
+          "before": "6594b163",
+          "after": "317ab163",
+          "reason": "Published donor FW2.03 RTOS address/branch/prologue delta; stock patch sites checked in av-cam.bin"
+        },
+        {
+          "offset": 6452,
+          "before": "f3fce263",
+          "after": "5ff2e263",
+          "reason": "Published donor FW2.03 RTOS address/branch/prologue delta; stock patch sites checked in av-cam.bin"
+        },
+        {
+          "offset": 6496,
+          "before": "c8b2b963",
+          "after": "68b9b963",
+          "reason": "Published donor FW2.03 RTOS address/branch/prologue delta; stock patch sites checked in av-cam.bin"
+        },
+        {
+          "offset": 6512,
+          "before": "dedcdf63",
+          "after": "06d2df63",
+          "reason": "Published donor FW2.03 RTOS address/branch/prologue delta; stock patch sites checked in av-cam.bin"
+        },
+        {
+          "offset": 6528,
+          "before": "f013e063",
+          "after": "840ee063",
+          "reason": "Published donor FW2.03 RTOS address/branch/prologue delta; stock patch sites checked in av-cam.bin"
+        },
+        {
+          "offset": 6544,
+          "before": "e0fce263",
+          "after": "4cf2e263",
+          "reason": "Published donor FW2.03 RTOS address/branch/prologue delta; stock patch sites checked in av-cam.bin"
+        },
+        {
+          "offset": 6560,
+          "before": "2ac5e363",
+          "after": "1ac0e363",
+          "reason": "Published donor FW2.03 RTOS address/branch/prologue delta; stock patch sites checked in av-cam.bin"
+        },
+        {
+          "offset": 6576,
+          "before": "5ef5cdbe",
+          "after": "5ff5a5bc",
+          "reason": "Published donor FW2.03 RTOS address/branch/prologue delta; stock patch sites checked in av-cam.bin"
+        },
+        {
+          "offset": 6580,
+          "before": "06f6adbd",
+          "after": "06f603bd",
+          "reason": "Published donor FW2.03 RTOS address/branch/prologue delta; stock patch sites checked in av-cam.bin"
+        },
+        {
+          "offset": 6624,
+          "before": "def82846",
+          "after": "aafb2846",
+          "reason": "Published donor FW2.03 RTOS address/branch/prologue delta; stock patch sites checked in av-cam.bin"
+        }
+      ]
+    }
+  ],
+  "rtos_originals": [
+    {
+      "site": "gamma",
+      "address": "0x63e3c01a",
+      "original": "06f603bd"
+    },
+    {
+      "site": "pgamma",
+      "address": "0x63e2f24c",
+      "original": "21464ff4c072c7f8240407f51f70"
+    },
+    {
+      "site": "cave",
+      "address": "0x63b9b968",
+      "original": "2de9f04f994603f5e4538bb0"
+    },
+    {
+      "site": "grid",
+      "address": "0x63e00e84",
+      "original": "38b50c46054650b101f19901"
+    },
+    {
+      "site": "coord",
+      "address": "0x63dfd206",
+      "original": "00f0aafb28462146bde87040"
+    }
+  ],
+  "limitations": [
+    "Static prologue, branch and symbol checks do not prove firmware ABI or hardware behavior.",
+    "Guard rectangle tables are initialized by firmware at runtime; static image contains zero table bytes. The guard retains original runtime validation.",
+    "The two shipped v0.4.0 boot ELFs are retained with only their exact embedded firmware version changed. Their Linux syscall startup behavior still needs physical verification.",
+    "No camera execution, driver loading or USB write was performed."
+  ]
+}
