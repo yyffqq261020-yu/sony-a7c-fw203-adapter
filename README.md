@@ -2,7 +2,9 @@
 
 本项目移植自 **waisiwei17 主仓库 `sony-a7c-open-plugin v0.4.0`**，目标是一代 Sony α7C（`ILCE-7C`）原厂 FW 2.03，内部版本 `39119_08.2026013101`。适配依据包括 tinthien7918 的 2.03 方案。
 
-**实验版本，暂未实机测试，仅离线校验、模拟测试通过。** 60 项本地测试包含 ARM 关键片段仿真、安装事务 mock 和依赖准备校验，不能证明真实相机功能已经可用。
+**已实机测试：首次安装、回读校验、断电冷启动和 Mods 菜单通过；触控、照片输出、音效及回退也已获实机反馈确认。** 2026-12-11 测试记录与照片见 [实机报告](docs/HARDWARE_TEST.md)。EVF/LCD 切换、滤镜实时预览/导入的逐项结果及长期稳定性待补充；60 项开发离线测试另行记录。
+
+想直接安装已适配成品，可复制 [AI 安装指令](docs/AI_INSTALL.md) 给 Codex，按阶段准备、核验并安装。成功经验重点是：**文件准备完整、两种 USB 模式驱动匹配、严格回读校验、真正断电冷启动。**
 
 原项目：[waisiwei17/sony-a7c-open-plugin](https://github.com/waisiwei17/sony-a7c-open-plugin)；2.03 参考：[tinthien7918/sony-a7c-lut-and-menu](https://github.com/tinthien7918/sony-a7c-lut-and-menu)；Jiritsu 连接依据：[dino2048/zv-e10-toolkit](https://github.com/dino2048/zv-e10-toolkit)。固定版本见 [SOURCES.json](SOURCES.json)。
 
@@ -12,12 +14,18 @@
 | --- | --- |
 | 一键适配工具、源码、测试和研究记录 | 包含 |
 | 已完成的 v0.4.0 → FW 2.03 精确适配规则 | 包含，绑定原版文件 SHA-256 |
-| 适配完成的插件运行包 | 包含于 `artifacts/`，实验性候选，未实机测试 |
+| 适配完成的插件运行包 | 包含于 `artifacts/`，已取得本页所列实机验证 |
 | Sony 官方 2.03 固件、原版预编译输入 | 不入库 |
 
 因此，本仓库既提供可复用的适配工具，也保存本次已完成的适配方案。它处理原版发布二进制并生成在原厂 2.03 上使用的插件；未从闭源组件源码重新编译，也不生成 Sony 固件。新版本若改变组件，会停止并要求重新研究。
 
-已适配成品：[A7C-v0.4.0-FW2.03-Runtime-Experimental.zip](artifacts/A7C-v0.4.0-FW2.03-Runtime-Experimental.zip)，校验值见 [SHA256SUMS.txt](artifacts/SHA256SUMS.txt)。将成品包解压到本仓库的 `output/v0.4.0-fw203-final/`，再按 [本版安装说明](docs/INSTALLER.md) 从本地验证开始。成品 ZIP 包内同样写明来源、两位作者致谢和未实机测试状态。
+已适配成品：[A7C-v0.4.0-FW2.03-Runtime-Experimental.zip](artifacts/A7C-v0.4.0-FW2.03-Runtime-Experimental.zip)，校验值见 [SHA256SUMS.txt](artifacts/SHA256SUMS.txt)。将成品包解压到本仓库的 `output/v0.4.0-fw203-final/`，再按 [本版安装说明](docs/INSTALLER.md) 从本地验证开始。本次保留经过实测的原 ZIP 字节与哈希；包内“未实机测试”是首次打包时的历史文字，当前状态以 [实机报告](docs/HARDWARE_TEST.md) 为准。
+
+## 实机预览
+
+<img src="docs/images/mods-menu.jpg" alt="FW 2.03 实机正常显示 Mods 菜单" width="420">
+
+[查看版本页、裁切、滤镜照片与完整测试经验](docs/HARDWARE_TEST.md)。感谢参与实测并提供报告、照片和后续功能反馈的朋友。
 
 ## 致谢
 
@@ -46,7 +54,7 @@ python adapter.py adapt --source "path/to/a7c-open-plugin-v0.4.0-sd-boot.zip" --
 
 ## 首次安装
 
-教程参考原主仓库 **v0.4.0** 的 [手动安装指南](https://github.com/waisiwei17/sony-a7c-open-plugin/blob/v0.4.0/docs/MANUAL_INSTALL.md)、[升级与日常使用说明](https://github.com/waisiwei17/sony-a7c-open-plugin/blob/v0.4.0/docs/UPGRADE_AND_FAQ.md)。原教程面向 FW 2.00；本版 2.03 的固件校验、连接和安装命令以本仓库的说明为准。**未实机测试，仅模拟通过。**
+教程参考原主仓库 **v0.4.0** 的 [手动安装指南](https://github.com/waisiwei17/sony-a7c-open-plugin/blob/v0.4.0/docs/MANUAL_INSTALL.md)、[升级与日常使用说明](https://github.com/waisiwei17/sony-a7c-open-plugin/blob/v0.4.0/docs/UPGRADE_AND_FAQ.md)。原教程面向 FW 2.00；本版 2.03 的固件校验、连接和安装命令以本仓库的说明为准。本版已有实机安装案例，先看 [安装经验与照片](docs/HARDWARE_TEST.md)，也可使用 [Codex 安装指令](docs/AI_INSTALL.md)。
 
 先阅读 [安装说明](docs/INSTALLER.md) 与 [连接层说明](docs/TRANSPORT.md)。仓库附带实验性插件成品；原版输入与第三方连接 loader 需在本地准备。可显式下载固定依赖供本地测试/连接使用：
 
@@ -70,7 +78,7 @@ python -m venv .venv
 
 缺少本地输入时，依赖上游发布包、固定 transport 或原厂固件的测试会明确跳过；跳过不能算作通过。`tools/prepare_inputs.py --download` 可准备发布包与 transport 的本地输入。FSYS 的研究测试另需自行提供原厂 2.00/2.03 解包库。
 
-原适配测试 53 项，加上依赖准备校验 7 项，共 60 项；包含真实输入的结构校验、未知版本拦截、备份/安装事务 mock、ARM 关键代码片段仿真，以及新旧依赖包、HTML 错误页、未知哈希与 ZIP 越界拦截。相机冷启动、SD 同步、LUT、裁图、音效、EVF/LCD 及回退仍需机主实测。
+原适配测试 53 项，加上依赖准备校验 7 项，共 60 项；包含真实输入的结构校验、未知版本拦截、备份/安装事务 mock、ARM 关键代码片段仿真，以及新旧依赖包、HTML 错误页、未知哈希与 ZIP 越界拦截。实机报告与开发离线测试分别记录：已确认范围和待测项目见 [实机记录](docs/HARDWARE_TEST.md)，不要将模拟结果等同于每台相机的功能验收。
 
 - [四插件位置迁移](evidence/smod-fw203-port-report.md)
 - [FSYS 桥接补充](evidence/fsys-fw203-port-report.md)

@@ -22,11 +22,14 @@
   },
   "validation": {
     "original_local_tests_passed": 53,
-    "camera_validation": "NOT PERFORMED",
+    "camera_validation": "Community hardware installation/cold boot confirmed; touch, photo output, sound and reversion confirmed by maintainer follow-up. See scoped report.",
     "source_only": false,
     "runtime_artifact": "artifacts/A7C-v0.4.0-FW2.03-Runtime-Experimental.zip",
     "runtime_sha256": "7ffa99a954ca8d25c180455e068f9fcb0f5ab8f84a377732d4ddacf1178d988d",
     "latest_local_tests_passed": 60,
-    "fresh_public_dependency_download_test": "passed; no camera access"
+    "fresh_public_dependency_download_test": "passed; no camera access",
+    "hardware_record": "evidence/hardware-test-2026-12-11.json",
+    "hardware_report": "docs/HARDWARE_TEST.md",
+    "ai_install_instructions": "docs/AI_INSTALL.md"
   }
 }
