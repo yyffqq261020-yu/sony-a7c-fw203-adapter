@@ -13,7 +13,7 @@ from install_fw203 import verify_local
 
 README = """# Sony A7C Open Plugin v0.4.0 — FW 2.03 移植适配版
 
-**已有本版实机安装、回读、冷启动及功能反馈，具体范围见在线实机记录。**
+**紧急维护：ShutterSound 点击菜单可能导致死机，当前整包暂停新安装。不要进入快门音效菜单。**
 
 本包移植自 waisiwei17 主仓库 sony-a7c-open-plugin v0.4.0，目标是
 一代 ILCE-7C 原厂 FW 2.03（39119_08.2026013101）。采用精确二进制
@@ -49,7 +49,9 @@ FW 2.00 检查与连接方法不能直接替代本版 2.03 安装流程。
 2026-12-11 实测的已发布 ZIP SHA-256 为
 7ffa99a954ca8d25c180455e068f9fcb0f5ab8f84a377732d4ddacf1178d988d。
 该实测记录仅对应已发布对象；重新生成包仍需核对运行组件哈希。
-已确认安装、冷启动、Mods，以及触控、照片输出、音效和回退反馈；
+已确认安装、冷启动、Mods，以及触控、照片输出和回退反馈；
+音效先前通过结论已撤回：首次点击无响应，再点死机，取电池恢复。
+安装前必须阅读在线 KNOWN_ISSUES.md；目前仅允许离线核验。
 EVF/LCD、滤镜实时预览/导入逐项结果及长期稳定性待补充。详情：
 https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/blob/main/docs/HARDWARE_TEST.md
 Codex 安装指令：
