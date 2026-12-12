@@ -1,6 +1,6 @@
 # v0.5.0 → ILCE-7C 原厂 FW 2.03 移植记录
 
-**状态：SC-001 修正模块已在一台相机上完成单模块短程复测；新机首次整包安装和长期使用未实测。** 详细现场结果见[修正后实机记录](V050_HARDWARE_VALIDATION.md)。
+**状态：SC-001 修正模块已在一台相机上完成单模块短程复测；另有用户反馈 v0.5.0 完整包从零安装成功。** 详细结果见[修正后实机记录](V050_HARDWARE_VALIDATION.md)与[首次安装反馈](V050_FRESH_INSTALL_FEEDBACK.md)。
 
 本移植取自 [waisiwei17 主项目 v0.5.0](https://github.com/waisiwei17/sony-a7c-open-plugin/releases/tag/v0.5.0)，借鉴 [tinthien7918 的 FW 2.03 项目](https://github.com/tinthien7918/sony-a7c-lut-and-menu)。感谢两位作者及贡献者；连接层另参考 [dino2048/zv-e10-toolkit](https://github.com/dino2048/zv-e10-toolkit)。保留原项目 LICENSE、NOTICE 和第三方声明。本包是闭源二进制组件的地址移植，不是 Sony 固件升级，也没有从原始插件源码重新编译。
 
@@ -25,7 +25,7 @@
 
 ## 使用范围
 
-本地一键适配规则只接受固定上游 v0.5.0 完整发行 ZIP；精简 `new-mods-only.zip` 不能用于完整适配。修正后的单模块已在一台既有底座机身短测；**新机首次整包安装、完整预设与自定义设置、JPG/RAW 输出色彩对照及长期稳定性未测试**。拍照可回放只证明文件已保存，不证明输出色彩不变。
+本地一键适配规则只接受固定上游 v0.5.0 完整发行 ZIP；精简 `new-mods-only.zip` 不能用于完整适配。修正后的单模块已在一台既有底座机身短测，另有完整包从零安装成功反馈；**完整预设与自定义设置、JPG/RAW 输出色彩对照及长期稳定性仍待验证**。拍照可回放只证明文件已保存，不证明输出色彩不变。
 
 先前故障模块的 SHA 是 `017788269d421af0e91dad513616179bec7ecabe7169b85162362dda4c423a0b`，绝不能复用其两个历史候选 ZIP。若卡上仍有该旧模块，关机、断开 USB、取电池后用读卡器仅移走 `mods/ScreenCal.mod`，保留照片与原有插件，再冷启动核对旧功能。不要把上游 FW2.00 的安装器或升级 ZIP 直接用于 FW2.03。
 

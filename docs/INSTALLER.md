@@ -1,10 +1,10 @@
 # FW 2.03 安装说明
 
-> **v0.5.0 入口：** 本页下方的示例命令和“九件”布局按 v0.4.0 编写。v0.5.0 新增 ScreenCal，SD 布局为十件。已安装 v0.4.0 底座的机身使用[单模块升级指令](AI_INSTALL_V050.md)；完整 v0.5.0 包首次安装尚未实机测试。新机路径须先解压 v0.5.0 完整包，再在每条 `verify-local`、`prepare-sd`、`check-only` 和 `install` 命令中显式加入 `--package output/v0.5.0-fw203-sc001-validated --profile profiles/v0.5.0-fw203.json`，以免使用默认的 v0.4.0 包。先核对[新版包哈希](../artifacts/SHA256SUMS.txt)及[实机边界](V050_HARDWARE_VALIDATION.md)。
+> **v0.5.0 入口：** 本页下方的示例命令和“九件”布局按 v0.4.0 编写。v0.5.0 新增 ScreenCal，SD 布局为十件。已安装 v0.4.0 底座的机身使用[单模块升级指令](AI_INSTALL_V050.md)；另有用户反馈完整 v0.5.0 包从零安装成功。新机路径须先解压 v0.5.0 完整包，再在每条 `verify-local`、`prepare-sd`、`check-only` 和 `install` 命令中显式加入 `--package output/v0.5.0-fw203-sc001-validated --profile profiles/v0.5.0-fw203.json`，以免使用默认的 v0.4.0 包。先核对[新版包哈希](../artifacts/SHA256SUMS.txt)及[首次安装反馈](V050_FRESH_INSTALL_FEEDBACK.md)。
 
 > **独立柔肤候选：** `SoftSkinMenu.mod` 不计入上述十件布局，也不由本页 `verify-local` 或首次安装命令部署。只有已运行本仓库 v0.5.0 / FW 2.03 底座的机身，才按[单独试用与回退说明](SOFTSKIN_FW203_OPTIONAL.md)考虑 SD 单文件测试；其影像效果尚未做可比对照。
 
-> **2026-12-12 更新：** 音效模块 14 处修正已在一台已安装同版底座的 ILCE-7C FW 2.03 上通过专项短测；推荐包已更新。新包的首次整包安装尚未单独实机测试，详见[专项记录](SS001_HARDWARE_VALIDATION.md)和[已知问题](../KNOWN_ISSUES.md)。
+> **v0.4.0 历史记录：** 音效模块 14 处修正已在一台已安装同版底座的 ILCE-7C FW 2.03 上通过专项短测，详见[专项记录](SS001_HARDWARE_VALIDATION.md)。目前 v0.5.0 完整包包含此修正，并已有从零安装成功反馈。
 
 `install_fw203.py` 使用 `fw203_transport.py` 的 Jiritsu 连接层。默认只验证本地包，不接触 USB。本版已获得实机安装、回读、断电冷启动和功能反馈；具体范围见 [实机记录](HARDWARE_TEST.md)。每台相机仍需完成自身的校验和验收。
 
