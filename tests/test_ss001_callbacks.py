@@ -5,12 +5,9 @@ research suite; the production adapter has no Unicorn/ELF dependency.
 """
 
 from pathlib import Path
-import importlib.util
 import sys
 import unittest
 
-if importlib.util.find_spec("unicorn") is None or importlib.util.find_spec("elftools") is None:
-    raise unittest.SkipTest("Optional Unicorn and pyelftools research dependencies are not installed")
 from unicorn import UcError
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -94,6 +91,26 @@ class SS001Callbacks(unittest.TestCase):
                         self.assertEqual(probe.read(probe.state + 0xCC), 0)
                         if version == 203:
                             self.assertEqual(probe.read(probe.stale_slot), 0x12345679)
+
+    def test_candidate_event_hook_preserves_other_slot_owner_on_cleanup(self):
+        """Exercise hook ordering; no third-party callback is executed."""
+        for bias in (0, 0x10000):
+            with self.subTest(bias=bias, order="preexisting"):
+                probe = CallbackProbe(self.candidate, 203, bias)
+                prior = probe.library + probe.facts["push"] + 4
+                probe.write(probe.event_slot, prior)
+                self.assertEqual(probe.call(0x398), 0)
+                self.assertEqual(probe.read(probe.state + 0xA0), prior)
+                probe.call(0x69C)
+                self.assertEqual(probe.read(probe.event_slot), prior)
+            with self.subTest(bias=bias, order="later"):
+                probe = CallbackProbe(self.candidate, 203, bias)
+                self.assertEqual(probe.call(0x398), 0)
+                later = 0x77771111  # Controlled marker, not an executable callback.
+                probe.write(probe.event_slot, later)
+                probe.call(0x69C)
+                self.assertEqual(probe.read(probe.event_slot), later)
+                self.assertEqual(probe.read(probe.state + 0xCC), 0)
 
     def test_lifecycle_actual_prefix_distinguishes_incomplete_retry_from_reuse(self):
         for name, data, version in [("stock", self.old, 200), ("broken", self.ported, 203),

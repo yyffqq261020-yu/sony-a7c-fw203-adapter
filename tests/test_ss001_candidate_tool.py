@@ -21,7 +21,7 @@ from install_fw203 import verify_local
 from tools import patch_ss001_candidate as tool
 
 PACKAGE = ROOT / "output/v0.4.0-fw203-final"
-BASE_PROFILE = ROOT / "profiles/v0.4.0-fw203.json"
+BASE_PROFILE = ROOT / "profiles/v0.4.0-fw203-pre-ss001.json"
 
 
 @unittest.skipUnless(PACKAGE.is_dir() and BASE_PROFILE.is_file(), "Reviewed baseline package required")
@@ -185,17 +185,13 @@ class SS001CandidateTests(unittest.TestCase):
                 self.build()
         self.assertFalse(self.output.exists())
 
-    def test_cli_does_not_change_installation_pause_or_import_transport(self):
+    def test_historical_candidate_cli_does_not_change_installer_or_import_transport(self):
         installer = (ROOT / "install_fw203.py").read_bytes()
         with contextlib.redirect_stdout(io.StringIO()):
             code = tool.main(["--package", str(self.package), "--patch-profile", str(self.patch),
                               "--base-profile", str(self.base), "--output", str(self.output)])
         self.assertEqual(code, 0)
         self.assertEqual((ROOT / "install_fw203.py").read_bytes(), installer)
-        for mode in ("install", "prepare-sd"):
-            with contextlib.redirect_stderr(io.StringIO()):
-                import install_fw203
-                self.assertEqual(install_fw203.main(["--mode", mode]), 2)
         command = [sys.executable, "-c",
                    "import sys; from tools import patch_ss001_candidate; assert 'fw203_transport' not in sys.modules; print('offline-import-only')"]
         result = subprocess.run(command, cwd=ROOT, capture_output=True, text=True)

@@ -243,25 +243,22 @@ class InstallerTests(unittest.TestCase):
                 install.verify_local(package.root, profile)
 
 
-class EmergencyHoldTests(unittest.TestCase):
-    def assert_held_before_any_access(self, args):
-        error = io.StringIO()
-        with patch.object(install, "verify_local", side_effect=AssertionError("No package access")) as verify, \
+class ValidatedProfileGateTests(unittest.TestCase):
+    def test_missing_package_stops_before_usb_or_sd(self):
+        with patch("fw203_transport.run_with_camera", side_effect=AssertionError("No USB")) as usb, \
                 patch.object(install, "prepare_sd", side_effect=AssertionError("No SD write")) as prepare, \
-                patch("fw203_transport.run_with_camera", side_effect=AssertionError("No USB")) as usb, \
-                contextlib.redirect_stderr(error):
-            self.assertEqual(install.main(args), 2)
-        verify.assert_not_called()
-        prepare.assert_not_called()
+                contextlib.redirect_stderr(io.StringIO()):
+            self.assertEqual(install.main(["--package", "missing-ss001-package", "--mode", "install", "--confirm-install"]), 2)
         usb.assert_not_called()
-        self.assertIn("SS-001", error.getvalue())
-        self.assertIn("paused", error.getvalue())
+        prepare.assert_not_called()
 
-    def test_install_is_paused_even_with_explicit_confirmation(self):
-        self.assert_held_before_any_access(["--mode", "install", "--confirm-install"])
-
-    def test_prepare_sd_is_paused_before_card_access(self):
-        self.assert_held_before_any_access(["--mode", "prepare-sd", "--sd-dir", "unused-card-path"])
+    def test_old_runtime_rejected_by_current_profile(self):
+        current = ROOT / "profiles/v0.4.0-fw203.json"
+        old = ROOT / "output/v0.4.0-fw203-final"
+        if not old.is_dir():
+            self.skipTest("historical runtime input unavailable")
+        with self.assertRaisesRegex(install.InstallError, "Target SHA-256 mismatch: sd_card_files/mods/ShutterSound.mod"):
+            install.verify_local(old, current)
 
 
 if __name__ == "__main__":

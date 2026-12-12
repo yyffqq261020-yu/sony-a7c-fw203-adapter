@@ -34,6 +34,9 @@ class FsysTests(unittest.TestCase):
                 combined=next(x for x in self.master['files'] if x['path']==extra['path'])
                 raw=(ROOT/'upstream/release/v0.3-sd-boot'/extra['path']).read_bytes()
                 sequential=adapter.apply_bytes(adapter.apply_bytes(raw,before),extra)
+                if extra['path'].endswith('ShutterSound.mod'):
+                    ss001=json.loads((ROOT/'profiles/ss001-14site-candidate.json').read_text())['files'][0]
+                    sequential=adapter.apply_bytes(sequential,ss001)
                 self.assertEqual(adapter.apply_bytes(raw,combined),sequential)
 
     def test_all_native_function_targets_and_fingerprints(self):

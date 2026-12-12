@@ -42,6 +42,8 @@ class AdapterTests(unittest.TestCase):
         self.assertFalse(r['automatic_installation'])
         self.assertEqual((one / 'MANIFEST.sha256').read_bytes(), (two / 'MANIFEST.sha256').read_bytes())
         self.assertEqual(len([p for p in (one / 'sd_card_files').rglob('*') if p.is_file()]), 9)
+        self.assertEqual(hashlib.sha256((one / 'sd_card_files/mods/ShutterSound.mod').read_bytes()).hexdigest(),
+                         '5d1c7eac295e466ef1579fff37f746b9f7e02496a1c033cd2805c94df11d270b')
         target = adapter.audit(one, self.profile)
         self.assertTrue(target['offline_patch_ready'])
         self.assertTrue(all(x['status'] == 'already-target' or x['path'].endswith('a7c_extra_11.bin') for x in target['files']))
