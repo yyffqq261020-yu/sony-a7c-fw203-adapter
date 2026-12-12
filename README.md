@@ -14,6 +14,8 @@
 
 另有一位群友反馈在**另一台机身成功刷入 v0.4.0 / FW 2.03 适配版**，并提供 Mods、Aspect Crop、Look Picker 照片。[查看三张并排实机图与证据范围](docs/V040_SECOND_CAMERA.md)。因此 v0.4.0 有多机反馈；这不增加 v0.5.0 ScreenCal 的测试机身数。
 
+**独立可选柔肤候选：** 在上述已运行 v0.5.0 的同一台机身上，只新增 `SoftSkinMenu.mod` 后，原五模块、柔肤菜单重复进入、柔肤开/关后的 JPEG 保存回放和断电冷启动均正常。**没有模特，未对同场景人脸 JPEG 做效果对照。** 这是单机短测，不增加受测机身数；柔肤候选不进入默认五模块包。[查看实测记录与边界](docs/SOFTSKIN_FW203_TEST_RECORD.md)。
+
 ## 功能与预览
 
 以下功能来自[原项目 v0.5.0 发布说明](https://github.com/waisiwei17/sony-a7c-open-plugin/releases/tag/v0.5.0)。本次移植的实测范围以上一节为准。
@@ -26,7 +28,7 @@
 | `ShutterSound.mod` | 内置音色、音量调节和 SD 卡自定义音效。 |
 | `MenuTouchFull.mod` | 原生菜单和 Fn 页触控。 |
 
-**可选实验模块：** 原项目 v0.5.0 另有 [SoftSkinMenu.mod（社区 PR #5，@reproducepark）](https://github.com/waisiwei17/sony-a7c-open-plugin/releases/tag/v0.5.0)，单独发布且不在默认五模块包内。它目前**未作为 FW 2.03 适配版发布**；原项目文件只针对 FW 2.00，切勿直接复制到 2.03 的 SD 卡。该模块显示原厂柔肤菜单；选择柔肤等级可能写入机身持久设置，移除前应先设回「关」。
+**可选实验模块：** 原项目 v0.5.0 的 [SoftSkinMenu.mod（社区 PR #5，@reproducepark）](https://github.com/waisiwei17/sony-a7c-open-plugin/pull/5) 是独立可选项。本仓库现提供[FW 2.03 独立候选及分阶段说明](docs/SOFTSKIN_FW203_OPTIONAL.md)，**不在默认五模块包内**。原项目 FW 2.00 模块不能直接用于 FW 2.03。此模块显示原厂柔肤菜单；等级可能保存在机身设置中，移除前必须先设回「关」。
 
 <details>
 <summary>查看一张原项目 Look Picker 色彩对比图</summary>
@@ -39,12 +41,13 @@
 
 ## 下载与安装
 
-先核对机身为**一代 `ILCE-7C`，屏幕显示 `Ver. 2.03`**。以下文件只适用于此机型与固件；不要把原项目面向 `Ver. 2.00` 的安装器或 `new-mods-only.zip` 直接用于 2.03。两个 ZIP 的完整哈希见 [SHA256SUMS.txt](artifacts/SHA256SUMS.txt)。
+先核对机身为**一代 `ILCE-7C`，屏幕显示 `Ver. 2.03`**。以下文件只适用于此机型与固件；不要把原项目面向 `Ver. 2.00` 的安装器或 `new-mods-only.zip` 直接用于 2.03。各 ZIP 的完整哈希见 [SHA256SUMS.txt](artifacts/SHA256SUMS.txt)。
 
 | 现有状态 | 使用文件 | 已验证范围 |
 | --- | --- | --- |
 | 已安装本仓库 v0.4.0 / FW2.03 底座 | [ScreenCal 单模块包](artifacts/A7C-v0.5.0-FW2.03-ScreenCal-SC001-Short-Tested.zip) | 同一台已安装底座的机身短测通过；先备份并核对原九件，只新增 `mods/ScreenCal.mod`。 |
 | 从未安装本仓库底座 | [v0.5.0 完整运行包](artifacts/A7C-v0.5.0-FW2.03-Runtime-SC001-Candidate.zip) | 12 件目标组件及 SD 卡 10 件布局通过离线校验；**首次整包实机安装未测试**。 |
+| 已运行本仓库 v0.5.0 / FW2.03，想单独试柔肤 | [独立 SoftSkinMenu 候选包](artifacts/A7C-v0.5.0-FW2.03-Optional-SoftSkinMenu-Candidate.zip) | 同一台既有底座机身的菜单与拍照短测通过；影像效果对照未做。先按[单独试用步骤](docs/SOFTSKIN_FW203_OPTIONAL.md)备份并核对原 10 件，只新增 `mods/SoftSkinMenu.mod`。 |
 
 **现有 v0.4.0 用户快速升级：** [按六步操作](docs/V050_UPGRADE_FROM_V040.md)。先确认卡上是已修正音效的 SS-001 底座并备份；只新增修正版 `mods/ScreenCal.mod`，无需重装机身引导。旧 `Runtime-Experimental` 包的音效曾导致死机，仅加 ScreenCal 不会修复旧问题。
 
@@ -55,6 +58,8 @@ python install_fw203.py --mode verify-local --package output/v0.5.0-fw203-sc001-
 ```
 
 后续按[本仓库 FW2.03 安装说明](docs/INSTALLER.md)做驱动、机型/版本检查、备份、逐件回读及分阶段验收。需要 AI 帮忙时，把[新版 Codex 安装指令](docs/AI_INSTALL_V050.md)发给有本地文件和读卡器操作能力的 Codex。
+
+可选柔肤模块只走 SD 单文件路径；需要 AI 协助时使用[专门的试用指令](docs/AI_SOFTSKIN_FW203.md)，不要把它当作 v0.5.0 首次安装器。
 
 ## SC-001 修正与一键适配
 

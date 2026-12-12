@@ -2,6 +2,8 @@
 
 本仓库发布了基于 [waisiwei17 主项目 v0.5.0](https://github.com/waisiwei17/sony-a7c-open-plugin/releases/tag/v0.5.0) 的 FW 2.03 移植包。**实机短测只覆盖一台此前已安装本仓库 v0.4.0 底座的相机：本次只新增修正版 `ScreenCal.mod`。完整 v0.5.0 包在从未安装过插件的机身上首次安装，尚未实测。** 已有底座的手动步骤见[快速升级指南](V050_UPGRADE_FROM_V040.md)。
 
+独立可选 `SoftSkinMenu.mod` **不在默认五模块包内**。已有本仓库 v0.5.0 / FW 2.03 底座且想试柔肤的用户，请使用[专门的可选模块 AI 指令](AI_SOFTSKIN_FW203.md)及[风险与回退说明](SOFTSKIN_FW203_OPTIONAL.md)，不要把它混入本页的首次安装流程。
+
 先从 [SHA256SUMS.txt](../artifacts/SHA256SUMS.txt) 校验下载包。修正版 `ScreenCal.mod` 的 SHA-256 必须是 `a0ba0775114c5fb183d748015bf546b7361d10b8ea8a3b1d4766e44e003534e6`。首测故障模块 SHA-256 `017788269d421af0e91dad513616179bec7ecabe7169b85162362dda4c423a0b` 不可使用。
 
 把下面的指令复制给有本地文件和读卡器操作能力的 Codex。操作相机时，机主应在场，逐步核对设备和结果。

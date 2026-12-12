@@ -68,3 +68,4 @@ SOFTWARE.
 - `docs/images/upstream-lookpicker-01-08-sony.jpg` 原文件为主项目 tag `v0.5.0` 的 `docs/assets/color_compare_01_08_sony.jpg`，用于展示原项目 Look Picker 的索尼创意外观对比，未作为本移植版 FW 2.03 实机验收图。版权及非商业条件遵循主项目。
 - `docs/images/v050-fw203-screen-cal-real-test.jpg` 为本移植版单机短测的实机照片，感谢测试者提供；图片只证明屏幕校色面板可见。
 - `docs/images/v040-second-camera-*.jpg` 为另一位群友提供的三张 v0.4.0 / FW 2.03 实机照片；图片仅展示 Mods、Aspect Crop 与 Look Picker 界面，未附安装日志或机内版本照片。
+- 独立可选 `SoftSkinMenu.mod` 的原始 FW 2.00 实现及公开源码来自 [@reproducepark 的主项目 PR #5](https://github.com/waisiwei17/sony-a7c-open-plugin/pull/5)，由 [waisiwei17 主项目](https://github.com/waisiwei17/sony-a7c-open-plugin) 作为社区可选实验包发布。本仓库 `research/softskin_fw203_candidate.py` 只将该模块移植到 FW 2.03 的已核对地址，发布维护者为 `yyffqq261020-yu`；FW 2.03 研究参考 `tinthien7918`。默认五模块包未加入此模块。严格遵循原项目 LICENSE/NOTICE 和非商业、署名要求。

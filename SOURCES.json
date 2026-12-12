@@ -59,6 +59,18 @@
     "runtime_sha256": "c8ba804939e3f3f129a6076841d3126a780c734020ee249b747ee8a17f12ab42",
     "screen_only_artifact": "artifacts/A7C-v0.5.0-FW2.03-ScreenCal-SC001-Short-Tested.zip",
     "screen_only_sha256": "0956984ea9448089860db9095e4a414b257ce27ec4ef7696fbc0f95130b8e845",
+    "optional_softskin": {
+      "upstream_contributor": "reproducepark; https://github.com/waisiwei17/sony-a7c-open-plugin/pull/5",
+      "upstream_fw200_module_sha256": "cb01b0365fe550f776161b5c57c140f173916a4b2cb8d975db6436a92ca48931",
+      "sony_fw203_viewUnified2_sha256": "236532d4434ceaf5b575aca284fbdca99c8bb4cf2eea638c3f2064feb3182d77",
+      "fw203_module_sha256": "03a9983b75fee15fa342414f2a43e5e77ce7eaf27ec7b19f9dc632c22e56f181",
+      "artifact": "artifacts/A7C-v0.5.0-FW2.03-Optional-SoftSkinMenu-Candidate.zip",
+      "artifact_sha256": "992404f9992aed8ceafb72e84965f625b6265bf84424c757d526affa4058c9c1",
+      "default_bundle": false,
+      "hardware_status": "One previously installed v0.5.0 FW2.03 base passed staged menu, JPEG save/playback and cold-boot checks; no controlled face JPEG effect comparison",
+      "instructions": "docs/SOFTSKIN_FW203_OPTIONAL.md",
+      "test_record": "docs/SOFTSKIN_FW203_TEST_RECORD.md"
+    },
     "attribution_repack": "2026-12-12: package README and THIRD_PARTY_NOTICES were revised to credit the FW2.03 repo maintainer; ScreenCal.mod and all runtime component bytes remain unchanged",
     "isolated_source_tests": "75 run, 15 skipped (private firmware/historical fixtures absent), no camera access",
     "current_local_tests": "78 run, 2 skipped; no camera access",
