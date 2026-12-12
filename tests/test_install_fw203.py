@@ -33,6 +33,7 @@ def fixture(directory: Path):
         alias.write_bytes((package / "payloads/boot_shell" / name).read_bytes())
     profile = directory / "profile.json"
     profile.write_text(json.dumps({"schema": 1, "profile_id": "offline-test-fixture",
+                                   "source_release": "waisiwei17/sony-a7c-open-plugin v0.4.0",
                                    "target_firmware": install.VERSION.decode(), "files": specs, "unresolved": []}))
     return install.verify_local(package, profile), profile
 

@@ -44,5 +44,34 @@
       "test_steps": "docs/SS001_CANDIDATE_TEST.md"
     },
     "core_anchor_research": "Confirmed stale init-time mprotect page in core.bin; separate deployment-blocked research profile, not in SS-001 test package"
+  },
+  "v0.5.0": {
+    "upstream_url": "https://github.com/waisiwei17/sony-a7c-open-plugin/releases/tag/v0.5.0",
+    "commit": "f67871da6ef40f407da8bd3b906baab14d508aa5",
+    "full_release_zip_sha256": "b7db2661487cbbc8dd762c192546bdae7268bc690041a7d4fbdff1fa210db0f3",
+    "screen_cal_source_sha256": "72f8e76f7c2dd22dd0010fc0dacf57a9e75255971ee1d2bad5a7629201fc4258",
+    "screen_cal_failed_first_test_sha256": "017788269d421af0e91dad513616179bec7ecabe7169b85162362dda4c423a0b",
+    "screen_cal_corrected_short_test_sha256": "a0ba0775114c5fb183d748015bf546b7361d10b8ea8a3b1d4766e44e003534e6",
+    "profile": "profiles/v0.5.0-fw203.json",
+    "hardware_status": "SC-001: old candidate first-open rapid restart on one FW2.03 camera; rolled back. Corrected constructor pointer passed first/second open, preset, LCD/EVF, photo, old mods and cold boot in a short same-camera SD module test",
+    "evidence": "evidence/v050-screencal-port-proof.json",
+    "runtime_artifact": "artifacts/A7C-v0.5.0-FW2.03-Runtime-SC001-Candidate.zip",
+    "runtime_sha256": "8a49cf2fc27cf3e5e75801309ed9978197323460fa80c9939e4b6cbd372872d8",
+    "screen_only_artifact": "artifacts/A7C-v0.5.0-FW2.03-ScreenCal-SC001-Short-Tested.zip",
+    "screen_only_sha256": "f2e8ffd3c3c31cdd3011a74588be1315f297c7b631cae0e492c3e6e2162406ba",
+    "isolated_source_tests": "75 run, 15 skipped (private firmware/historical fixtures absent), no camera access",
+    "current_local_tests": "78 run, 2 skipped; no camera access",
+    "fresh_dependency_download": "passed from isolated public-source copy",
+    "runtime_components_verified": 12,
+    "sd_layout_verified": 10,
+    "installation_status": "corrected ScreenCal single-module short test passed on one existing installation; full fresh install untested",
+    "additional_v040_camera_record": "docs/V040_SECOND_CAMERA.md; another user reports successful v0.4.0 FW2.03 installation, with interface photos; no v0.5.0 ScreenCal test on that camera",
+    "failure_evidence": "evidence/v050-first-hardware-failure.json",
+    "fixed_hardware_evidence": "evidence/v050-sc001-fixed-hardware-validation.json",
+    "historical_candidate_zip_sha256": {
+      "full": "b742bb91ae66652fbe7f5928d72eb895335543ad0de33378307cffddc3f6c90e",
+      "screen_only": "098192b6a134f734c5a269c21668fb9964fc39e3a2d4cd13cf839b119db3ddec"
+    },
+    "candidate_files": "held locally outside public upload staging; not for distribution"
   }
 }

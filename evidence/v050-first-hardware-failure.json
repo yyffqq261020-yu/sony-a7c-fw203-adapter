@@ -1,0 +1,31 @@
+{
+  "case_id": "SC-001",
+  "date_local": "2026-12-12",
+  "target": "Sony ILCE-7C Mark I, stock firmware Ver. 2.03",
+  "prior_state": "v0.4.0 FW2.03 adapter previously installed and functional, per user",
+  "prewrite_sd": {
+    "drive_type": "Removable",
+    "filesystem": "exFAT",
+    "existing_runtime_files_verified": 9,
+    "screen_cal_initially_absent": true
+  },
+  "candidate": {
+    "upstream_release": "waisiwei17/sony-a7c-open-plugin v0.5.0",
+    "ported_screen_cal_sha256": "017788269d421af0e91dad513616179bec7ecabe7169b85162362dda4c423a0b",
+    "sd_readback_sha256": "017788269d421af0e91dad513616179bec7ecabe7169b85162362dda4c423a0b",
+    "change": "added mods/ScreenCal.mod only; existing 9 runtime files unchanged"
+  },
+  "camera_observation_user_reported": [
+    "Cold boot and previous Mods worked; ScreenCal entry appeared.",
+    "First click on ScreenCal caused screen flash and rapid camera restart.",
+    "Mods briefly disappeared and later reappeared; user stopped testing."
+  ],
+  "rollback": {
+    "screen_module_removed_from_sd": true,
+    "failed_module_preserved_locally": true,
+    "old_runtime_files_reverified": 9,
+    "post_rollback_camera_user_report": "Cold boot, capture screen, Mods, Aspect Crop, Look Picker and ShutterSound all restored normal operation."
+  },
+  "conclusion": "One-camera first-open failure, root cause unverified. Both v0.5.0 candidate ZIPs held locally; no publication or further camera test.",
+  "limits": "No native camera trace or video; exact failing instruction/interaction unknown. Static relocation and local simulation did not cover this failure."
+}

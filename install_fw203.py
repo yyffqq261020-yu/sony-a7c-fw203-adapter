@@ -32,10 +32,17 @@ PRELOAD_PATH = "/etc/ld.so.preload"
 PRELOAD_LINE = b"/setting/a7c_boot/a7c_preload.so"
 BOOT_NAMES = ("a7c_preload.so", "a7c_bootd.elf", "core.bin", "mlv2.req", "mlv2_guard", "zvc_fl4.ko")
 BOOT_MODES = {name: ("755" if name in ("a7c_preload.so", "a7c_bootd.elf", "mlv2_guard") else "644") for name in BOOT_NAMES}
-SD_NAMES = ("mods/MenuTouchFull.mod", "mods/LookPicker.mod", "mods/AspectCrop.mod",
-            "mods/ShutterSound.mod", "ZVC/a7c_extra_11.bin")
+SD_NAMES_V040 = ("mods/MenuTouchFull.mod", "mods/LookPicker.mod", "mods/AspectCrop.mod",
+                 "mods/ShutterSound.mod", "ZVC/a7c_extra_11.bin")
+SD_NAMES_BY_RELEASE = {
+    "waisiwei17/sony-a7c-open-plugin v0.4.0": SD_NAMES_V040,
+    "waisiwei17/sony-a7c-open-plugin v0.5.0": SD_NAMES_V040 + ("mods/ScreenCal.mod",),
+}
 RUNTIME_NAMES = ("core.bin", "mlv2.req", "mlv2_guard", "zvc_fl4.ko")
-EXPECTED_PATHS = {"payloads/boot_shell/" + name for name in BOOT_NAMES} | {"sd_card_files/" + name for name in SD_NAMES}
+# Keep the v0.4.0 constants for existing tooling; verification chooses the
+# exact release layout from the hash-pinned profile.
+SD_NAMES = SD_NAMES_V040
+EXPECTED_PATHS = {"payloads/boot_shell/" + name for name in BOOT_NAMES} | {"sd_card_files/" + name for name in SD_NAMES_V040}
 DEST_ALLOWLIST = {BOOT_ROOT + "/" + name for name in BOOT_NAMES} | {PRELOAD_PATH}
 
 
@@ -87,6 +94,7 @@ class VerifiedPackage:
     profile: dict
     files: dict[str, bytes]
     validation: list[dict]
+    sd_names: tuple[str, ...]
 
     @property
     def boot(self) -> dict[str, bytes]:
@@ -95,25 +103,31 @@ class VerifiedPackage:
     @property
     def sd(self) -> dict[str, bytes]:
         # Provide a complete card layout alongside the persistent runtime files.
-        result = {name: self.files["sd_card_files/" + name] for name in SD_NAMES}
+        result = {name: self.files["sd_card_files/" + name] for name in self.sd_names}
         result.update({"a7c_boot/" + name: self.files["payloads/boot_shell/" + name] for name in RUNTIME_NAMES})
-        if len(result) != 9:
-            raise InstallError("The SD package must include all five content and four boot runtime files")
+        if len(result) != len(self.sd_names) + len(RUNTIME_NAMES):
+            raise InstallError("The SD package has an incomplete runtime layout")
         return result
 
 
 def verify_local(package: Path, profile_path: Path) -> VerifiedPackage:
     profile = load_profile(profile_path)
+    if profile.get("hardware_hold"):
+        raise InstallError("Hardware hold: " + str(profile["hardware_hold"]))
     if profile.get("unresolved"):
         raise InstallError("The adaptation profile has unresolved items; package use is disabled")
+    sd_names = SD_NAMES_BY_RELEASE.get(profile.get("source_release"))
+    if sd_names is None:
+        raise InstallError("Unrecognized source release in profile")
+    expected_paths = {"payloads/boot_shell/" + name for name in BOOT_NAMES} | {"sd_card_files/" + name for name in sd_names}
     specs = {spec["path"]: spec for spec in profile["files"]}
-    if set(specs) != EXPECTED_PATHS or len(profile["files"]) != 11:
-        raise InstallError("The target profile must contain exactly the eleven expected runtime files")
+    if set(specs) != expected_paths or len(profile["files"]) != len(expected_paths):
+        raise InstallError("The target profile does not contain the exact runtime files for this release")
     root = package.resolve()
     if not root.is_dir():
         raise InstallError(f"Package directory is missing: {package}")
     files, rows = {}, []
-    for relative in sorted(EXPECTED_PATHS):
+    for relative in sorted(expected_paths):
         path = root / safe_rel(relative)
         if path.is_symlink() or not path.is_file() or not path.resolve().is_relative_to(root):
             raise InstallError(f"Missing or unsafe package file: {relative}")
@@ -128,7 +142,7 @@ def verify_local(package: Path, profile_path: Path) -> VerifiedPackage:
         files[relative] = data
         rows.append({"path": relative, "bytes": len(data), "sha256": sha(data),
                      "format": info["format"], "execution_validated": False})
-    extra = {path.name for path in (root / "sd_card_files/mods").glob("*.mod")} - {name.split("/")[-1] for name in SD_NAMES if name.endswith(".mod")}
+    extra = {path.name for path in (root / "sd_card_files/mods").glob("*.mod")} - {name.split("/")[-1] for name in sd_names if name.endswith(".mod")}
     if extra:
         raise InstallError("Unknown extra plugins: " + ", ".join(sorted(extra)))
     for name in RUNTIME_NAMES:
@@ -137,8 +151,8 @@ def verify_local(package: Path, profile_path: Path) -> VerifiedPackage:
         if (alias.is_symlink() or not alias.is_file() or not alias.resolve().is_relative_to(root)
                 or alias.read_bytes() != expected):
             raise InstallError("Missing or mismatched SD boot runtime alias: a7c_boot/" + name)
-    result = VerifiedPackage(root, profile, files, rows)
-    result.sd  # Check the complete nine-file card layout.
+    result = VerifiedPackage(root, profile, files, rows, sd_names)
+    result.sd  # Check the complete version-specific card layout.
     return result
 
 
@@ -159,8 +173,9 @@ def verify_sd_card(package: VerifiedPackage, sd_dir: Path) -> dict:
         path = root / safe_rel(relative)
         if (path.is_symlink() or not path.is_file() or not path.resolve().is_relative_to(root)
                 or path.read_bytes() != expected):
-            raise InstallError("SD card is missing or differs from the required nine-file layout: " + relative)
-    return {"sd_root": str(root), "verified_files": 9,
+            label = "nine" if len(package.sd) == 9 else str(len(package.sd))
+            raise InstallError(f"SD card is missing or differs from the required {label}-file layout: " + relative)
+    return {"sd_root": str(root), "verified_files": len(package.sd),
             "A7C_OFF_present": (root / "A7C_OFF").exists()}
 
 
@@ -206,7 +221,7 @@ def prepare_sd(package: VerifiedPackage, sd_dir: Path, backup_root: Path) -> dic
                 raise InstallError(f"SD destination readback failed: {relative}")
             record["written"].append({"path": relative, "sha256": sha(data)})
             _write_json(backup / "manifest.json", record)
-        record.update(status="complete-nine-files", verification=verify_sd_card(package, root))
+        record.update(status="complete", verification=verify_sd_card(package, root))
     except BaseException as exc:
         record.update(status="failed", error=repr(exc))
         raise
@@ -428,7 +443,7 @@ class Installer:
             self._save()
             self._copy(preload_stage, PRELOAD_PATH, preload, "644")
             self.record.update(status="installed-readback-verified", preload_active_verified=True,
-                               sd_card_must_contain_nine_prepared_files=True,
+                               sd_card_must_contain_prepared_files=len(self.package.sd),
                                physical_camera_function_test="not-performed")
             self._save()
             return self.record
@@ -529,9 +544,9 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     try:
         package = verify_local(args.package, args.profile)
-        print("[PASS] Eleven target hashes and payload containers. See hardware report for the scope of physical testing.")
+        print(f"[PASS] {len(package.validation)} target hashes and payload containers. Physical test scope is release-specific.")
         if args.mode == "verify-local":
-            print("[OFFLINE] No USB, no camera contact. Complete nine-file SD layout verified.")
+            print(f"[OFFLINE] No USB, no camera contact. Complete {len(package.sd)}-file SD layout verified.")
             if package.profile.get("unresolved"):
                 print("[STOP] Profile has unresolved items; installation remains disabled.")
                 return 2
@@ -549,7 +564,7 @@ def main(argv: list[str] | None = None) -> int:
                 raise InstallError("--confirm-uninstall is required to remove only known owned files and the own preload line")
             if args.mode == "install" and package.profile.get("unresolved"):
                 raise InstallError("Profile has unresolved items; no connection was attempted")
-            print("[CAMERA] Jiritsu startup temporarily writes /tmp/jiritsu; this is not a zero-write check. Read HARDWARE_TEST.md and SS001_HARDWARE_VALIDATION.md for the tested scope.")
+            print("[CAMERA] Jiritsu startup temporarily writes /tmp/jiritsu; this is not a zero-write check. Read the version-specific hardware report before proceeding.")
             from fw203_transport import run_with_camera
             def connected(transport):
                 installer = Installer(transport, package, args.backup_root)

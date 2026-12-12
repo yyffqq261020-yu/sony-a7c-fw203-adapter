@@ -25,6 +25,13 @@ RELEASE_SHA256S = (
 )
 RELEASE_URL = ("https://github.com/waisiwei17/sony-a7c-open-plugin/"
                "releases/download/v0.4.0/" + RELEASE_NAME)
+RELEASES = {
+    "v0.4.0": (RELEASE_NAME, RELEASE_SHA256S, RELEASE_URL, "v0.4.0-fw203.json", "upstream"),
+    "v0.5.0": ("a7c-open-plugin-v0.5.0-sd-boot.zip",
+               ("b7db2661487cbbc8dd762c192546bdae7268bc690041a7d4fbdff1fa210db0f3",),
+               "https://github.com/waisiwei17/sony-a7c-open-plugin/releases/download/v0.5.0/a7c-open-plugin-v0.5.0-sd-boot.zip",
+               "v0.5.0-fw203.json", "upstream-v050"),
+}
 
 
 def checked(data: bytes, expected: str | tuple[str, ...], name: str) -> bytes:
@@ -64,25 +71,28 @@ def save(path: Path, data: bytes) -> None:
         stream.write(data)
 
 
-def prepare_release(data: bytes) -> None:
-    checked(data, RELEASE_SHA256S, RELEASE_NAME)
-    cached = ROOT / "inputs" / RELEASE_NAME
+def prepare_release(data: bytes, version: str = "v0.4.0") -> None:
+    release_name, hashes, _, profile_name, upstream_dir = RELEASES[version]
+    if version == "v0.4.0":
+        hashes = RELEASE_SHA256S  # Retain the reviewed repack fixture override.
+    checked(data, hashes, release_name)
+    cached = ROOT / "inputs" / release_name
     if cached.is_symlink() or (cached.exists() and not cached.is_file()):
         raise ValueError(f"Refusing unsafe local archive: {cached}")
     if cached.is_file():
-        checked(cached.read_bytes(), RELEASE_SHA256S, str(cached))
+        checked(cached.read_bytes(), hashes, str(cached))
     with tempfile.TemporaryDirectory(prefix="a7c-release-input-") as temp:
         base = Path(temp)
-        archive = base / RELEASE_NAME
+        archive = base / release_name
         archive.write_bytes(data)
         extracted = base / "extracted"
         extracted.mkdir()
         extract_zip(archive, extracted)
         release = find_release(extracted)
-        report = audit(release, load_profile(ROOT / "profiles/v0.4.0-fw203.json"))
+        report = audit(release, load_profile(ROOT / "profiles" / profile_name))
         if not report["offline_patch_ready"]:
             raise ValueError("Pinned release failed the adapter's input audit")
-        target = ROOT / "upstream/release/v0.3-sd-boot"
+        target = ROOT / upstream_dir / "release/v0.3-sd-boot"
         files = sorted(p for p in release.rglob("*") if p.is_file())
         # Preflight before copying, including parent symlinks and unknown files.
         planned = {p.relative_to(release) for p in files}
@@ -102,7 +112,7 @@ def prepare_release(data: bytes) -> None:
     if not cached.exists():
         save(cached, data)
     print(f"Verified release archive SHA-256: {hashlib.sha256(data).hexdigest()}")
-    print("Prepared verified v0.4.0 release (including local PMCA vendor source).")
+    print(f"Prepared verified {version} release (including local PMCA vendor source).")
 
 
 def prepare_toolkit(local: Path | None, allow_download: bool) -> None:
@@ -134,19 +144,21 @@ def prepare_toolkit(local: Path | None, allow_download: bool) -> None:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--version", choices=tuple(RELEASES), default="v0.4.0")
     parser.add_argument("--download", action="store_true", help="Explicitly allow pinned public downloads")
-    parser.add_argument("--release-zip", type=Path, help="Use an existing original full v0.4.0 ZIP")
+    parser.add_argument("--release-zip", type=Path, help="Use an existing original full release ZIP for --version")
     parser.add_argument("--toolkit", type=Path, help="Use an existing pinned toolkit checkout")
     args = parser.parse_args(argv)
     try:
-        archive = args.release_zip or ROOT / "inputs" / RELEASE_NAME
+        release_name, hashes, url, _, _ = RELEASES[args.version]
+        archive = args.release_zip or ROOT / "inputs" / release_name
         if archive.is_file():
-            data = checked(archive.read_bytes(), RELEASE_SHA256S, str(archive))
+            data = checked(archive.read_bytes(), hashes, str(archive))
         elif args.download and args.release_zip is None:
-            data = download(RELEASE_URL, RELEASE_SHA256S, 4 * 1024 * 1024)
+            data = download(url, hashes, 4 * 1024 * 1024)
         else:
             raise ValueError("Release input missing; use --release-zip PATH or --download")
-        prepare_release(data)
+        prepare_release(data, args.version)
         prepare_toolkit(args.toolkit, args.download)
     except (OSError, ValueError, AdaptError) as error:
         print(f"Input preparation stopped: {error}", file=sys.stderr)

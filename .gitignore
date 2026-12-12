@@ -1,6 +1,7 @@
 # Local input data / generated camera artifacts
 /inputs/
 /upstream/
+/upstream-v050/
 /reference/
 /legacy-source/
 /transport-toolkit/

@@ -1,34 +1,69 @@
-# Sony A7C Open Plugin v0.4.0 — FW 2.03 移植版
+# Sony α7C 一代 FW 2.03 插件移植版（基于 v0.5.0）
 
-本仓库将 [waisiwei17 主项目 v0.4.0](https://github.com/waisiwei17/sony-a7c-open-plugin/releases/tag/v0.4.0) 的完整 SD 启动版适配至一代 Sony α7C（`ILCE-7C`）原厂 FW 2.03，内部版本 `39119_08.2026013101`。包含**移植成品**和**按固定原版哈希重新生成成品的一键适配工具**。这是插件移植包，不是 Sony 固件更新文件；闭源组件采用经核对的二进制修正，并非源码重新编译。
+**主项目：[waisiwei17/sony-a7c-open-plugin](https://github.com/waisiwei17/sony-a7c-open-plugin)。** 插件、功能设计和 v0.5.0 发布包由原作者及贡献者制作。本仓库借鉴 [tinthien7918 的 2.03 移植研究](https://github.com/tinthien7918/sony-a7c-lut-and-menu)，将主项目的 SD 启动版适配到一代 `ILCE-7C` 原厂固件 **`Ver. 2.03`**（内部版本 `39119_08.2026013101`），并提供按固定上游文件重新生成成品的一键适配工具。
 
-## 当前版本与实机结果
+![一代 ILCE-7C FW 2.03 上运行 ScreenCal 修正版的实机照片](docs/images/v050-fw203-screen-cal-real-test.jpg)
 
-**推荐包：** [A7C-v0.4.0-FW2.03-Runtime-SS001-Validated.zip](artifacts/A7C-v0.4.0-FW2.03-Runtime-SS001-Validated.zip)，请先核对 [SHA-256](artifacts/SHA256SUMS.txt)。内含音效模块 14 处地址修正，`ShutterSound.mod` SHA-256 为 `5d1c7eac295e466ef1579fff37f746b9f7e02496a1c033cd2805c94df11d270b`。
+*实机图：本次修正后的屏幕校色预设面板。测试者提供。*
 
-**一台机身的专项实机验证通过。** 此前已安装本移植版的 ILCE-7C FW 2.03，在备份并仅替换 SD 卡音效模块后，首次及第二次进入音效菜单、退出、音效试听／快门、照片保存与断电冷启动复查均由用户报告正常；电脑端读回了 SD 模块哈希。照片见[专项实机记录](docs/SS001_HARDWARE_VALIDATION.md)。**新成品包的首次整包安装尚未单独实机测试**；不能把单机短程结果视为所有机身或长期稳定性保证。
+## 当前测试状态
 
-旧包 `A7C-v0.4.0-FW2.03-Runtime-Experimental.zip` 的音效菜单曾出现第二次点击后死机，仅作为历史对照保留，**不要用于新安装**。详见[已知问题与修复状态](KNOWN_ISSUES.md)及[先前安装记录](docs/HARDWARE_TEST.md)。
+这次测试使用**此前已安装本仓库 v0.4.0 底座的同一台 2.03 相机**，只向 SD 卡新增修正版 `ScreenCal.mod`。首次和第二次打开、切换一个预设、背屏与 EVF 切换、拍照回放、原有插件共存，以及取电池后的冷启动复查均正常。电脑端确认新模块写入回读哈希匹配，旧九件没有变化。[查看分步实机记录](docs/V050_HARDWARE_VALIDATION.md)。
 
-<img src="docs/images/ss001-fw203-shutter-sound-menu.jpg" alt="一代 ILCE-7C FW 2.03 上打开修复版快门音效菜单" width="420">
+**v0.5.0 完整包从未安装过插件的机身上首次安装，尚未实机测试。** 所有预设、自定义参数、JPG/RAW 输出色彩文件对照及长期稳定性也未完成验证。相机回放中能看到照片，只证明文件保存成功。
 
-## 使用
+另有一位群友反馈在**另一台机身成功刷入 v0.4.0 / FW 2.03 适配版**，并提供 Mods、Aspect Crop、Look Picker 照片。[查看三张并排实机图与证据范围](docs/V040_SECOND_CAMERA.md)。因此 v0.4.0 有多机反馈；这不增加 v0.5.0 ScreenCal 的测试机身数。
 
-1. 阅读[本版安装说明](docs/INSTALLER.md)和[连接层说明](docs/TRANSPORT.md)。原项目的[手动教程](https://github.com/waisiwei17/sony-a7c-open-plugin/blob/v0.4.0/docs/MANUAL_INSTALL.md)与[升级／使用说明](https://github.com/waisiwei17/sony-a7c-open-plugin/blob/v0.4.0/docs/UPGRADE_AND_FAQ.md)用于了解功能及 SD 布局；原教程面向 FW 2.00，本版 FW 2.03 的版本检查和安装命令以本仓库为准。
-2. 下载推荐包，按 `artifacts/SHA256SUMS.txt` 核对后，解压到本仓库的 `output/v0.4.0-fw203-final/`。运行 `python install_fw203.py --mode verify-local`；通过后再按安装说明逐阶段准备 SD、检查驱动与相机。脚本默认仅做本地校验，不会自动连机。
-3. 如需 AI 协助，把[AI 安装指令](docs/AI_INSTALL.md)复制给有本地文件与 USB 操作能力的 Codex。它要求核对机型、固件、包哈希、SD 回读及已有安装状态，再进行下一阶段。
+## 功能与预览
 
-## 一键重新适配
+以下功能来自[原项目 v0.5.0 发布说明](https://github.com/waisiwei17/sony-a7c-open-plugin/releases/tag/v0.5.0)。本次移植的实测范围以上一节为准。
 
-从原项目 v0.4.0 Release 获取完整的 `a7c-open-plugin-v0.4.0-sd-boot.zip`，拖到 Windows `ONE_CLICK_ADAPT.cmd`，或双击后在文件选择框选择。工具先审计原版 11 个目标组件，再在新的 `output/fw203-run-N/` 生成适配结果及哈希报告；不连接相机。命令行等价形式：
+| 模块 | 上游功能 |
+| --- | --- |
+| `ScreenCal.mod` | 5 档背屏校色预设、冷暖/绿品/饱和/反差微调、原屏 A/B 对比、LCD/EVF 切换。v0.5.0 新增。 |
+| `LookPicker.mod` | 18 档机内外观与 11 档扩展滤镜，支持微调及 SD 卡 `/ZVC/` 导入。 |
+| `AspectCrop.mod` | 9 档构图比例，包括 `65:24` XPan；可选机内 JPEG 裁切。 |
+| `ShutterSound.mod` | 内置音色、音量调节和 SD 卡自定义音效。 |
+| `MenuTouchFull.mod` | 原生菜单和 Fn 页触控。 |
+
+<details>
+<summary>查看一张原项目 Look Picker 色彩对比图</summary>
+
+![原项目 v0.5.0 Look Picker 索尼创意外观 01–08 对比](docs/images/upstream-lookpicker-01-08-sony.jpg)
+
+图片来自 [waisiwei17 原项目 v0.5.0](https://github.com/waisiwei17/sony-a7c-open-plugin/blob/v0.5.0/docs/assets/color_compare_01_08_sony.jpg)，展示原项目的 Look Picker 效果，**不是这次 FW 2.03 的实机验收图**。更多预览与完整功能说明请到[主项目](https://github.com/waisiwei17/sony-a7c-open-plugin)。
+
+</details>
+
+## 下载与安装
+
+先核对机身为**一代 `ILCE-7C`，屏幕显示 `Ver. 2.03`**。以下文件只适用于此机型与固件；不要把原项目面向 `Ver. 2.00` 的安装器或 `new-mods-only.zip` 直接用于 2.03。两个 ZIP 的完整哈希见 [SHA256SUMS.txt](artifacts/SHA256SUMS.txt)。
+
+| 现有状态 | 使用文件 | 已验证范围 |
+| --- | --- | --- |
+| 已安装本仓库 v0.4.0 / FW2.03 底座 | [ScreenCal 单模块包](artifacts/A7C-v0.5.0-FW2.03-ScreenCal-SC001-Short-Tested.zip) | 同一台已安装底座的机身短测通过；先备份并核对原九件，只新增 `mods/ScreenCal.mod`。 |
+| 从未安装本仓库底座 | [v0.5.0 完整运行包](artifacts/A7C-v0.5.0-FW2.03-Runtime-SC001-Candidate.zip) | 12 件目标组件及 SD 卡 10 件布局通过离线校验；**首次整包实机安装未测试**。 |
+
+**现有 v0.4.0 用户快速升级：** [按六步操作](docs/V050_UPGRADE_FROM_V040.md)。先确认卡上是已修正音效的 SS-001 底座并备份；只新增修正版 `mods/ScreenCal.mod`，无需重装机身引导。旧 `Runtime-Experimental` 包的音效曾导致死机，仅加 ScreenCal 不会修复旧问题。
+
+修正版 `ScreenCal.mod` 的 SHA-256 为 `a0ba0775114c5fb183d748015bf546b7361d10b8ea8a3b1d4766e44e003534e6`。解压完整包到 `output/v0.5.0-fw203-sc001-validated/` 后，可先运行：
 
 ```powershell
-python adapter.py audit --source "path/to/a7c-open-plugin-v0.4.0-sd-boot.zip" --report last-audit.json
-python adapter.py adapt --source "path/to/a7c-open-plugin-v0.4.0-sd-boot.zip" --output output/fw203-run-new
+python install_fw203.py --mode verify-local --package output/v0.5.0-fw203-sc001-validated --profile profiles/v0.5.0-fw203.json
 ```
 
-一键规则已包含本次 14 处音效修正。未知或后来重打包且组件内容变化的输入会停止，不能把旧规则直接套到未来版本。`new-mods-only.zip` 不含完整输入。原始固件、上游预编译输入和 USB 驱动不入库；可用 `python tools/prepare_inputs.py --download` 校验并准备固定依赖。
+后续按[本仓库 FW2.03 安装说明](docs/INSTALLER.md)做驱动、机型/版本检查、备份、逐件回读及分阶段验收。需要 AI 帮忙时，把[新版 Codex 安装指令](docs/AI_INSTALL_V050.md)发给有本地文件和读卡器操作能力的 Codex。
 
-## 范围与致谢
+## SC-001 修正与一键适配
 
-本包保留上游版权和非商业条款，详见 [LICENSE](LICENSE)、[NOTICE](NOTICE)、[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。**感谢 waisiwei17 及主项目贡献者**提供 v0.4.0 插件与发布包；**感谢 tinthien7918 及其项目贡献者**提供 2.03 移植方案与参考；感谢 [dino2048/zv-e10-toolkit](https://github.com/dino2048/zv-e10-toolkit) 提供 Jiritsu 连接实现依据，也感谢参与实机测试并提供照片的朋友。固定来源见 [SOURCES.json](SOURCES.json)。本库不授予超出原许可的再分发权利。
+首版移植的 `ScreenCal.mod` 在这台机身首次点击时闪屏重启。原因是旧固件中两个函数的地址差值被用于计算面板构造函数，到了 2.03 却指向错误代码。修正版改从已经重定位的函数地址计算；旧、新指令在 ARM 局部仿真中分别得到错误和正确目标，同机实测没有再出现该重启。[查看根因与回退记录](docs/V050_ADAPTATION.md)。
+
+**首版故障模块 SHA-256：** `017788269d421af0e91dad513616179bec7ecabe7169b85162362dda4c423a0b`。旧候选 ZIP 已隔离，不要安装。v0.4.0 历史成品与音效修正记录见[已知问题](KNOWN_ISSUES.md)。
+
+如需从上游固定的完整 `sd-boot.zip` 重新生成移植包，可用 Windows `ONE_CLICK_ADAPT.cmd`，或指定 `profiles/v0.5.0-fw203.json` 运行 `adapter.py`。工具先核对上游组件哈希，再生成本地文件和报告；后续上游版本有二进制变化时会停止，需重新审核规则。[来源与固定哈希](SOURCES.json)、[适配细节](docs/V050_ADAPTATION.md)。
+
+## 非商业使用、致谢与风险
+
+**严格非商业用途。严禁任何收费代装、淘宝/闲鱼/付费群倒卖、软硬件捆绑或去署名再分发。** 保留原项目的 [LICENSE](LICENSE)、[NOTICE](NOTICE) 和 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)；使用与转发须显著注明[waisiwei17 主项目](https://github.com/waisiwei17/sony-a7c-open-plugin)及原作者。感谢 waisiwei17 和主项目贡献者提供 v0.5.0 插件，感谢 tinthien7918 提供 FW2.03 移植参考，感谢 dino2048/zv-e10-toolkit、其它上游研究者及参与实机测试的朋友。完整署名见第三方声明。
+
+Sony 是注册商标；α7C、ILCE-7C 等名称和标识是 Sony Corporation 的商标或注册商标。本项目是独立社区移植，**与索尼公司无关，也未获索尼授权或背书**。操作前请再次核对 `Ver. 2.03`、包哈希和[安全安装步骤](docs/INSTALLER.md)；机型或固件不符时停止。

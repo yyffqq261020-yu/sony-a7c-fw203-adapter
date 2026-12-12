@@ -1,0 +1,366 @@
+{
+  "source_mod_sha256": "72f8e76f7c2dd22dd0010fc0dacf57a9e75255971ee1d2bad5a7629201fc4258",
+  "target_mod_sha256": "a0ba0775114c5fb183d748015bf546b7361d10b8ea8a3b1d4766e44e003534e6",
+  "source_release_zip_sha256": "b7db2661487cbbc8dd762c192546bdae7268bc690041a7d4fbdff1fa210db0f3",
+  "relocation_count": 47,
+  "unique_rva_count": 40,
+  "hook": {
+    "source_rva": "0x89a0da",
+    "target_rva": "0x8a18b2",
+    "original_bytes": "2046fff799ff2268a368"
+  },
+  "mappings": [
+    {
+      "library": "libObj.so",
+      "source_rva": "0x61919d",
+      "target_rva": "0x613751",
+      "basis": "dynsym _ZN2ux6wgtsys6Widget11setLocalPosERKNS_4core7Vector2E",
+      "source_library_sha256": "ac07a5dfb140381bf95813a76794d83437726231a740928e590be8d4ea5dfdbd",
+      "target_library_sha256": "a05b335ef505cc830d1f7fbead792eca4e77dbdb4e642d2225bd9983201ddfa8"
+    },
+    {
+      "library": "libObj.so",
+      "source_rva": "0x43643b",
+      "target_rva": "0x1646b3",
+      "basis": "dynsym _ZN9GEN_Panel7setSizeEff",
+      "source_library_sha256": "ac07a5dfb140381bf95813a76794d83437726231a740928e590be8d4ea5dfdbd",
+      "target_library_sha256": "a05b335ef505cc830d1f7fbead792eca4e77dbdb4e642d2225bd9983201ddfa8"
+    },
+    {
+      "library": "libObj.so",
+      "source_rva": "0x435000",
+      "target_rva": "0x163278",
+      "basis": "composite GEN_Panel color anchor; +0xf31/+0xefb checked",
+      "source_library_sha256": "ac07a5dfb140381bf95813a76794d83437726231a740928e590be8d4ea5dfdbd",
+      "target_library_sha256": "a05b335ef505cc830d1f7fbead792eca4e77dbdb4e642d2225bd9983201ddfa8"
+    },
+    {
+      "library": "libObj.so",
+      "source_rva": "0x43641f",
+      "target_rva": "0x164697",
+      "basis": "dynsym _ZN9GEN_Panel11setEdgeSizeEff",
+      "source_library_sha256": "ac07a5dfb140381bf95813a76794d83437726231a740928e590be8d4ea5dfdbd",
+      "target_library_sha256": "a05b335ef505cc830d1f7fbead792eca4e77dbdb4e642d2225bd9983201ddfa8"
+    },
+    {
+      "library": "libObj.so",
+      "source_rva": "0x3e90e9",
+      "target_rva": "0x116021",
+      "basis": "dynsym _ZN9GEN_Label7setSizeEff",
+      "source_library_sha256": "ac07a5dfb140381bf95813a76794d83437726231a740928e590be8d4ea5dfdbd",
+      "target_library_sha256": "a05b335ef505cc830d1f7fbead792eca4e77dbdb4e642d2225bd9983201ddfa8"
+    },
+    {
+      "library": "libObj.so",
+      "source_rva": "0x6191f1",
+      "target_rva": "0x6137a5",
+      "basis": "dynsym _ZN2ux6wgtsys6Widget13setLocalScaleERKNS_4core7Vector2E",
+      "source_library_sha256": "ac07a5dfb140381bf95813a76794d83437726231a740928e590be8d4ea5dfdbd",
+      "target_library_sha256": "a05b335ef505cc830d1f7fbead792eca4e77dbdb4e642d2225bd9983201ddfa8"
+    },
+    {
+      "library": "libObj.so",
+      "source_rva": "0x6191d5",
+      "target_rva": "0x613789",
+      "basis": "dynsym _ZN2ux6wgtsys6Widget14setFilterColorERKN6stella6CColorE",
+      "source_library_sha256": "ac07a5dfb140381bf95813a76794d83437726231a740928e590be8d4ea5dfdbd",
+      "target_library_sha256": "a05b335ef505cc830d1f7fbead792eca4e77dbdb4e642d2225bd9983201ddfa8"
+    },
+    {
+      "library": "libObj.so",
+      "source_rva": "0x61e791",
+      "target_rva": "0x618d49",
+      "basis": "dynsym _ZNK2ux6wgtsys12WidgetSystem8getLayerERKNS_4core2IDE",
+      "source_library_sha256": "ac07a5dfb140381bf95813a76794d83437726231a740928e590be8d4ea5dfdbd",
+      "target_library_sha256": "a05b335ef505cc830d1f7fbead792eca4e77dbdb4e642d2225bd9983201ddfa8"
+    },
+    {
+      "library": "libObj.so",
+      "source_rva": "0x61e7af",
+      "target_rva": "0x618d67",
+      "basis": "WidgetSystem::destroyLayer; paired instruction prefix",
+      "source_library_sha256": "ac07a5dfb140381bf95813a76794d83437726231a740928e590be8d4ea5dfdbd",
+      "target_library_sha256": "a05b335ef505cc830d1f7fbead792eca4e77dbdb4e642d2225bd9983201ddfa8"
+    },
+    {
+      "library": "libObj.so",
+      "source_rva": "0x3e8637",
+      "target_rva": "0x11556f",
+      "basis": "dynsym _ZN9GEN_Label13setTextDirectEPKc",
+      "source_library_sha256": "ac07a5dfb140381bf95813a76794d83437726231a740928e590be8d4ea5dfdbd",
+      "target_library_sha256": "a05b335ef505cc830d1f7fbead792eca4e77dbdb4e642d2225bd9983201ddfa8"
+    },
+    {
+      "library": "libObj.so",
+      "source_rva": "0x617d29",
+      "target_rva": "0x6122dd",
+      "basis": "dynsym _ZN2ux6gfxeng14GraphicsEngine15sys_getInstanceEv",
+      "source_library_sha256": "ac07a5dfb140381bf95813a76794d83437726231a740928e590be8d4ea5dfdbd",
+      "target_library_sha256": "a05b335ef505cc830d1f7fbead792eca4e77dbdb4e642d2225bd9983201ddfa8"
+    },
+    {
+      "library": "libObj.so",
+      "source_rva": "0x617d41",
+      "target_rva": "0x6122f5",
+      "basis": "dynsym _ZNK2ux6gfxeng14GraphicsEngine19getFramebufferWidthEv",
+      "source_library_sha256": "ac07a5dfb140381bf95813a76794d83437726231a740928e590be8d4ea5dfdbd",
+      "target_library_sha256": "a05b335ef505cc830d1f7fbead792eca4e77dbdb4e642d2225bd9983201ddfa8"
+    },
+    {
+      "library": "libObj.so",
+      "source_rva": "0x617d4d",
+      "target_rva": "0x612301",
+      "basis": "dynsym _ZNK2ux6gfxeng14GraphicsEngine20getFramebufferHeightEv",
+      "source_library_sha256": "ac07a5dfb140381bf95813a76794d83437726231a740928e590be8d4ea5dfdbd",
+      "target_library_sha256": "a05b335ef505cc830d1f7fbead792eca4e77dbdb4e642d2225bd9983201ddfa8"
+    },
+    {
+      "library": "viewUnified2.so",
+      "source_rva": "0x55a385",
+      "target_rva": "0x55d695",
+      "basis": "dynsym _ZN12CmnViewFocus11isOutputEvfEv",
+      "source_library_sha256": "1e524d4e97e6f0a1fc45e45dbbabec2f5d1a84d59d27e2d22e76f5fad73e2abe",
+      "target_library_sha256": "236532d4434ceaf5b575aca284fbdca99c8bb4cf2eea638c3f2064feb3182d77"
+    },
+    {
+      "library": "libObj.so",
+      "source_rva": "0x61b525",
+      "target_rva": "0x615ad9",
+      "basis": "private layer viewport helper; unique 24-byte prefix",
+      "source_library_sha256": "ac07a5dfb140381bf95813a76794d83437726231a740928e590be8d4ea5dfdbd",
+      "target_library_sha256": "a05b335ef505cc830d1f7fbead792eca4e77dbdb4e642d2225bd9983201ddfa8"
+    },
+    {
+      "library": "libObj.so",
+      "source_rva": "0x61ae6f",
+      "target_rva": "0x615423",
+      "basis": "dynsym _ZN2ux6wgtsys5Layer9setActiveEb",
+      "source_library_sha256": "ac07a5dfb140381bf95813a76794d83437726231a740928e590be8d4ea5dfdbd",
+      "target_library_sha256": "a05b335ef505cc830d1f7fbead792eca4e77dbdb4e642d2225bd9983201ddfa8"
+    },
+    {
+      "library": "viewUnified2.so",
+      "source_rva": "0x4a1535",
+      "target_rva": "0x4a47e1",
+      "basis": "dynsym _ZN27CmnForUseMultipleViewStatus20getPbExistenceStatusEv",
+      "source_library_sha256": "1e524d4e97e6f0a1fc45e45dbbabec2f5d1a84d59d27e2d22e76f5fad73e2abe",
+      "target_library_sha256": "236532d4434ceaf5b575aca284fbdca99c8bb4cf2eea638c3f2064feb3182d77"
+    },
+    {
+      "library": "libObj.so",
+      "source_rva": "0x62d071",
+      "target_rva": "0x627629",
+      "basis": "dynsym _ZN2ux6wgtsys9LayerBase8moveLastEv",
+      "source_library_sha256": "ac07a5dfb140381bf95813a76794d83437726231a740928e590be8d4ea5dfdbd",
+      "target_library_sha256": "a05b335ef505cc830d1f7fbead792eca4e77dbdb4e642d2225bd9983201ddfa8"
+    },
+    {
+      "library": "viewUnified2.so",
+      "source_rva": "0x4a0d79",
+      "target_rva": "0x4a4025",
+      "basis": "dynsym _ZN27CmnForUseMultipleViewStatus22getMenuExistenceStatusEv",
+      "source_library_sha256": "1e524d4e97e6f0a1fc45e45dbbabec2f5d1a84d59d27e2d22e76f5fad73e2abe",
+      "target_library_sha256": "236532d4434ceaf5b575aca284fbdca99c8bb4cf2eea638c3f2064feb3182d77"
+    },
+    {
+      "library": "viewUnified2.so",
+      "source_rva": "0x4a15d1",
+      "target_rva": "0x4a487d",
+      "basis": "dynsym _ZN27CmnForUseMultipleViewStatus24getFnMenuExistenceStatusEv",
+      "source_library_sha256": "1e524d4e97e6f0a1fc45e45dbbabec2f5d1a84d59d27e2d22e76f5fad73e2abe",
+      "target_library_sha256": "236532d4434ceaf5b575aca284fbdca99c8bb4cf2eea638c3f2064feb3182d77"
+    },
+    {
+      "library": "libObj.so",
+      "source_rva": "0x61cd59",
+      "target_rva": "0x61730d",
+      "basis": "dynsym _ZNK2ux6wgtsys12WidgetSystem24getMousePosInFramebufferEhRsS2_",
+      "source_library_sha256": "ac07a5dfb140381bf95813a76794d83437726231a740928e590be8d4ea5dfdbd",
+      "target_library_sha256": "a05b335ef505cc830d1f7fbead792eca4e77dbdb4e642d2225bd9983201ddfa8"
+    },
+    {
+      "library": "libObj.so",
+      "source_rva": "0x61cd85",
+      "target_rva": "0x617339",
+      "basis": "dynsym _ZNK2ux6wgtsys12WidgetSystem13getMouseStateEhh",
+      "source_library_sha256": "ac07a5dfb140381bf95813a76794d83437726231a740928e590be8d4ea5dfdbd",
+      "target_library_sha256": "a05b335ef505cc830d1f7fbead792eca4e77dbdb4e642d2225bd9983201ddfa8"
+    },
+    {
+      "library": "libObj.so",
+      "source_rva": "0x632691",
+      "target_rva": "0x62cc49",
+      "basis": "dynsym _ZN2ux6wgtsys10WidgetBase10setAnimateEb",
+      "source_library_sha256": "ac07a5dfb140381bf95813a76794d83437726231a740928e590be8d4ea5dfdbd",
+      "target_library_sha256": "a05b335ef505cc830d1f7fbead792eca4e77dbdb4e642d2225bd9983201ddfa8"
+    },
+    {
+      "library": "libObj.so",
+      "source_rva": "0x435f69",
+      "target_rva": "0x1641e1",
+      "basis": "dynsym _ZN9GEN_PanelD1Ev",
+      "source_library_sha256": "ac07a5dfb140381bf95813a76794d83437726231a740928e590be8d4ea5dfdbd",
+      "target_library_sha256": "a05b335ef505cc830d1f7fbead792eca4e77dbdb4e642d2225bd9983201ddfa8"
+    },
+    {
+      "library": "libObj.so",
+      "source_rva": "0x6192a9",
+      "target_rva": "0x61385d",
+      "basis": "dynsym _ZN2ux6wgtsys6WidgetD2Ev",
+      "source_library_sha256": "ac07a5dfb140381bf95813a76794d83437726231a740928e590be8d4ea5dfdbd",
+      "target_library_sha256": "a05b335ef505cc830d1f7fbead792eca4e77dbdb4e642d2225bd9983201ddfa8"
+    },
+    {
+      "library": "libObj.so",
+      "source_rva": "0x3e94d9",
+      "target_rva": "0x116411",
+      "basis": "dynsym _ZN9GEN_LabelD1Ev",
+      "source_library_sha256": "ac07a5dfb140381bf95813a76794d83437726231a740928e590be8d4ea5dfdbd",
+      "target_library_sha256": "a05b335ef505cc830d1f7fbead792eca4e77dbdb4e642d2225bd9983201ddfa8"
+    },
+    {
+      "library": "libObj.so",
+      "source_rva": "0x61ca71",
+      "target_rva": "0x617025",
+      "basis": "dynsym _ZN2ux6wgtsys12WidgetSystem15sys_getInstanceEv",
+      "source_library_sha256": "ac07a5dfb140381bf95813a76794d83437726231a740928e590be8d4ea5dfdbd",
+      "target_library_sha256": "a05b335ef505cc830d1f7fbead792eca4e77dbdb4e642d2225bd9983201ddfa8"
+    },
+    {
+      "library": "libObj.so",
+      "source_rva": "0x66d49d",
+      "target_rva": "0x63cbfd",
+      "basis": "dynsym _ZN2ux4core2ID5genIDEPKc",
+      "source_library_sha256": "ac07a5dfb140381bf95813a76794d83437726231a740928e590be8d4ea5dfdbd",
+      "target_library_sha256": "a05b335ef505cc830d1f7fbead792eca4e77dbdb4e642d2225bd9983201ddfa8"
+    },
+    {
+      "library": "libObj.so",
+      "source_rva": "0x61cc89",
+      "target_rva": "0x61723d",
+      "basis": "dynsym _ZN2ux6wgtsys12WidgetSystem11createLayerERKNS_4core2IDE",
+      "source_library_sha256": "ac07a5dfb140381bf95813a76794d83437726231a740928e590be8d4ea5dfdbd",
+      "target_library_sha256": "a05b335ef505cc830d1f7fbead792eca4e77dbdb4e642d2225bd9983201ddfa8"
+    },
+    {
+      "library": "libObj.so",
+      "source_rva": "0x61924d",
+      "target_rva": "0x613801",
+      "basis": "dynsym _ZN2ux6wgtsys6Widget10setLayerIDERKNS_4core2IDE",
+      "source_library_sha256": "ac07a5dfb140381bf95813a76794d83437726231a740928e590be8d4ea5dfdbd",
+      "target_library_sha256": "a05b335ef505cc830d1f7fbead792eca4e77dbdb4e642d2225bd9983201ddfa8"
+    },
+    {
+      "library": "libObj.so",
+      "source_rva": "0x3e8aa9",
+      "target_rva": "0x1159e1",
+      "basis": "dynsym _ZN9GEN_LabelC1Ev",
+      "source_library_sha256": "ac07a5dfb140381bf95813a76794d83437726231a740928e590be8d4ea5dfdbd",
+      "target_library_sha256": "a05b335ef505cc830d1f7fbead792eca4e77dbdb4e642d2225bd9983201ddfa8"
+    },
+    {
+      "library": "libObj.so",
+      "source_rva": "0x3e86a5",
+      "target_rva": "0x1155dd",
+      "basis": "dynsym _ZN9GEN_Label18setHorizontalAlignEj",
+      "source_library_sha256": "ac07a5dfb140381bf95813a76794d83437726231a740928e590be8d4ea5dfdbd",
+      "target_library_sha256": "a05b335ef505cc830d1f7fbead792eca4e77dbdb4e642d2225bd9983201ddfa8"
+    },
+    {
+      "library": "libObj.so",
+      "source_rva": "0x3e87f3",
+      "target_rva": "0x11572b",
+      "basis": "dynsym _ZN9GEN_Label16setVerticalAlignE17WGT_VerticalAlign",
+      "source_library_sha256": "ac07a5dfb140381bf95813a76794d83437726231a740928e590be8d4ea5dfdbd",
+      "target_library_sha256": "a05b335ef505cc830d1f7fbead792eca4e77dbdb4e642d2225bd9983201ddfa8"
+    },
+    {
+      "library": "libObj.so",
+      "source_rva": "0x6192ed",
+      "target_rva": "0x6138a1",
+      "basis": "dynsym _ZN2ux6wgtsys6WidgetC1Ev",
+      "source_library_sha256": "ac07a5dfb140381bf95813a76794d83437726231a740928e590be8d4ea5dfdbd",
+      "target_library_sha256": "a05b335ef505cc830d1f7fbead792eca4e77dbdb4e642d2225bd9983201ddfa8"
+    },
+    {
+      "library": "libObj.so",
+      "source_rva": "0x632333",
+      "target_rva": "0x62c8eb",
+      "basis": "dynsym _ZN2ux6wgtsys10WidgetBase9onAnimateEv",
+      "source_library_sha256": "ac07a5dfb140381bf95813a76794d83437726231a740928e590be8d4ea5dfdbd",
+      "target_library_sha256": "a05b335ef505cc830d1f7fbead792eca4e77dbdb4e642d2225bd9983201ddfa8"
+    },
+    {
+      "library": "libObj.so",
+      "source_rva": "0x61ae99",
+      "target_rva": "0x61544d",
+      "basis": "dynsym _ZN2ux6wgtsys5Layer8setClearEb",
+      "source_library_sha256": "ac07a5dfb140381bf95813a76794d83437726231a740928e590be8d4ea5dfdbd",
+      "target_library_sha256": "a05b335ef505cc830d1f7fbead792eca4e77dbdb4e642d2225bd9983201ddfa8"
+    },
+    {
+      "library": "libObj.so",
+      "source_rva": "0x3e8717",
+      "target_rva": "0x11564f",
+      "basis": "dynsym _ZN9GEN_Label7setFontEj",
+      "source_library_sha256": "ac07a5dfb140381bf95813a76794d83437726231a740928e590be8d4ea5dfdbd",
+      "target_library_sha256": "a05b335ef505cc830d1f7fbead792eca4e77dbdb4e642d2225bd9983201ddfa8"
+    },
+    {
+      "library": "libObj.so",
+      "source_rva": "0x89a013",
+      "target_rva": "0x8a17eb",
+      "basis": "private event helper, paired prefix and hook-relative offset",
+      "source_library_sha256": "ac07a5dfb140381bf95813a76794d83437726231a740928e590be8d4ea5dfdbd",
+      "target_library_sha256": "a05b335ef505cc830d1f7fbead792eca4e77dbdb4e642d2225bd9983201ddfa8"
+    },
+    {
+      "library": "libObj.so",
+      "source_rva": "0x89a0e5",
+      "target_rva": "0x8a18bd",
+      "basis": "dynsym _ZN12EventManager4pushEP5Eventb",
+      "source_library_sha256": "ac07a5dfb140381bf95813a76794d83437726231a740928e590be8d4ea5dfdbd",
+      "target_library_sha256": "a05b335ef505cc830d1f7fbead792eca4e77dbdb4e642d2225bd9983201ddfa8"
+    },
+    {
+      "library": "libObj.so",
+      "source_rva": "0x89a161",
+      "target_rva": "0x8a1939",
+      "basis": "dynsym _ZN12EventManager4pushEP5Eventb",
+      "source_library_sha256": "ac07a5dfb140381bf95813a76794d83437726231a740928e590be8d4ea5dfdbd",
+      "target_library_sha256": "a05b335ef505cc830d1f7fbead792eca4e77dbdb4e642d2225bd9983201ddfa8"
+    }
+  ],
+  "sc001_constructor_fix": {
+    "trigger": "on() first UI panel creation; blx sl at code+0x2f60",
+    "old_layer_set_active_rva": "0x61ae6f",
+    "new_layer_set_active_rva": "0x615423",
+    "old_panel_ctor_rva": "0x435ff9",
+    "new_panel_ctor_rva": "0x164271",
+    "old_panel_dtor_rva": "0x435f69",
+    "new_panel_dtor_rva": "0x1641e1",
+    "stale_distance": "0x1e4e76",
+    "new_distance": "0x4b11b2",
+    "stale_new_target_rva": "0x4305ad",
+    "relocated_literal_code_offset": "0x2aa8",
+    "replacement_instruction_code_offsets": [
+      "0x2f32",
+      "0x2f38"
+    ],
+    "replacement_bytes": [
+      "5ff88ca4",
+      "0af2900a"
+    ],
+    "runtime_bias_invariant": "RLC1 adjusts GEN_PanelD1 literal; patched code adds preserved +0x90 to obtain GEN_PanelC1 at any libObj.so load base"
+  },
+  "limitations": [
+    "A single ILCE-7C FW2.03 passed a short ShutterSound SD replacement test; a fresh install with this combined package and long-term stability have not been tested.",
+    "Static prologue, branch and symbol checks do not prove firmware ABI or hardware behavior.",
+    "Guard rectangle tables are initialized by firmware at runtime; static image contains zero table bytes. The guard retains original runtime validation.",
+    "The core V1 anchor uses RW tail-page padding inferred from ELF layout; live mapping, initial state and other-mod occupancy remain physical-camera checks.",
+    "New releases reuse only unchanged hash-pinned components. Changed code stops for profile review; there is no universal firmware delta.",
+    "All upstream notices and licenses are preserved; this build is for local noncommercial research.",
+    "SC-001: first ScreenCal port crashed on first open; this constructor-address fix passed a short one-camera SD-module test on ILCE-7C FW2.03.",
+    "A fresh full v0.5.0 installation, output color comparison, custom settings and long-term stability remain untested."
+  ]
+}

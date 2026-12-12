@@ -59,3 +59,11 @@ SOFTWARE.
    - 任何引用、移植、二次开发或分发，均必须在显眼位置注明来源 **[https://github.com/waisiwei17/sony-a7c-open-plugin](https://github.com/waisiwei17/sony-a7c-open-plugin)** 并保留 `Required Notice:` 声明。
 2. **第三方开源 `.cube` 3D LUT 素材说明**：
    - 用户如自行使用 `a7c_pack_lut_bundle.py` 将社区开源 `.cube` LUT（例如采用 MIT 或 CC-BY-4.0 许可的公开胶片/电影模拟 LUT）打包进 SD 卡 `/ZVC/*.bin` 分享给他人进行非商业测试，请务必遵循原 `.cube` 作者的许可证要求，在旁附带 `CREDITS.txt` 注明原 LUT 仓库、作者姓名与许可证类型，切勿将他人的开源 LUT 当作自有商业素材售卖。
+
+## 四、FW 2.03 移植版补充署名
+
+- 本移植版的主项目、v0.5.0 功能和预编译插件来自 [waisiwei17/sony-a7c-open-plugin](https://github.com/waisiwei17/sony-a7c-open-plugin)，原始许可证与 `NOTICE` 保留在仓库和成品包中。
+- FW 2.03 移植研究参考 [tinthien7918/sony-a7c-lut-and-menu](https://github.com/tinthien7918/sony-a7c-lut-and-menu)。Sony USB Service Mode 连接实现另参考 [dino2048/zv-e10-toolkit](https://github.com/dino2048/zv-e10-toolkit)；其它上游贡献者仍按本文件前文列示。
+- `docs/images/upstream-lookpicker-01-08-sony.jpg` 原文件为主项目 tag `v0.5.0` 的 `docs/assets/color_compare_01_08_sony.jpg`，用于展示原项目 Look Picker 的索尼创意外观对比，未作为本移植版 FW 2.03 实机验收图。版权及非商业条件遵循主项目。
+- `docs/images/v050-fw203-screen-cal-real-test.jpg` 为本移植版单机短测的实机照片，感谢测试者提供；图片只证明屏幕校色面板可见。
+- `docs/images/v040-second-camera-*.jpg` 为另一位群友提供的三张 v0.4.0 / FW 2.03 实机照片；图片仅展示 Mods、Aspect Crop 与 Look Picker 界面，未附安装日志或机内版本照片。

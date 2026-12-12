@@ -85,7 +85,7 @@ def load_profile(path: Path) -> dict:
             if len(spec[key]) != 64 or any(c not in "0123456789abcdef" for c in spec[key]):
                 raise AdaptError(f"Invalid profile hash: {spec['path']}")
     if len(paths) != len(set(paths)) or len(paths) < 11:
-        raise AdaptError("Profile must list all 11 runtime artifacts without duplicates")
+        raise AdaptError("Profile must list all release runtime artifacts without duplicates")
     return obj
 
 
@@ -138,10 +138,11 @@ def audit(release: Path, profile: dict) -> dict:
                 status, info = "invalid", {"error": str(e), "sha256": h}
         rows.append({"path": spec["path"], "status": status, **info})
     extra = sorted(p.name for p in (release / "sd_card_files/mods").glob("*.mod") if "sd_card_files/mods/" + p.name not in {s["path"] for s in profile["files"]})
-    ready = all(r["status"] in ("known-source", "already-target") for r in rows) and not extra and not profile.get("unresolved")
+    ready = (all(r["status"] in ("known-source", "already-target") for r in rows)
+             and not extra and not profile.get("unresolved") and not profile.get("hardware_hold"))
     return {"source": str(release), "target_firmware": profile["target_firmware"], "offline_patch_ready": ready,
             "camera_verified": False, "files": rows, "unknown_mods": extra, "unresolved": profile.get("unresolved", []),
-            "limitations": profile.get("limitations", [])}
+            "hardware_hold": profile.get("hardware_hold"), "limitations": profile.get("limitations", [])}
 
 
 def build(release: Path, output: Path, profile: dict, *, allow_research: bool = False) -> dict:
@@ -175,15 +176,20 @@ def build(release: Path, output: Path, profile: dict, *, allow_research: bool = 
             if p.is_file():
                 dest = stage / ("UPSTREAM_MANIFEST.sha256" if name == "MANIFEST.sha256" else name)
                 shutil.copyfile(p, dest)
-        report.update(profile_id=profile["profile_id"], validation="this-build-offline; matching ShutterSound bytes tested on one previously installed camera",
+        is_v050 = profile.get("source_release", "").endswith("v0.5.0")
+        validation = ("this-build-offline; corrected ScreenCal bytes passed a short test on one previously installed FW2.03 camera; fresh full install untested" if is_v050 else
+                      "this-build-offline; matching ShutterSound bytes tested on one previously installed camera")
+        report.update(profile_id=profile["profile_id"], validation=validation,
                       automatic_installation=False,
-                      status="research-candidate" if profile.get("unresolved") else "experimental-offline-build")
+                      status="hardware-failure-research-only" if profile.get("hardware_hold") else "research-candidate" if profile.get("unresolved") else "experimental-offline-build")
         report["output_hashes"] = {rel: digest(data) for rel, data in files.items()}
         (stage / "ADAPTATION_REPORT.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         (stage / "MANIFEST.sha256").write_text("".join(f"{digest(data)}  {rel}\n" for rel, data in sorted(files.items())), encoding="ascii")
+        hardware_note = ("The original SC-001 ScreenCal port failed on first open. This corrected ScreenCal passed a short test on one previously installed FW2.03 camera; this full build has not had a fresh-install test.\n" if is_v050 else
+                         "The matching ShutterSound.mod passed a short test on one previously installed FW2.03 camera; this complete build has not had a fresh-install test.\n")
         (stage / "READ_ME_FIRST.txt").write_text(
             "Sony A7C FW 2.03 local experimental plugin build.\n"
-            "This build passed offline checks. The matching ShutterSound.mod passed a short test on one previously installed FW2.03 camera; this complete build has not had a fresh-install test.\n"
+            + hardware_note +
             "Do not run the original FW 2.00 installer. Use the separate explicit FW2.03 installer.\n"
             "Read ADAPTATION_REPORT.json, including unresolved items, before using these artifacts.\n"
             "Original source: https://github.com/waisiwei17/sony-a7c-open-plugin\n"
@@ -220,7 +226,9 @@ def main(argv: list[str] | None = None) -> int:
             print(f"{r['status']:16} {r['path']}")
         for issue in report.get("unresolved", []):
             print("UNRESOLVED:", issue)
-        print("This adapter run: offline only; no USB or camera writes. See docs/SS001_HARDWARE_VALIDATION.md for the separate one-camera test.")
+        if report.get("hardware_hold"):
+            print("HARDWARE HOLD:", report["hardware_hold"])
+        print("This adapter run: offline only; no USB or camera writes. The selected release still needs its own hardware validation.")
         if args.command == "adapt":
             print("Output:", args.output.resolve())
         return 0 if report["offline_patch_ready"] else 2

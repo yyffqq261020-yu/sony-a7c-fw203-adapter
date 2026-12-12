@@ -1,0 +1,27 @@
+{
+  "case_id": "SC-001",
+  "date_local": "2026-12-12",
+  "target": "Sony ILCE-7C Mark I, stock firmware Ver. 2.03",
+  "scope": "single SD ScreenCal module replacement on previously installed v0.4.0 FW2.03 base",
+  "failed_first_candidate_sha256": "017788269d421af0e91dad513616179bec7ecabe7169b85162362dda4c423a0b",
+  "corrected_module_sha256": "a0ba0775114c5fb183d748015bf546b7361d10b8ea8a3b1d4766e44e003534e6",
+  "computer_verified": {
+    "sd_drive_type": "Removable",
+    "sd_filesystem": "exFAT",
+    "screen_initially_absent": true,
+    "old_runtime_files_matched_before_and_after": 9,
+    "new_module_write_readback_sha256_matched": true,
+    "usb_or_firmware_write": false
+  },
+  "camera_user_reported": [
+    "Cold boot, capture screen, old Mods and ScreenCal entry normal.",
+    "First ScreenCal open and exit normal; controls responsive.",
+    "Second open and one built-in preset switch normal.",
+    "LCD and EVF switching normal.",
+    "Photo taken with calibration enabled was visible in camera playback; old plugins remained usable.",
+    "After power off and battery removal for about 30 seconds, cold boot, Mods, ScreenCal open/exit, photo and playback all normal."
+  ],
+  "photo": "docs/images/v050-fw203-screen-cal-real-test.jpg",
+  "conclusion": "One-camera short single-module regression passed. Corrected first-open path did not reproduce prior rapid restart.",
+  "limits": "Photo shows the ScreenCal preset UI only. No camera crash trace; fresh full-package installation, output color file comparison, full settings matrix and long-term stability untested."
+}
