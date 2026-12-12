@@ -1,2 +1,3 @@
 7ffa99a954ca8d25c180455e068f9fcb0f5ab8f84a377732d4ddacf1178d988d  A7C-v0.4.0-FW2.03-Runtime-Experimental.zip
 b985ad1a04a45ef1e611972f6166f0d3aca4178020adbe6b3f54e2e91f12436a  A7C-v0.4.0-FW2.03-SS001-Candidate-14site.zip
+b7708a95fea2f89620507fe509de4925ce969fdb63bf6c5d8ff7316232b3cf2f  A7C-v0.4.0-FW2.03-Runtime-SS001-Validated.zip
