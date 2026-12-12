@@ -26,6 +26,8 @@
 | `ShutterSound.mod` | 内置音色、音量调节和 SD 卡自定义音效。 |
 | `MenuTouchFull.mod` | 原生菜单和 Fn 页触控。 |
 
+**可选实验模块：** 原项目 v0.5.0 另有 [SoftSkinMenu.mod（社区 PR #5，@reproducepark）](https://github.com/waisiwei17/sony-a7c-open-plugin/releases/tag/v0.5.0)，单独发布且不在默认五模块包内。它目前**未作为 FW 2.03 适配版发布**；原项目文件只针对 FW 2.00，切勿直接复制到 2.03 的 SD 卡。该模块显示原厂柔肤菜单；选择柔肤等级可能写入机身持久设置，移除前应先设回「关」。
+
 <details>
 <summary>查看一张原项目 Look Picker 色彩对比图</summary>
 
