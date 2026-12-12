@@ -1,30 +1,25 @@
-# Codex 协助指令：紧急维护期间只做离线准备
+# 给 Codex 的 FW 2.03 安装协助指令
 
-> **当前暂停新安装。** ShutterSound 在 FW 2.03 上首次点击无响应、再次点击死机；测试者取下电池后恢复。不要点击快门音效菜单。详见 [已知问题](../KNOWN_ISSUES.md)。
-
-下列指令已替代此前允许继续安装的版本。相机已安装成功和部分功能反馈仍保留在 [实机记录](HARDWARE_TEST.md)，音效“通过”结论已撤回。
-
-## 复制给 Codex
+将下面整段复制到有本地文件与 USB 操作能力的 Codex。当前推荐包的音效模块已在一台此前安装同版底座的 ILCE-7C FW 2.03 上通过短程专项验证；**新成品包首次整包安装尚未单独实测**。请先阅读[实机记录](SS001_HARDWARE_VALIDATION.md)与[安装说明](INSTALLER.md)。
 
 ```text
-请协助核验 Sony A7C FW 2.03 移植版，当前处于快门音效死机的紧急维护期：
-https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter
+请协助我使用公开仓库 https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter 安装一代 Sony ILCE-7C 原厂 FW 2.03 的 v0.4.0 插件移植版。
 
-先读取最新 README.md、KNOWN_ISSUES.md、docs/HARDWARE_TEST.md、docs/INSTALLER.md 和 docs/TRANSPORT.md，并记录实际提交。当前只允许离线准备、哈希校验及已有日志整理，到此停止。禁止写SD、连接相机做新安装、试听音效、自动卸载/回滚，禁止直接调用底层事务或修改暂停保护。
+先读仓库最新 README.md、KNOWN_ISSUES.md、SOURCES.json、artifacts/SHA256SUMS.txt、docs/INSTALLER.md、docs/TRANSPORT.md、docs/SS001_HARDWARE_VALIDATION.md，并记录实际提交号。只使用标为 Runtime-SS001-Validated 的新 ZIP；旧 Runtime-Experimental ZIP 的快门音效有实机死机记录，历史 Candidate 包仅供追溯。不得用旧包、旧安装器或跳过哈希/固件锁。
 
-已知问题：一代ILCE-7C、FW2.03，第一次点击Mods中的“快门音效”无响应，第二次点击死机；测试者取下电池后恢复。不要为了收集资料再次复现。先询问我是否已经安装、当前是否可以正常开机；已卡死时先说明报告中的取电池恢复经验，不运行USB命令。
+先问我相机是否已经安装过插件、是否正常开机、机身是否确为一代 ILCE-7C，以及屏幕版本是否为 Ver. 2.03。若已安装，先核对现状与已有备份/journal，避免重放首次安装；若机型或固件不符，停止。
 
-在我选定的独立目录获取最新源码。已有output/backups/sessions及用户改动必须保留，不强制重置。可直接在项目虚拟环境准备requirements-usb.txt、运行pip check和tools/prepare_inputs.py --download，校验固定原版输入、PMCA和toolkit，不更换系统驱动。
+在独立目录获取最新仓库。保留已有 output、backups、sessions、用户改动，不强制重置。下载推荐包，按 SHA256SUMS.txt 检查 ZIP 的实收 SHA-256；解压到 output/v0.4.0-fw203-final/，再执行 install_fw203.py --mode verify-local。确认 11 个目标组件与 SD 九件结构全部通过，尤其 ShutterSound.mod 的 SHA-256 为 5d1c7eac295e466ef1579fff37f746b9f7e02496a1c033cd2805c94df11d270b。校验失败即停止，不自行改 profile 或组件。
 
-如需离线核验成品，按artifacts/SHA256SUMS.txt核对已知ZIP，当前SHA-256为7ffa99a954ca8d25c180455e068f9fcb0f5ab8f84a377732d4ddacf1178d988d。安全解压到新目录，不覆盖已有结果。仅执行install_fw203.py --mode verify-local；通过只说明11组件、容器/ELF和SD九件结构匹配，不代表音效问题已解决。
+可运行 tools/prepare_inputs.py --download 准备固定原版输入、PMCA 与 toolkit；显示原版 ZIP 外层 SHA 变化时检查脚本支持的两份已核验包，不关闭校验。建立项目虚拟环境并安装 requirements-usb.txt，检查 pip 依赖。任何来源或下载校验异常都先停止。
 
-安装器prepare-sd和install模式已主动停止，退出码2是维护暂停，不能绕过。不要使用旧脚本继续安装，不要求我重试点击音效菜单，不把模拟通过当作修复。
+动 SD 前请明确盘符和内容，备份并核对原卡。运行 install_fw203.py --mode prepare-sd --sd-dir <明确盘符>，保存 backups 中的备份与回读记录。脚本只处理 mods 四件、ZVC 一件、a7c_boot 四件。不要猜盘符、格式化卡或清理照片。
 
-可整理本地已有安装日志、session、journal、备份清单和我提供的触发顺序；不自动创建新的相机会话。恢复工作开始前先检查已有事务进度，不能重复持久写入。任何进一步设备诊断、写卡、驱动变更、卸载或回退，都先提供准确目标、命令和影响，并取得对应授权。
+连接相机前按 docs/TRANSPORT.md 核对 USB 设备 VID/PID、接口与驱动。正常大容量存储 054C:0D29 和服务模式 054C:0336 是两种身份；成功案例均使用 libusb-win32 1.4.0.0。驱动变更应由我在设备管理器/Zadig 中确认并手动操作，你只读复核。超时要保存日志并定位，不自动重试。check-only 虽然只读业务状态，Jiritsu 启动仍会暂存 /tmp/jiritsu，不能称为零写入。
 
-保留waisiwei17主项目v0.4.0、tinthien7918的2.03参考及dino2048连接项目的致谢。最后交付简短REPORT.md，列出实际提交、包哈希、离线核验、原始日志位置、已知触发过程和待修复项；完成离线阶段即停止，等待明确的修复版本与实机验证。
+当本地包、SD 回读、驱动和机型版本都通过后，先运行一次带独立 --session-dir 的 check-only。审阅预检输出、现有 preload 与可能冲突；任何版本不符、未知状态、部分完成的旧事务都停止。若确认为首次安装并由我明确决定执行，才运行 install_fw203.py --mode install --confirm-install --sd-dir <明确盘符> --session-dir <新目录>。记录七路径备份、六件逐件回读、最终 preload 状态与 journal。USB 超时或状态不确定时不要自动回滚或重复安装。
+
+正常结束后关闭连接，关机、拔 USB、取电池约 30 秒，再插 SD 冷启动。按步骤确认拍照界面、Mods、Aspect Crop、Look Picker、音效菜单第一次进入/退出、第二次进入/退出、一次音效或快门、照片回放保存，最后再断电冷启动复查。每步有异常就停止，不反复点击或压力测试。单机短测不能宣称普遍稳定。
+
+最后给我 REPORT.md：实际仓库提交、ZIP/模块哈希、机型固件、依赖和驱动、SD/机身备份位置、每个步骤的真实结果、日志与未验证范围。区分脚本校验、相机日志和我的主观观察；不要把未执行步骤写成通过。保留上游 waisiwei17、2.03 参考 tinthien7918 与连接项目 dino2048 的署名。
 ```
-
-目标：Codex。此版本把维护暂停放在指令开头，防止旧安装流程继续写卡和写机身。
-
-这段指令用于具有真实系统访问权限的 AI。粘贴前核对工作目录、权限和停止条件。维护暂停不会因用户同意承担风险或离线测试通过而自动解除。
