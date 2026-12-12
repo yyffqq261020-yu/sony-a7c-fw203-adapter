@@ -64,6 +64,8 @@ python install_fw203.py --mode verify-local --package output/v0.5.0-fw203-sc001-
 
 ## 非商业使用、致谢与风险
 
-**严格非商业用途。严禁任何收费代装、淘宝/闲鱼/付费群倒卖、软硬件捆绑或去署名再分发。** 保留原项目的 [LICENSE](LICENSE)、[NOTICE](NOTICE) 和 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)；使用与转发须显著注明[waisiwei17 主项目](https://github.com/waisiwei17/sony-a7c-open-plugin)及原作者。感谢 waisiwei17 和主项目贡献者提供 v0.5.0 插件，感谢 tinthien7918 提供 FW2.03 移植参考，感谢 dino2048/zv-e10-toolkit、其它上游研究者及参与实机测试的朋友。完整署名见第三方声明。
+**严格非商业用途。严禁任何收费代装、淘宝/闲鱼/付费群倒卖、软硬件捆绑或去署名再分发。** 保留原项目的 [LICENSE](LICENSE)、[NOTICE](NOTICE) 和 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+
+**转载、制作教程或再分发本移植版时，请同时注明三处来源：** 原插件与功能设计：[waisiwei17 主项目](https://github.com/waisiwei17/sony-a7c-open-plugin)；FW 2.03 移植参考：[tinthien7918 项目](https://github.com/tinthien7918/sony-a7c-lut-and-menu)；本版适配发布与维护：[yyffqq261020-yu/sony-a7c-fw203-adapter](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter)。个人使用也请保留随包署名文件。另感谢 [dino2048/zv-e10-toolkit](https://github.com/dino2048/zv-e10-toolkit) 提供连接依据，以及主项目贡献者、其它上游研究者和参与实机测试的朋友；完整署名见第三方声明。
 
 Sony 是注册商标；α7C、ILCE-7C 等名称和标识是 Sony Corporation 的商标或注册商标。本项目是独立社区移植，**与索尼公司无关，也未获索尼授权或背书**。操作前请再次核对 `Ver. 2.03`、包哈希和[安全安装步骤](docs/INSTALLER.md)；机型或固件不符时停止。

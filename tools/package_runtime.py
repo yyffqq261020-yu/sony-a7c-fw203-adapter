@@ -68,6 +68,9 @@ README_V050 = """# Sony A7C Open Plugin v0.5.0 — FW 2.03 移植候选
 
 感谢 waisiwei17 及原项目贡献者制作主项目；感谢 tinthien7918 及其项目贡献者
 提供 FW 2.03 移植方案与参考；感谢 dino2048/zv-e10-toolkit 的连接依据。
+本 FW 2.03 移植版由 yyffqq261020-yu 发布与维护：
+https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter
+转载、制作教程或再分发时，请同时注明原插件项目、FW 2.03 参考项目和本移植仓库。
 严格非商业用途。严禁任何收费代装、淘宝/闲鱼/付费群倒卖、软硬件捆绑或去署名再分发。
 保留 LICENSE、NOTICE、THIRD_PARTY_NOTICES.md，遵守原项目非商业条款。
 Sony、α7C、ILCE-7C 为 Sony Corporation 的商标或注册商标；本项目与索尼公司无关。
@@ -129,6 +132,9 @@ def main() -> None:
 本模块移植自 waisiwei17/sony-a7c-open-plugin v0.5.0：
 https://github.com/waisiwei17/sony-a7c-open-plugin
 致谢 tinthien7918 的 FW2.03 参考项目及 dino2048 的连接依据。保留随包 LICENSE、NOTICE 与 THIRD_PARTY_NOTICES.md。
+本 FW2.03 移植版由 yyffqq261020-yu 发布与维护：
+https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter
+转载、制作教程或再分发时，请同时注明原插件项目、FW2.03 参考项目和本移植仓库。
 严格非商业用途；严禁任何收费代装、淘宝/闲鱼/付费群倒卖、软硬件捆绑或去署名再分发。
 Sony、α7C、ILCE-7C 为 Sony Corporation 的商标或注册商标；本项目与索尼公司无关。只用于一代 ILCE-7C 原厂 Ver. 2.03。
 """

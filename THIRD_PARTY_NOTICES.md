@@ -62,6 +62,7 @@ SOFTWARE.
 
 ## 四、FW 2.03 移植版补充署名
 
+- 本 FW 2.03 适配版的发布与维护：[@yyffqq261020-yu](https://github.com/yyffqq261020-yu)，仓库 [sony-a7c-fw203-adapter](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter)。转载、制作教程或再分发本移植版时，请在保留原作者署名的同时注明本移植仓库与维护者；这不改变原项目插件的作者与许可证。
 - 本移植版的主项目、v0.5.0 功能和预编译插件来自 [waisiwei17/sony-a7c-open-plugin](https://github.com/waisiwei17/sony-a7c-open-plugin)，原始许可证与 `NOTICE` 保留在仓库和成品包中。
 - FW 2.03 移植研究参考 [tinthien7918/sony-a7c-lut-and-menu](https://github.com/tinthien7918/sony-a7c-lut-and-menu)。Sony USB Service Mode 连接实现另参考 [dino2048/zv-e10-toolkit](https://github.com/dino2048/zv-e10-toolkit)；其它上游贡献者仍按本文件前文列示。
 - `docs/images/upstream-lookpicker-01-08-sony.jpg` 原文件为主项目 tag `v0.5.0` 的 `docs/assets/color_compare_01_08_sony.jpg`，用于展示原项目 Look Picker 的索尼创意外观对比，未作为本移植版 FW 2.03 实机验收图。版权及非商业条件遵循主项目。
