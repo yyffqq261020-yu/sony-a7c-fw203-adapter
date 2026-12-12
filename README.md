@@ -1,5 +1,20 @@
 # Sony α7C 一代 · FW 2.03 插件适配版
 
+## 原作者 v0.5.0 功能亮点
+
+以下按 [waisiwei17 原项目的完整功能对照表](https://github.com/waisiwei17/sony-a7c-open-plugin/blob/v0.5.0/README.md)整理。版本号沿用原项目标识，文件大小按本仓库的 FW 2.03 成品重新核对；柔肤菜单是独立可选模块。
+
+| 插件 | 版本 / 本版大小 | 原项目功能亮点 | 本仓库分发 |
+| --- | --- | --- | --- |
+| `MenuTouchFull.mod` | v3.2 / 5.0 KiB | 原生菜单触控，包括二级弹窗与 Fn 十二宫格。 | 默认包含 |
+| `LookPicker.mod` | v2.2.3 / 61.6 KiB | 机内创意外观、胶片模拟、六轴微调及 SD 卡扩展滤镜。 | 默认包含 |
+| `AspectCrop.mod` | v1.0 / 23.8 KiB | 九种构图比例、遮幅与可选 JPEG 裁切，输出到 `SD:/CROP/`。 | 默认包含 |
+| `ShutterSound.mod` | v2.1 / 13.4 KiB | 三种内置音色、音量调节及 SD 卡自定义快门音效。 | 默认包含 |
+| `ScreenCal.mod` | v2.1 / 13.7 KiB | 背屏预设、四轴微调及 LCD / EVF 分离；调整显示，不改变照片色彩。 | 默认包含 |
+| `SoftSkinMenu.mod` | 社区 PR #5 / 304 B | 显示原厂「柔肤效果」菜单，主要用于静态 JPEG。 | [独立可选候选](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/blob/main/docs/SOFTSKIN_FW203_OPTIONAL.md)，不在默认包中 |
+
+功能说明来自原项目；本仓库的运行文件针对 FW 2.03 重新适配，实机验证范围见下文。[查看原作者的详细功能介绍与更多预览](https://github.com/waisiwei17/sony-a7c-open-plugin)。
+
 将 [waisiwei17 的 sony-a7c-open-plugin v0.5.0](https://github.com/waisiwei17/sony-a7c-open-plugin) 适配到一代 α7C 的原厂 **Ver. 2.03**。默认包含与原项目对应的五个插件；柔肤菜单另有独立可选候选包。
 
 **适用：`ILCE-7C` 一代 + 机身显示 `Ver. 2.03`。** 原项目发行包适用于 `Ver. 2.00`，两版文件不能混用。
@@ -42,17 +57,7 @@
 
 这段指令适合能读取本地文件、读卡器和 USB 状态的 Codex 或同类 AI。你仍需亲自确认相机屏幕、插拔电池和每一阶段的实际结果。[完整 AI 安装指令](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/blob/main/docs/AI_INSTALL_V050.md)提供具体校验与回退步骤；试用柔肤请改用[柔肤专用指令](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/blob/main/docs/AI_SOFTSKIN_FW203.md)。
 
-## 默认包含什么
-
-这五项对应[原项目 v0.5.0 的默认插件](https://github.com/waisiwei17/sony-a7c-open-plugin/releases/tag/v0.5.0)。下表是**功能说明**，实际验证范围见下一节。
-
-| 功能 | 对应模块 | 能做什么 |
-| --- | --- | --- |
-| 菜单触控 | `MenuTouchFull.mod` | 扩展原生菜单和 Fn 页的触控操作。 |
-| 机内外观 | `LookPicker.mod` | 创意外观、胶片风格、六轴微调和 SD 卡扩展滤镜。 |
-| 构图与裁切 | `AspectCrop.mod` | 九种构图比例，以及可选的机内 JPEG 裁切。 |
-| 快门音效 | `ShutterSound.mod` | 内置音色、音量调节和 SD 卡自定义音效。 |
-| 屏幕校色 | `ScreenCal.mod` | 背屏预设、微调及 LCD / EVF 切换；用于显示校准，不改变照片色彩。 |
+## 柔肤菜单：独立可选
 
 **柔肤菜单单独下载。** `SoftSkinMenu.mod` 来自 [@reproducepark 的社区 PR #5](https://github.com/waisiwei17/sony-a7c-open-plugin/pull/5)。本仓库只提供适配 2.03 的独立候选，不把它装入默认五模块包。它显示相机原有的「柔肤效果」菜单；移除前必须先在菜单中设回「关」。[查看风险与步骤](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/blob/main/docs/SOFTSKIN_FW203_OPTIONAL.md)。
 
