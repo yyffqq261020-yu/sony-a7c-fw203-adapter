@@ -6,7 +6,7 @@
 
 本文件说明库接口，不会自动连接相机。安装入口由上层工具统一提供。
 
-依赖已固定在 `transport-toolkit` commit `7f1acbe6a8b5c7f074583d90663729ca30f4cdd4`。在仓库根目录显式执行 `python tools/prepare_inputs.py --version v0.5.0 --download`（维护旧版时改为 `v0.4.0`），会按 SHA-256 校验并在本地准备 toolkit 和原版发布包中的 PMCA 源码；这些输入不入库。本工具的 USB 依赖见 `requirements-usb.txt`，安装入口会定位本地 vendor_usb。准备环境本身不连接相机。不要自动运行随 Sony 固件附带的更新器。
+依赖已固定在 `transport-toolkit` commit `7f1acbe6a8b5c7f074583d90663729ca30f4cdd4`。在仓库根目录显式执行 `python tools/prepare_inputs.py --download`，会按 SHA-256 校验并在本地准备 toolkit 和原版发布包中的 PMCA 源码；这些输入不入库。本工具的 USB 依赖见 `requirements-usb.txt`，安装入口会定位本地 vendor_usb。准备环境本身不连接相机。不要自动运行随 Sony 固件附带的更新器。
 
 接口例子（只有显式调用此函数时才建立 USB 会话）：
 

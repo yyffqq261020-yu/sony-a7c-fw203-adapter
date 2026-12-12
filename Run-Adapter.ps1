@@ -22,16 +22,10 @@ if (-not $pythonExe) {
     }
 }
 if (-not $pythonExe) { throw 'Python 3.10+ is required. Install Python, then run this launcher again.' }
-if (-not $Version) {
-    Write-Host 'Select the exact upstream release: v0.5.0 (current) or v0.4.0 (legacy).'
-    $Version = Read-Host 'Release version'
-    if ($Version -notin @('v0.4.0', 'v0.5.0')) { throw 'Choose v0.5.0 or v0.4.0 explicitly.' }
-}
 if (-not $Source) {
-    $archive = Join-Path $taskRoot ('inputs/a7c-open-plugin-' + $Version + '-sd-boot.zip')
-    $sourceDir = Join-Path $taskRoot $(if ($Version -eq 'v0.5.0') { 'upstream-v050' } else { 'upstream' })
-    if (Test-Path -LiteralPath $archive) { $Source = $archive }
-    elseif (Test-Path -LiteralPath (Join-Path $sourceDir 'release/v0.3-sd-boot')) { $Source = $sourceDir }
+    if (Test-Path -LiteralPath (Join-Path $taskRoot 'inputs/a7c-open-plugin-v0.5.0-sd-boot.zip')) { $Source = Join-Path $taskRoot 'inputs/a7c-open-plugin-v0.5.0-sd-boot.zip' }
+    elseif (Test-Path -LiteralPath (Join-Path $taskRoot 'upstream/release/v0.3-sd-boot')) { $Source = Join-Path $taskRoot 'upstream' }
+    elseif (Test-Path -LiteralPath (Join-Path $taskRoot 'inputs/a7c-open-plugin-v0.4.0-sd-boot.zip')) { $Source = Join-Path $taskRoot 'inputs/a7c-open-plugin-v0.4.0-sd-boot.zip' }
     else {
         Add-Type -AssemblyName System.Windows.Forms
         $dialog = New-Object System.Windows.Forms.OpenFileDialog
@@ -40,6 +34,11 @@ if (-not $Source) {
         if ($dialog.ShowDialog() -ne [System.Windows.Forms.DialogResult]::OK) { exit 1 }
         $Source = $dialog.FileName
     }
+}
+if (-not $Version) {
+    $leaf = [System.IO.Path]::GetFileName($Source)
+    if ($leaf -match 'v0\.5\.0' -or (Test-Path -LiteralPath (Join-Path $Source 'release/v0.3-sd-boot/sd_card_files/mods/ScreenCal.mod'))) { $Version = 'v0.5.0' }
+    else { $Version = 'v0.4.0' }
 }
 $profile = Join-Path $taskRoot ('profiles/' + $Version + '-fw203.json')
 if (-not (Test-Path -LiteralPath $profile)) { throw ('Missing reviewed profile: ' + $profile) }
