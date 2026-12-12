@@ -18,7 +18,7 @@
 
 路径 A：已安装本仓库 v0.4.0 FW2.03 底座。使用 A7C-v0.5.0-FW2.03-ScreenCal-SC001-Short-Tested.zip。相机关机、断 USB、取电池约 30 秒；把 SD 卡插入读卡器，确认盘符。先只读核对原有九件及照片目录，再备份原九件。只新增 sd_card_files/mods/ScreenCal.mod 对应的卡上 mods/ScreenCal.mod，不覆盖旧九件或照片。写后读回新模块与旧九件哈希，安全弹卡、冷启动。先验旧插件，再依次单击进入/退出 ScreenCal、第二次进入并切换一个内置预设、背屏与 EVF 切换、拍照及回放、取电池冷启动。任一步闪屏、重启、卡住或异常即停，不连续点击；断电后从读卡器仅移走新增模块并复核原九件。
 
-路径 B：从未安装本仓库底座。使用 A7C-v0.5.0-FW2.03-Runtime-SC001-Candidate.zip；已有另一位用户反馈这条首次整包安装路径成功。解压至 output/v0.5.0-fw203-sc001-validated/。先运行 python install_fw203.py --mode verify-local --package output/v0.5.0-fw203-sc001-validated --profile profiles/v0.5.0-fw203.json，确认 12 件目标组件和 SD 10 件布局通过。后续参考 docs/INSTALLER.md，但每条 verify-local、prepare-sd、check-only、install 命令都显式传入同一 --package 和 --profile；不要照抄其中 v0.4.0 默认包命令。安装前核对两种 USB 模式的设备与驱动、机型和双版本、备份位置、SD 布局；写入后逐件回读，最后激活 preload。每个会话使用新 session 目录。USB 超时或状态不明时停止，不自动重试。完成后分阶段进行相机验收，各步骤以本机实际结果为准。
+路径 B：从未安装本仓库底座。使用 A7C-v0.5.0-FW2.03-Runtime-SC001-Candidate.zip；已有另一位用户反馈这条首次整包安装路径成功。解压至 output/v0.5.0-fw203-sc001-validated/。先运行 python install_fw203.py --mode verify-local --package output/v0.5.0-fw203-sc001-validated --profile profiles/v0.5.0-fw203.json，确认 12 件目标组件和 SD 10 件布局通过。后续参考 docs/INSTALLER.md；每条 verify-local、prepare-sd、check-only、install 命令都显式传入同一 --package 和 --profile。安装前核对两种 USB 模式的设备与驱动、机型和双版本、备份位置、SD 布局；写入后逐件回读，最后激活 preload。每个会话使用新 session 目录。USB 超时或状态不明时停止，不自动重试。完成后分阶段进行相机验收，各步骤以本机实际结果为准。
 
 记录包和模块的完整 SHA-256、机型版本、卡上旧文件核验、备份位置、每一步的实际现象以及必要时的回退结果。照片在相机回放可见只证明已保存；JPG/RAW 输出色彩需要单独比对。单机短测不等于长期稳定或所有机身通过。严格非商业用途；严禁收费代装、淘宝/闲鱼/付费群倒卖、软硬件捆绑或去署名再分发，保留原作者署名和随包版权文件。
 ```

@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Candidate A7C FW 2.03 installer. Default mode verifies local files only.
+"""A7C FW 2.03 installer; default mode verifies local files only.
 
 Based on sony-a7c-open-plugin (https://github.com/waisiwei17/sony-a7c-open-plugin)
 and the FW2.03 research in tinthien7918/sony-a7c-lut-and-menu.
-No physical-camera validation is claimed. Jiritsu startup temporarily writes
+This script cannot attest a new camera's physical behavior. Jiritsu startup temporarily writes
 /tmp/jiritsu even when the requested business operation is check-only/status.
 """
 from __future__ import annotations
@@ -23,6 +23,7 @@ import uuid
 import zlib
 
 from adapter import load_profile, safe_rel
+from release_catalog import RELEASES, release_for_profile
 from smod import validate_payload
 
 HERE = Path(__file__).resolve().parent
@@ -32,12 +33,7 @@ PRELOAD_PATH = "/etc/ld.so.preload"
 PRELOAD_LINE = b"/setting/a7c_boot/a7c_preload.so"
 BOOT_NAMES = ("a7c_preload.so", "a7c_bootd.elf", "core.bin", "mlv2.req", "mlv2_guard", "zvc_fl4.ko")
 BOOT_MODES = {name: ("755" if name in ("a7c_preload.so", "a7c_bootd.elf", "mlv2_guard") else "644") for name in BOOT_NAMES}
-SD_NAMES_V040 = ("mods/MenuTouchFull.mod", "mods/LookPicker.mod", "mods/AspectCrop.mod",
-                 "mods/ShutterSound.mod", "ZVC/a7c_extra_11.bin")
-SD_NAMES_BY_RELEASE = {
-    "waisiwei17/sony-a7c-open-plugin v0.4.0": SD_NAMES_V040,
-    "waisiwei17/sony-a7c-open-plugin v0.5.0": SD_NAMES_V040 + ("mods/ScreenCal.mod",),
-}
+SD_NAMES_V040 = RELEASES["v0.4.0"].sd_names
 RUNTIME_NAMES = ("core.bin", "mlv2.req", "mlv2_guard", "zvc_fl4.ko")
 # Keep the v0.4.0 constants for existing tooling; verification chooses the
 # exact release layout from the hash-pinned profile.
@@ -116,9 +112,10 @@ def verify_local(package: Path, profile_path: Path) -> VerifiedPackage:
         raise InstallError("Hardware hold: " + str(profile["hardware_hold"]))
     if profile.get("unresolved"):
         raise InstallError("The adaptation profile has unresolved items; package use is disabled")
-    sd_names = SD_NAMES_BY_RELEASE.get(profile.get("source_release"))
-    if sd_names is None:
-        raise InstallError("Unrecognized source release in profile")
+    try:
+        sd_names = release_for_profile(profile).sd_names
+    except ValueError as exc:
+        raise InstallError(str(exc)) from exc
     expected_paths = {"payloads/boot_shell/" + name for name in BOOT_NAMES} | {"sd_card_files/" + name for name in sd_names}
     specs = {spec["path"]: spec for spec in profile["files"]}
     if set(specs) != expected_paths or len(profile["files"]) != len(expected_paths):
@@ -527,8 +524,8 @@ class Installer:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--package", type=Path, default=HERE / "output/v0.4.0-fw203-final")
-    parser.add_argument("--profile", type=Path, default=HERE / "profiles/v0.4.0-fw203.json")
+    parser.add_argument("--package", type=Path, help="Explicit extracted package directory")
+    parser.add_argument("--profile", type=Path, help="Explicit reviewed profile for that package")
     parser.add_argument("--mode", choices=("verify-local", "prepare-sd", "check-only", "install", "status", "uninstall"), default="verify-local")
     parser.add_argument("--sd-dir", type=Path)
     parser.add_argument("--backup-root", type=Path, default=HERE / "backups")
@@ -543,6 +540,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--rollback-on-failure", action="store_true", help="Attempt bounded backup restoration only after a reported install check/command failure, never a USB timeout")
     args = parser.parse_args(argv)
     try:
+        if args.package is None or args.profile is None:
+            raise InstallError("Select both --package and --profile explicitly; no release is assumed")
         package = verify_local(args.package, args.profile)
         print(f"[PASS] {len(package.validation)} target hashes and payload containers. Physical test scope is release-specific.")
         if args.mode == "verify-local":

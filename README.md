@@ -89,6 +89,8 @@
 
 本仓库同时提供固定上游输入的一键适配工具 `ONE_CLICK_ADAPT.cmd`、版本化 profile、来源哈希和回归测试。上游二进制变化时工具会停止，需要重新审核规则。[来源与固定哈希](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/blob/main/SOURCES.json) · [v0.5.0 适配说明](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/blob/main/docs/V050_ADAPTATION.md)。
 
+接手维护请先看[维护者入口](docs/MAINTAINER_START_HERE.md)：它标明当前版本、各文件职责、离线构建流程、测试跳过项及相机操作边界。
+
 ## 非商业使用、致谢与反馈
 
 **严格非商业用途。严禁任何收费代装、淘宝/闲鱼/付费群倒卖、软硬件捆绑或去署名再分发。** 保留随包 [`LICENSE`](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/blob/main/LICENSE)、[`NOTICE`](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/blob/main/NOTICE) 和[第三方声明](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/blob/main/THIRD_PARTY_NOTICES.md)。

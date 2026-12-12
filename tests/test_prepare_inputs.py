@@ -54,10 +54,19 @@ class IntegrityTests(unittest.TestCase):
             error = io.StringIO()
             with patch.object(inputs, "ROOT", root), patch.object(inputs, "prepare_release") as prepare:
                 with redirect_stderr(error):
-                    self.assertEqual(inputs.main(["--release-zip", str(archive)]), 1)
+                    self.assertEqual(inputs.main(["--version", "v0.4.0", "--release-zip", str(archive)]), 1)
                 prepare.assert_not_called()
             self.assertIn(hashlib.sha256(archive.read_bytes()).hexdigest(), error.getvalue())
             self.assertEqual(sorted(p.name for p in root.iterdir()), ["unknown.zip"])
+
+    def test_missing_release_selection_stops_before_io(self):
+        error = io.StringIO()
+        with patch.object(inputs, "download") as download, patch.object(inputs, "prepare_release") as prepare:
+            with redirect_stderr(error):
+                self.assertEqual(inputs.main(["--download"]), 1)
+        download.assert_not_called()
+        prepare.assert_not_called()
+        self.assertIn("Select --version", error.getvalue())
 
     def test_reviewed_digest_does_not_bypass_zip_traversal_guard(self):
         archive = io.BytesIO()
@@ -68,7 +77,7 @@ class IntegrityTests(unittest.TestCase):
             root = Path(td)
             with patch.object(inputs, "ROOT", root), patch.object(inputs, "RELEASE_SHA256S", (hashlib.sha256(data).hexdigest(),)):
                 with self.assertRaises(ValueError):
-                    inputs.prepare_release(data)
+                    inputs.prepare_release(data, "v0.4.0")
             self.assertEqual(list(root.iterdir()), [])
 
 
@@ -89,10 +98,10 @@ class ReleaseFixtureTests(unittest.TestCase):
             shutil.copyfile(ROOT / "profiles/v0.4.0-fw203.json", root / "profiles/v0.4.0-fw203.json")
             accepted = tuple(hashlib.sha256(x).hexdigest() for x in (original, repacked))
             with patch.object(inputs, "ROOT", root), patch.object(inputs, "RELEASE_SHA256S", accepted), redirect_stdout(io.StringIO()):
-                inputs.prepare_release(original)
+                inputs.prepare_release(original, "v0.4.0")
                 first = {p.relative_to(root / "upstream").as_posix(): p.read_bytes()
                          for p in (root / "upstream").rglob("*") if p.is_file()}
-                inputs.prepare_release(repacked)
+                inputs.prepare_release(repacked, "v0.4.0")
             self.assertEqual((root / "inputs" / inputs.RELEASE_NAME).read_bytes(), original)
             second = {p.relative_to(root / "upstream").as_posix(): p.read_bytes()
                       for p in (root / "upstream").rglob("*") if p.is_file()}

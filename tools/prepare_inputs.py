@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Prepare pinned local inputs. Never executes downloads or contacts a camera."""
+"""Prepare hash-pinned local inputs; downloads require --download. Never contacts a camera."""
 from __future__ import annotations
 
 import argparse
@@ -13,25 +13,15 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from adapter import AdaptError, audit, extract_zip, find_release, load_profile
 from fw203_transport import TOOLKIT_COMMIT, TOOLKIT_HASHES
+from release_catalog import RELEASES
 
-RELEASE_NAME = "a7c-open-plugin-v0.4.0-sd-boot.zip"
-RELEASE_SHA256 = "6647d712de4dbbe25ed249880e2997b2718224f436d36c4a0907b33a6c66c6aa"
+RELEASE_NAME = RELEASES["v0.4.0"].source_archive
+RELEASE_SHA256 = RELEASES["v0.4.0"].source_sha256[0]
 # The upstream asset was repacked on 2026-12-11. All 79 file contents are
 # identical; see evidence/dependency-archive-validation.json. Unknown ZIPs
 # remain rejected, and the eleven runtime inputs still pass the profile audit.
-RELEASE_SHA256S = (
-    RELEASE_SHA256,
-    "db0f7108f0bef9a3743b6ea0897aa80dff4d24d480f01e8cb5a391721ef4ee09",
-)
-RELEASE_URL = ("https://github.com/waisiwei17/sony-a7c-open-plugin/"
-               "releases/download/v0.4.0/" + RELEASE_NAME)
-RELEASES = {
-    "v0.4.0": (RELEASE_NAME, RELEASE_SHA256S, RELEASE_URL, "v0.4.0-fw203.json", "upstream"),
-    "v0.5.0": ("a7c-open-plugin-v0.5.0-sd-boot.zip",
-               ("b7db2661487cbbc8dd762c192546bdae7268bc690041a7d4fbdff1fa210db0f3",),
-               "https://github.com/waisiwei17/sony-a7c-open-plugin/releases/download/v0.5.0/a7c-open-plugin-v0.5.0-sd-boot.zip",
-               "v0.5.0-fw203.json", "upstream-v050"),
-}
+RELEASE_SHA256S = RELEASES["v0.4.0"].source_sha256
+RELEASE_URL = RELEASES["v0.4.0"].source_url
 
 
 def checked(data: bytes, expected: str | tuple[str, ...], name: str) -> bytes:
@@ -71,8 +61,9 @@ def save(path: Path, data: bytes) -> None:
         stream.write(data)
 
 
-def prepare_release(data: bytes, version: str = "v0.4.0") -> None:
-    release_name, hashes, _, profile_name, upstream_dir = RELEASES[version]
+def prepare_release(data: bytes, version: str) -> None:
+    release = RELEASES[version]
+    release_name, hashes = release.source_archive, release.source_sha256
     if version == "v0.4.0":
         hashes = RELEASE_SHA256S  # Retain the reviewed repack fixture override.
     checked(data, hashes, release_name)
@@ -89,10 +80,10 @@ def prepare_release(data: bytes, version: str = "v0.4.0") -> None:
         extracted.mkdir()
         extract_zip(archive, extracted)
         release = find_release(extracted)
-        report = audit(release, load_profile(ROOT / "profiles" / profile_name))
+        report = audit(release, load_profile(ROOT / "profiles" / RELEASES[version].profile_name))
         if not report["offline_patch_ready"]:
             raise ValueError("Pinned release failed the adapter's input audit")
-        target = ROOT / upstream_dir / "release/v0.3-sd-boot"
+        target = ROOT / RELEASES[version].input_dir / "release/v0.3-sd-boot"
         files = sorted(p for p in release.rglob("*") if p.is_file())
         # Preflight before copying, including parent symlinks and unknown files.
         planned = {p.relative_to(release) for p in files}
@@ -144,18 +135,20 @@ def prepare_toolkit(local: Path | None, allow_download: bool) -> None:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--version", choices=tuple(RELEASES), default="v0.4.0")
+    parser.add_argument("--version", choices=tuple(RELEASES), help="Required: reviewed upstream release version")
     parser.add_argument("--download", action="store_true", help="Explicitly allow pinned public downloads")
     parser.add_argument("--release-zip", type=Path, help="Use an existing original full release ZIP for --version")
     parser.add_argument("--toolkit", type=Path, help="Use an existing pinned toolkit checkout")
     args = parser.parse_args(argv)
     try:
-        release_name, hashes, url, _, _ = RELEASES[args.version]
-        archive = args.release_zip or ROOT / "inputs" / release_name
+        if args.version is None:
+            raise ValueError("Select --version v0.4.0 or v0.5.0 explicitly")
+        spec = RELEASES[args.version]
+        archive = args.release_zip or ROOT / "inputs" / spec.source_archive
         if archive.is_file():
-            data = checked(archive.read_bytes(), hashes, str(archive))
+            data = checked(archive.read_bytes(), spec.source_sha256, str(archive))
         elif args.download and args.release_zip is None:
-            data = download(url, hashes, 4 * 1024 * 1024)
+            data = download(spec.source_url, spec.source_sha256, 4 * 1024 * 1024)
         else:
             raise ValueError("Release input missing; use --release-zip PATH or --download")
         prepare_release(data, args.version)

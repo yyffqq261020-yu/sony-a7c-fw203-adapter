@@ -20,7 +20,6 @@ import zipfile
 from smod import PayloadError, repair_checksums, validate_payload
 
 HERE = Path(__file__).resolve().parent
-DEFAULT_PROFILE = HERE / "profiles" / "v0.4.0-fw203.json"
 
 
 class AdaptError(ValueError):
@@ -149,6 +148,9 @@ def build(release: Path, output: Path, profile: dict, *, allow_research: bool = 
     report = audit(release, profile)
     if not report["offline_patch_ready"] and not (allow_research and all(r["status"] == "known-source" for r in report["files"]) and not report["unknown_mods"]):
         raise AdaptError("Input is unknown/incomplete or profile has unresolved items. Run audit and read the report; no files were changed.")
+    # Resolve both sides before the overlap check. A junction or symlinked
+    # source otherwise lets a new output directory point inside the input.
+    release = release.resolve()
     output = output.resolve()
     if output.exists():
         raise AdaptError(f"Output already exists; choose a new directory: {output}")
@@ -176,20 +178,16 @@ def build(release: Path, output: Path, profile: dict, *, allow_research: bool = 
             if p.is_file():
                 dest = stage / ("UPSTREAM_MANIFEST.sha256" if name == "MANIFEST.sha256" else name)
                 shutil.copyfile(p, dest)
-        is_v050 = profile.get("source_release", "").endswith("v0.5.0")
-        validation = ("this-build-offline; corrected ScreenCal bytes passed a short test on one previously installed FW2.03 camera; fresh full install untested" if is_v050 else
-                      "this-build-offline; matching ShutterSound bytes tested on one previously installed camera")
-        report.update(profile_id=profile["profile_id"], validation=validation,
+        report.update(profile_id=profile["profile_id"], validation="this-build-offline-only; hardware evidence is tracked separately",
                       automatic_installation=False,
                       status="hardware-failure-research-only" if profile.get("hardware_hold") else "research-candidate" if profile.get("unresolved") else "experimental-offline-build")
         report["output_hashes"] = {rel: digest(data) for rel, data in files.items()}
         (stage / "ADAPTATION_REPORT.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         (stage / "MANIFEST.sha256").write_text("".join(f"{digest(data)}  {rel}\n" for rel, data in sorted(files.items())), encoding="ascii")
-        hardware_note = ("The original SC-001 ScreenCal port failed on first open. This corrected ScreenCal passed a short test on one previously installed FW2.03 camera; this full build has not had a fresh-install test.\n" if is_v050 else
-                         "The matching ShutterSound.mod passed a short test on one previously installed FW2.03 camera; this complete build has not had a fresh-install test.\n")
         (stage / "READ_ME_FIRST.txt").write_text(
-            "Sony A7C FW 2.03 local experimental plugin build.\n"
-            + hardware_note +
+            "Sony A7C FW 2.03 offline-adapted plugin files.\n"
+            "This command only checks and builds local bytes; it does not test a camera.\n"
+            "For the current hardware evidence, read the repository's version-specific validation record.\n"
             "Do not run the original FW 2.00 installer. Use the separate explicit FW2.03 installer.\n"
             "Read ADAPTATION_REPORT.json, including unresolved items, before using these artifacts.\n"
             "Original source: https://github.com/waisiwei17/sony-a7c-open-plugin\n"
@@ -204,13 +202,19 @@ def build(release: Path, output: Path, profile: dict, *, allow_research: bool = 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("command", choices=("audit", "adapt"), nargs="?", default="audit")
-    ap.add_argument("--source", type=Path, default=HERE / "upstream")
-    ap.add_argument("--profile", type=Path, default=DEFAULT_PROFILE)
-    ap.add_argument("--output", type=Path, default=HERE / "output" / "v0.4.0-fw203-final")
+    ap.add_argument("--source", type=Path, help="Required full, pinned upstream release or ZIP")
+    ap.add_argument("--profile", type=Path, help="Required reviewed profile; no release is assumed")
+    ap.add_argument("--output", type=Path, help="Required new directory when adapting")
     ap.add_argument("--report", type=Path)
     ap.add_argument("--research-candidate", action="store_true", help="Emit a clearly labeled offline research candidate even when profile items remain unresolved; never installs")
     args = ap.parse_args(argv)
     try:
+        if args.source is None:
+            raise AdaptError("Select --source explicitly; no upstream release is assumed")
+        if args.profile is None:
+            raise AdaptError("Select --profile explicitly; no release is assumed")
+        if args.command == "adapt" and args.output is None:
+            raise AdaptError("Select --output explicitly for adapt")
         profile = load_profile(args.profile)
         with tempfile.TemporaryDirectory(prefix="a7c-source-") as td:
             source = args.source.resolve()
