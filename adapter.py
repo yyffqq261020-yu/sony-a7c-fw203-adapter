@@ -175,15 +175,15 @@ def build(release: Path, output: Path, profile: dict, *, allow_research: bool = 
             if p.is_file():
                 dest = stage / ("UPSTREAM_MANIFEST.sha256" if name == "MANIFEST.sha256" else name)
                 shutil.copyfile(p, dest)
-        report.update(profile_id=profile["profile_id"], validation="offline-only",
+        report.update(profile_id=profile["profile_id"], validation="this-build-offline; matching ShutterSound bytes tested on one previously installed camera",
                       automatic_installation=False,
                       status="research-candidate" if profile.get("unresolved") else "experimental-offline-build")
         report["output_hashes"] = {rel: digest(data) for rel, data in files.items()}
         (stage / "ADAPTATION_REPORT.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         (stage / "MANIFEST.sha256").write_text("".join(f"{digest(data)}  {rel}\n" for rel, data in sorted(files.items())), encoding="ascii")
         (stage / "READ_ME_FIRST.txt").write_text(
-            "Sony A7C FW 2.03 local research build.\n"
-            "Offline byte/checksum checks passed; physical-camera behavior has NOT been tested.\n"
+            "Sony A7C FW 2.03 local experimental plugin build.\n"
+            "This build passed offline checks. The matching ShutterSound.mod passed a short test on one previously installed FW2.03 camera; this complete build has not had a fresh-install test.\n"
             "Do not run the original FW 2.00 installer. Use the separate explicit FW2.03 installer.\n"
             "Read ADAPTATION_REPORT.json, including unresolved items, before using these artifacts.\n"
             "Original source: https://github.com/waisiwei17/sony-a7c-open-plugin\n"
@@ -220,7 +220,7 @@ def main(argv: list[str] | None = None) -> int:
             print(f"{r['status']:16} {r['path']}")
         for issue in report.get("unresolved", []):
             print("UNRESOLVED:", issue)
-        print("Camera verification: NOT PERFORMED. No USB access or camera writes.")
+        print("This adapter run: offline only; no USB or camera writes. See docs/SS001_HARDWARE_VALIDATION.md for the separate one-camera test.")
         if args.command == "adapt":
             print("Output:", args.output.resolve())
         return 0 if report["offline_patch_ready"] else 2

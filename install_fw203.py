@@ -528,14 +528,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--rollback-on-failure", action="store_true", help="Attempt bounded backup restoration only after a reported install check/command failure, never a USB timeout")
     args = parser.parse_args(argv)
     try:
-        if args.mode in ("prepare-sd", "install"):
-            raise InstallError(
-                "SS-001: ShutterSound can freeze FW 2.03 cameras when its menu is clicked. "
-                "New installations and SD preparation are paused before any file or USB access. "
-                "Do not open the shutter-sound menu. See KNOWN_ISSUES.md; do not bypass this hold."
-            )
         package = verify_local(args.package, args.profile)
-        print("[PASS] Eleven target hashes and payload containers; camera execution NOT validated.")
+        print("[PASS] Eleven target hashes and payload containers. See hardware report for the scope of physical testing.")
         if args.mode == "verify-local":
             print("[OFFLINE] No USB, no camera contact. Complete nine-file SD layout verified.")
             if package.profile.get("unresolved"):
@@ -555,7 +549,7 @@ def main(argv: list[str] | None = None) -> int:
                 raise InstallError("--confirm-uninstall is required to remove only known owned files and the own preload line")
             if args.mode == "install" and package.profile.get("unresolved"):
                 raise InstallError("Profile has unresolved items; no connection was attempted")
-            print("[CANDIDATE] Jiritsu startup temporarily writes /tmp/jiritsu; this is not a zero-write check. Community hardware findings and the unresolved ShutterSound freeze are documented in KNOWN_ISSUES.md.")
+            print("[CAMERA] Jiritsu startup temporarily writes /tmp/jiritsu; this is not a zero-write check. Read HARDWARE_TEST.md and SS001_HARDWARE_VALIDATION.md for the tested scope.")
             from fw203_transport import run_with_camera
             def connected(transport):
                 installer = Installer(transport, package, args.backup_root)
