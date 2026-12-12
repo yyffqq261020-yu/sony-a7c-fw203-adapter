@@ -69,3 +69,14 @@ python install_fw203.py --mode verify-local --package output/v0.5.0-fw203-sc001-
 **转载、制作教程或再分发本移植版时，请同时注明三处来源：** 原插件与功能设计：[waisiwei17 主项目](https://github.com/waisiwei17/sony-a7c-open-plugin)；FW 2.03 移植参考：[tinthien7918 项目](https://github.com/tinthien7918/sony-a7c-lut-and-menu)；本版适配发布与维护：[yyffqq261020-yu/sony-a7c-fw203-adapter](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter)。个人使用也请保留随包署名文件。另感谢 [dino2048/zv-e10-toolkit](https://github.com/dino2048/zv-e10-toolkit) 提供连接依据，以及主项目贡献者、其它上游研究者和参与实机测试的朋友；完整署名见第三方声明。
 
 Sony 是注册商标；α7C、ILCE-7C 等名称和标识是 Sony Corporation 的商标或注册商标。本项目是独立社区移植，**与索尼公司无关，也未获索尼授权或背书**。操作前请再次核对 `Ver. 2.03`、包哈希和[安全安装步骤](docs/INSTALLER.md)；机型或固件不符时停止。
+
+## 💬 反馈问题、Bug 与讨论组
+
+使用本仓库 **FW 2.03 适配版**遇到问题，请优先在[本仓库 GitHub Issues](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/issues/new)提交。建议写明机型与固件版本、使用的 v0.4.0 或 v0.5.0 包、是首次安装还是从旧版升级、出错步骤和相机现象；有日志时可一并附上。原项目本身的问题可到[waisiwei17 主项目 Issues](https://github.com/waisiwei17/sony-a7c-open-plugin/issues)反馈。
+
+- **原项目作者 waisiwei17 的微信号：** `wxid_otx86wdj4kxe22`（添加时备注 `a7c`）。这是原作者的联系方式，**不是本移植版维护者的微信号**。
+- **微信讨论群：** `a7c-open-plugin`。本移植版维护者 `yyffqq261020-yu` 也在群中；FW 2.03 适配问题仍建议在本仓库 Issues 留档。
+
+<img src="docs/images/a7c-open-plugin-group-qr-2026-12-19.jpg" alt="a7c-open-plugin 微信讨论群二维码；图片注明 2026 年 12 月 19 日前有效" width="360">
+
+*图片注明此二维码在 2026 年 12 月 19 日前有效；过期后请查看[原项目 README 的最新入群方式](https://github.com/waisiwei17/sony-a7c-open-plugin)，或通过本仓库 Issues 询问。*
