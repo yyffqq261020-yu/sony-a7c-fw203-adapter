@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "profile_id": "ilce7c-v0.4.0-fw203-local-1",
+  "profile_id": "ilce7c-v0.4.0-fw203-ss001-14site-2",
   "source_firmware": "39119_05.2021111501",
   "target_firmware": "39119_08.2026013101",
   "source_release": "waisiwei17/sony-a7c-open-plugin v0.4.0",
@@ -1400,13 +1400,19 @@
       "path": "sd_card_files/mods/ShutterSound.mod",
       "bytes": 13732,
       "sha256_before": "80c356b1768e7ac004567eda609c6c894ac6f89983bdcedfd7159101bd02be6d",
-      "sha256_after": "c45174b9f1d79602f6c7d8d40cb785919ee00033259ff53e5c166dd5db2b49a8",
+      "sha256_after": "5d1c7eac295e466ef1579fff37f746b9f7e02496a1c033cd2805c94df11d270b",
       "edits": [
         {
           "offset": 668,
           "before": "71ca3106",
           "after": "25703106",
           "reason": "dynsym _ZN2ux6wgtsys12WidgetSystem15sys_getInstanceEv"
+        },
+        {
+          "offset": 672,
+          "before": "8f359eff",
+          "after": "db8f9eff",
+          "reason": "The relocated WidgetSystem anchor must subtract its target RVA, not its FW2.00 RVA."
         },
         {
           "offset": 756,
@@ -1475,6 +1481,30 @@
           "reason": "WidgetSystem::destroyLayer (donor FN_WS_DESTROY_LAYER)"
         },
         {
+          "offset": 1104,
+          "before": "c0043d01",
+          "after": "bc423d01",
+          "reason": "Exact EventManager::push R_ARM_JUMP_SLOT."
+        },
+        {
+          "offset": 1108,
+          "before": "b4761000",
+          "after": "0c7e1000",
+          "reason": "Actual libObj .plt lower bound."
+        },
+        {
+          "offset": 1112,
+          "before": "0cf51000",
+          "after": "0cfd1000",
+          "reason": "Actual libObj .plt upper bound."
+        },
+        {
+          "offset": 1116,
+          "before": "bda08900",
+          "after": "95188a00",
+          "reason": "Exact exported EventManager::push Thumb RVA."
+        },
+        {
           "offset": 1972,
           "before": "6fae3106",
           "after": "23543106",
@@ -1511,6 +1541,18 @@
           "reason": "dynsym _ZN9GEN_Label13setTextDirectEPKc"
         },
         {
+          "offset": 4620,
+          "before": "64023d01",
+          "after": "5c403d01",
+          "reason": "Audio maps validation lower GOT bound: exact MWF::ObjPin::Send slot."
+        },
+        {
+          "offset": 4624,
+          "before": "080e3d01",
+          "after": "104c3d01",
+          "reason": "Audio maps validation upper bound: exclusive end of semaphore slot."
+        },
+        {
           "offset": 5260,
           "before": "6fae3106",
           "after": "23543106",
@@ -1521,6 +1563,12 @@
           "before": "71d03206",
           "after": "29763206",
           "reason": "dynsym _ZN2ux6wgtsys9LayerBase8moveLastEv"
+        },
+        {
+          "offset": 6416,
+          "before": "49f21814",
+          "after": "48f6e874",
+          "reason": "MOVW r4,#0x9118 -> #0x8fe8: FW2.03 im.elf osal_wai_sem_tmo ARM PLT; stale entry reaches dlopen GOT."
         },
         {
           "offset": 6702,
@@ -1575,6 +1623,42 @@
           "before": "422ce001",
           "after": "8ad1d16a",
           "reason": "FNV4096 comparison value"
+        },
+        {
+          "offset": 7776,
+          "before": "68023d01",
+          "after": "60403d01",
+          "reason": "Audio installer: exclusive end of MWF::ObjPin::Send GOT slot."
+        },
+        {
+          "offset": 7780,
+          "before": "080e3d01",
+          "after": "104c3d01",
+          "reason": "Audio installer: exclusive end of semaphore GOT slot."
+        },
+        {
+          "offset": 7784,
+          "before": "d4083d01",
+          "after": "d4463d01",
+          "reason": "Audio resolver: exact dlsym R_ARM_JUMP_SLOT."
+        },
+        {
+          "offset": 7788,
+          "before": "d8083d01",
+          "after": "d8463d01",
+          "reason": "Audio resolver: exclusive end of dlsym GOT slot."
+        },
+        {
+          "offset": 7804,
+          "before": "64023d01",
+          "after": "5c403d01",
+          "reason": "Audio installer: exact MWF::ObjPin::Send R_ARM_JUMP_SLOT."
+        },
+        {
+          "offset": 7808,
+          "before": "040e3d01",
+          "after": "0c4c3d01",
+          "reason": "Audio installer: exact osal_wai_sem_tmo R_ARM_JUMP_SLOT."
         },
         {
           "offset": 11136,
@@ -1696,14 +1780,10 @@
   ],
   "unresolved": [],
   "limitations": [
-    "Not tested on a physical ILCE-7C; JPEG crop, EVF/LCD overlay, audio, and LUT acceptance remain hardware checks.",
-    "Native SD import/sync/crop writes/audio file reads remain untested on a physical camera.",
+    "A single ILCE-7C FW2.03 passed a short ShutterSound SD replacement test; a fresh install with this combined package and long-term stability have not been tested.",
     "Static prologue, branch and symbol checks do not prove firmware ABI or hardware behavior.",
     "Guard rectangle tables are initialized by firmware at runtime; static image contains zero table bytes. The guard retains original runtime validation.",
-    "The two shipped v0.4.0 boot ELFs are retained with only their exact embedded firmware version changed. Their Linux syscall startup behavior still needs physical verification.",
-    "No camera execution, driver loading or USB write was performed.",
     "The core V1 anchor uses RW tail-page padding inferred from ELF layout; live mapping, initial state and other-mod occupancy remain physical-camera checks.",
-    "Jiritsu transport and persistent installation are offline/mock tested only, not physically verified on this camera.",
     "New releases reuse only unchanged hash-pinned components. Changed code stops for profile review; there is no universal firmware delta.",
     "All upstream notices and licenses are preserved; this build is for local noncommercial research."
   ]
