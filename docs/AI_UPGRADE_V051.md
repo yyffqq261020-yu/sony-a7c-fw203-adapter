@@ -13,5 +13,6 @@
 ```
 
 - [手动升级和回退](V051_UPGRADE.md)
-- [首次安装或从 v0.4.0 升到 v0.5.0](AI_INSTALL_V050.md)
+- [直接首装 v0.5.1 或从 v0.4.0 直升](AI_V051.md)
+- [旧版分步路径](AI_INSTALL_V050.md)
 - [实机反馈](V051_HARDWARE_VALIDATION.md)

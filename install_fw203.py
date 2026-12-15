@@ -34,7 +34,9 @@ BOOT_NAMES = ("a7c_preload.so", "a7c_bootd.elf", "core.bin", "mlv2.req", "mlv2_g
 BOOT_MODES = {name: ("755" if name in ("a7c_preload.so", "a7c_bootd.elf", "mlv2_guard") else "644") for name in BOOT_NAMES}
 SD_NAMES_V040 = ("mods/MenuTouchFull.mod", "mods/LookPicker.mod", "mods/AspectCrop.mod",
                  "mods/ShutterSound.mod", "ZVC/a7c_extra_11.bin")
+V051 = "waisiwei17/sony-a7c-open-plugin v0.5.1"
 SD_NAMES_BY_RELEASE = {
+    V051: SD_NAMES_V040 + ("mods/ScreenCal.mod",),
     "waisiwei17/sony-a7c-open-plugin v0.4.0": SD_NAMES_V040,
     "waisiwei17/sony-a7c-open-plugin v0.5.0": SD_NAMES_V040 + ("mods/ScreenCal.mod",),
 }
@@ -185,6 +187,17 @@ def prepare_sd(package: VerifiedPackage, sd_dir: Path, backup_root: Path) -> dic
     root = sd_dir.resolve()
     if root == package.root or root.is_relative_to(package.root) or package.root.is_relative_to(root):
         raise InstallError("SD target and package tree must be separate")
+    if package.profile.get("source_release") == V051:
+        # Existing cards use scoped SD updates. Never overwrite an unidentified layout.
+        from inspect_sd import inspect_sd
+        try:
+            card = inspect_sd(sd_dir)
+        except (OSError, ValueError, KeyError) as exc:
+            raise InstallError(f"Unable to verify card before initial setup: {exc}") from exc
+        if card["sd_version"] is not None:
+            raise InstallError("Existing SD layout: " + card["sd_version"] + ". Use the SD guide; do not prepare again.")
+        if backup_root.resolve().is_relative_to(root):
+            raise InstallError("Choose a backup directory outside the SD card")
     targets = {}
     for relative, data in package.sd.items():
         target = root / safe_rel(relative)
@@ -536,7 +549,7 @@ def main(argv: list[str] | None = None) -> int:
     vendor_default = HERE / "vendor_usb"
     if not (vendor_default / "pmca").is_dir():
         vendor_default = HERE / "upstream/release/v0.3-sd-boot/vendor_usb"
-    parser.add_argument("--pmca", type=Path, default=vendor_default)
+    parser.add_argument("--pmca", type=Path)
     parser.add_argument("--session-dir", type=Path)
     parser.add_argument("--confirm-install", action="store_true")
     parser.add_argument("--confirm-uninstall", action="store_true")
@@ -544,6 +557,9 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     try:
         package = verify_local(args.package, args.profile)
+        if args.pmca is None:
+            args.pmca = (HERE / "upstream-v051/release/v0.3-sd-boot/vendor_usb"
+                         if package.profile.get("source_release") == V051 else vendor_default)
         print(f"[PASS] {len(package.validation)} target hashes and payload containers. Physical test scope is release-specific.")
         if args.mode == "verify-local":
             print(f"[OFFLINE] No USB, no camera contact. Complete {len(package.sd)}-file SD layout verified.")

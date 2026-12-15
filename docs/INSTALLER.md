@@ -1,6 +1,6 @@
 # FW 2.03 安装说明
 
-> **已正常使用本仓库 v0.5.0？** 直接按 [v0.5.1 双插件升级](V051_UPGRADE.md) 或 [Codex 指令](AI_UPGRADE_V051.md) 更新 SD 卡，无需重装底座。首次安装或从 v0.4.0 升级，先完成 v0.5.0 的安装和验证。
+> **安装最新版请先看 [v0.5.1 首装](V051_INSTALL.md)、[v0.4.0 直升](V051_FROM_V040.md)、[v0.5.0 升级](V051_UPGRADE.md) 或 [Codex 自动选择](AI_V051.md)。** 下方命令保留给旧版。v0.5.1 需要使用对应的完整包和校验清单，不能照抄旧版命令。
 
 > **v0.5.0 入口：** 本页下方的示例命令和“九件”布局按 v0.4.0 编写。v0.5.0 新增 ScreenCal，SD 布局为十件。已安装 v0.4.0 底座的机身使用[单模块升级指令](AI_INSTALL_V050.md)；另有用户反馈完整 v0.5.0 包从零安装成功。新机路径须先解压 v0.5.0 完整包，再在每条 `verify-local`、`prepare-sd`、`check-only` 和 `install` 命令中显式加入 `--package output/v0.5.0-fw203-sc001-validated --profile profiles/v0.5.0-fw203.json`，以免使用默认的 v0.4.0 包。先核对[新版包哈希](../artifacts/SHA256SUMS.txt)及[首次安装反馈](V050_FRESH_INSTALL_FEEDBACK.md)。
 

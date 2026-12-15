@@ -1,12 +1,12 @@
 # FW 2.03 连接层
 
-> **紧急维护（2026-12-11）：快门音效存在死机 BUG。首次点击菜单无响应，再点一次会死机；测试者取下电池后恢复。不要点击“快门音效”菜单或继续试听。当前整包暂停新安装及写卡，详见 [已知问题](../KNOWN_ISSUES.md)。**
+> 2026-12-11 暂停安装的提示针对旧版快门音效故障包。[SS-001 修正版](SS001_HARDWARE_VALIDATION.md)已通过专项复测。最新版请按 [v0.5.1 首次安装](V051_INSTALL.md)执行。
 
 `fw203_transport.py` 基于 [dino2048/zv-e10-toolkit](https://github.com/dino2048/zv-e10-toolkit) 的 MIT Jiritsu 后端，为 A7C 一代的 `39119_08.2026013101` 加了独立版本锁。已有精确匹配机型的实机连接、安装回读与冷启动案例，见 [实机记录](HARDWARE_TEST.md)。开发离线测试与测试者观察分别记录。
 
 本文件说明库接口，不会自动连接相机。安装入口由上层工具统一提供。
 
-依赖已固定在 `transport-toolkit` commit `7f1acbe6a8b5c7f074583d90663729ca30f4cdd4`。在仓库根目录显式执行 `python tools/prepare_inputs.py --download`，会按 SHA-256 校验并在本地准备 toolkit 和原版发布包中的 PMCA 源码；这些输入不入库。本工具的 USB 依赖见 `requirements-usb.txt`，安装入口会定位本地 vendor_usb。准备环境本身不连接相机。不要自动运行随 Sony 固件附带的更新器。
+依赖已固定在 `transport-toolkit` commit `7f1acbe6a8b5c7f074583d90663729ca30f4cdd4`。在仓库根目录显式执行 `python tools/prepare_inputs.py --version v0.5.1 --download`，会按 SHA-256 校验并在本地准备 toolkit 和原版发布包中的 PMCA 源码；这些输入不入库。本工具的 USB 依赖见 `requirements-usb.txt`，安装入口会定位本地 vendor_usb。准备环境本身不连接相机。不要自动运行随 Sony 固件附带的更新器。
 
 接口例子（只有显式调用此函数时才建立 USB 会话）：
 

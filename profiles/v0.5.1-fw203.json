@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "source_firmware": "39119_05.2021111501",
+  "target_firmware": "39119_08.2026013101",
+  "source_release": "waisiwei17/sony-a7c-open-plugin v0.5.1",
+  "upstream_commit": "50ff2c55d1434d930183dfeb51e62aff8689a70b",
+  "reference_commit": "631068c03e4a43734347eb66503d55797da798a6",
+  "profile_id": "ilce7c-v0.5.1-fw203-runtime",
+  "purpose": "Published package verification only",
+  "unresolved": [],
+  "files": [
+    {
+      "path": "payloads/boot_shell/a7c_preload.so",
+      "sha256_before": "1ec462778989084e71c918aada0051a17f05952cd0fa431599616eb0a02f1491",
+      "sha256_after": "86564e7ab648e5b829ceb463e9b3c445d6a0e94afabfa163a2201a72de08bf28"
+    },
+    {
+      "path": "payloads/boot_shell/a7c_bootd.elf",
+      "sha256_before": "edb3f4770e5b433c387df953a03ac832d795abe4a8f88cef3af7be7cd97fd803",
+      "sha256_after": "02f7135926376c3ad447ea3df67b32b4421bfdd711cbc022d63c9a50880dcc43"
+    },
+    {
+      "path": "payloads/boot_shell/core.bin",
+      "sha256_before": "1aa2cf7c56074a6eb5189587d4db5c13d206bb3e1911027095c3d5c2e58829d3",
+      "sha256_after": "049109962d9924f5d03a47ec1dabaa1f97c4fcdf6ff5f4f710e6bba9114fd312"
+    },
+    {
+      "path": "payloads/boot_shell/mlv2.req",
+      "sha256_before": "c82c08ae6ad6694d369d795d9e041574ab8496afc23b1c21e83b88c01c2a2e1e",
+      "sha256_after": "942be6ca8339e51fa26f87a360e3c1470b7495e42c358d4e4f144041ee117d5b"
+    },
+    {
+      "path": "payloads/boot_shell/mlv2_guard",
+      "sha256_before": "f31dd44b4998af4787d807fc737c4656eec2463ab20742797ddf2be9459ca5b5",
+      "sha256_after": "af4ff128466dd617882b4e304960408702d54f59f8de6467beeedcebcefb36d5"
+    },
+    {
+      "path": "payloads/boot_shell/zvc_fl4.ko",
+      "sha256_before": "cc8bc5de7c0db6a613d11c8b2556f6ad621f3a865814607bc5153db853649963",
+      "sha256_after": "fc3f551bcc72edf1d6a38dc0be80074ad302815d3f3cee5e6efe573872ba84f0"
+    },
+    {
+      "path": "sd_card_files/mods/AspectCrop.mod",
+      "sha256_before": "a03b643dd2c9d3bfaf3ad611d2a969665fa7523f4fe9a0d15aa6097b9cb1c8e7",
+      "sha256_after": "86f51ed690548096df700a1e296ac82b3cac870056ccff7fc4700c87f04d11ba"
+    },
+    {
+      "path": "sd_card_files/mods/LookPicker.mod",
+      "sha256_before": "632d42c519ba745e2730820804dafed18484539eed554f9cce405d410b3256ff",
+      "sha256_after": "50b5210f9f3d10c61a5c071681f0bf4c2013eb8969ac75672804d1a1d886efa3"
+    },
+    {
+      "path": "sd_card_files/mods/MenuTouchFull.mod",
+      "sha256_before": "1962fdc381ca24bc5be502c3d715cf2b3fbdb7ab30c849845735e6eb04346959",
+      "sha256_after": "11167ce6e5e803d2ac975b159c03057b2811b81f6cf6fb908a38dfefd4740e3e"
+    },
+    {
+      "path": "sd_card_files/mods/ShutterSound.mod",
+      "sha256_before": "80c356b1768e7ac004567eda609c6c894ac6f89983bdcedfd7159101bd02be6d",
+      "sha256_after": "5d1c7eac295e466ef1579fff37f746b9f7e02496a1c033cd2805c94df11d270b"
+    },
+    {
+      "path": "sd_card_files/ZVC/a7c_extra_11.bin",
+      "sha256_before": "3abfd10cf09fe47ecfc692466058b2e6b3e38166d50da415aa54e7d05dcdae56",
+      "sha256_after": "3abfd10cf09fe47ecfc692466058b2e6b3e38166d50da415aa54e7d05dcdae56"
+    },
+    {
+      "path": "sd_card_files/mods/ScreenCal.mod",
+      "sha256_before": "f31f2f1008ec1aad995863f9a439f06c7c9e02ce40b12233a93fd3de9e64129f",
+      "sha256_after": "10b4d215dedf90362465209c235ea340232414af098925ae5339d4c0e4b2c3a1"
+    }
+  ]
+}

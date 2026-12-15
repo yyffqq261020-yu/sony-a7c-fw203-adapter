@@ -31,6 +31,10 @@ RELEASES = {
                ("b7db2661487cbbc8dd762c192546bdae7268bc690041a7d4fbdff1fa210db0f3",),
                "https://github.com/waisiwei17/sony-a7c-open-plugin/releases/download/v0.5.0/a7c-open-plugin-v0.5.0-sd-boot.zip",
                "v0.5.0-fw203.json", "upstream-v050"),
+    "v0.5.1": ("a7c-open-plugin-v0.5.1-sd-boot.zip",
+               ("3e74f127681b7a27b4582b8b97360b0270502b20681260268b2448a03608d355",),
+               "https://github.com/waisiwei17/sony-a7c-open-plugin/releases/download/v0.5.1/a7c-open-plugin-v0.5.1-sd-boot.zip",
+               "v0.5.1-fw203.json", "upstream-v051"),
 }
 
 
