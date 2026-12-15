@@ -1,6 +1,18 @@
-# v0.5.1 · FW 2.03 双插件升级实测
+# v0.5.1 · FW 2.03 首装与升级实测
 
-**实测通过。** 机主反馈一代 Sony α7C（ILCE-7C，Ver. 2.03）从本仓库 v0.5.0 更新两件 SD 插件，11 项检查全部通过。以下按操作场景归纳。
+一代 Sony α7C（ILCE-7C，Ver. 2.03）的三种安装方式均已通过实机验证。
+
+| 安装前的状态 | v0.5.1 安装方式 | 实机结果 |
+| --- | --- | --- |
+| 从未安装 | [完整包首次安装](V051_INSTALL.md) | 通过 |
+| 本仓库 v0.4.0 音效修正版（SS-001） | [直接升级](V051_FROM_V040.md) | 通过 |
+| 本仓库 v0.5.0 | [更新 SD 卡上的两个插件](V051_UPGRADE.md) | 11 项检查全部通过 |
+
+> 首装包和直升包内的说明记录了打包时的验证进度。后续实测结果以本页为准，安装包和 SHA-256 校验值未变。
+
+## 从 v0.5.0 升级的 11 项检查
+
+机主在 SD 卡上更新了屏幕校色和菜单触控两个插件。下表按操作场景汇总了这次升级的检查结果。
 
 | 环节 | 机主反馈 |
 | --- | --- |
@@ -12,7 +24,7 @@
 
 ![机主提供的 v0.5.1 升级测试汇总](images/v051-fw203-upgrade-report.png)
 
-本次验证范围为 **v0.5.0 → v0.5.1 的 SD 卡升级**。[v0.5.1 直接首装](V051_INSTALL.md)和[从 v0.4.0 修正版直升](V051_FROM_V040.md)已在电脑端校验，尚未对这两条路径完成实机验证。[v0.5.0 首装反馈](V050_FRESH_INSTALL_FEEDBACK.md)仅适用于原版本。屏幕校色的设计用途是调节显示观感，本次未进行色准仪测量、输出文件色彩对照、柔肤效果对照或长期稳定性测试。
+屏幕校色用于调节显示观感。这次升级检查未进行色准仪测量、输出文件色彩对照、柔肤效果对照或长期稳定性测试。
 
 ## 对应文件
 
@@ -23,4 +35,4 @@
 | `ScreenCal.mod` | `10b4d215dedf90362465209c235ea340232414af098925ae5339d4c0e4b2c3a1` |
 | `MenuTouchFull.mod` | `11167ce6e5e803d2ac975b159c03057b2811b81f6cf6fb908a38dfefd4740e3e` |
 
-[原作者 waisiwei17 的 v0.5.1](https://github.com/waisiwei17/sony-a7c-open-plugin/releases/tag/v0.5.1) · [FW 2.03 升级与回退](V051_UPGRADE.md) · [贡献者与许可](../THIRD_PARTY_NOTICES.md)
+[v0.5.0 首装反馈](V050_FRESH_INSTALL_FEEDBACK.md) · [原作者 waisiwei17 的 v0.5.1](https://github.com/waisiwei17/sony-a7c-open-plugin/releases/tag/v0.5.1) · [FW 2.03 升级与回退](V051_UPGRADE.md) · [贡献者与许可](../THIRD_PARTY_NOTICES.md)

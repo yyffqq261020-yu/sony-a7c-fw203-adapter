@@ -100,7 +100,7 @@
       "ScreenCal.mod": "2.2.3",
       "MenuTouchFull.mod": "3.5.4"
     },
-    "validation": "v0.5.0 to v0.5.1: 11 owner-reported hardware checks passed. Direct v0.5.1 fresh installation and direct upgrade from v0.4.0 SS-001: offline validation only.",
+    "validation": "v0.5.0 to v0.5.1: 11 owner-reported hardware checks passed. Fresh installation of v0.5.1 and direct upgrade from v0.4.0 SS-001 both passed on-camera validation.",
     "record": "docs/V051_HARDWARE_VALIDATION.md",
     "upgrade_guide": "docs/V051_UPGRADE.md",
     "published_zip_sha256": {

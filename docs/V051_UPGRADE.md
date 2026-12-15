@@ -9,7 +9,7 @@
 | 升级 | [v0.5.1 双插件包](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/raw/refs/heads/main/artifacts/A7C-v0.5.1-FW2.03-Update-Only.zip) | v0.5.0 运行正常，希望更新校色和触控 |
 | 回退 | [恢复 v0.5.0 两件](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/raw/refs/heads/main/artifacts/A7C-v0.5.1-FW2.03-Rollback-to-v0.5.0.zip) | 升级后出现异常，或希望恢复原版 |
 
-新用户可[直接首装 v0.5.1](V051_INSTALL.md)。已装 v0.4.0 音效修正版的用户可选[从 v0.4.0 直升](V051_FROM_V040.md)。这两条新路径已通过离线验证，尚待实机验证。
+新用户可[直接首装 v0.5.1](V051_INSTALL.md)。已装 v0.4.0 音效修正版的用户可选[从 v0.4.0 直升](V051_FROM_V040.md)。这两种方式也已通过实机验证。
 
 ## 换卡前
 

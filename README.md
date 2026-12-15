@@ -10,8 +10,8 @@
 
 | 你的相机 | 对应下载 | 怎么安装 | 验证情况 |
 | --- | --- | --- | --- |
-| **从未安装** | [下载仓库，含首装包和安装器](https://codeload.github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/zip/refs/heads/main) | [直接安装 v0.5.1](docs/V051_INSTALL.md) · [单独下载运行包](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/raw/refs/heads/main/artifacts/A7C-v0.5.1-FW2.03-Runtime.zip) | 离线通过，首装待实测 |
-| **v0.4.0 音效修正版** | [v0.4.0 直升包](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/raw/refs/heads/main/artifacts/A7C-v0.5.1-FW2.03-From-v0.4.0.zip) | [替换触控，新增校色](docs/V051_FROM_V040.md) | 离线通过，直升待实测 |
+| **从未安装** | [下载仓库，含首装包和安装器](https://codeload.github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/zip/refs/heads/main) | [直接安装 v0.5.1](docs/V051_INSTALL.md) · [单独下载运行包](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/raw/refs/heads/main/artifacts/A7C-v0.5.1-FW2.03-Runtime.zip) | **首装实机验证通过** |
+| **v0.4.0 音效修正版** | [v0.4.0 直升包](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/raw/refs/heads/main/artifacts/A7C-v0.5.1-FW2.03-From-v0.4.0.zip) | [替换触控，新增校色](docs/V051_FROM_V040.md) | **直升实机验证通过** |
 | **v0.5.0** | [v0.5.1 双插件升级包](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/raw/refs/heads/main/artifacts/A7C-v0.5.1-FW2.03-Update-Only.zip) | [替换触控和校色](docs/V051_UPGRADE.md) · [回退到 v0.5.0](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/raw/refs/heads/main/artifacts/A7C-v0.5.1-FW2.03-Rollback-to-v0.5.0.zip) | **11 项实机检查通过** |
 | **v0.5.1** | 无需下载 | 保留当前版本 | 可进行[开机检查](docs/V051_UPGRADE.md#开机检查) |
 
@@ -28,7 +28,7 @@
 校验文件、明确风险和回退方法，经我确认后备份，分阶段写入和读回。异常即停。不要混用 FW 2.00 文件，不自动安装可选柔肤。
 ```
 
-如果想走已有机主反馈的分步路径，可以[从零安装 v0.5.0](docs/AI_INSTALL_V050.md) 或[从 v0.4.0 升至 v0.5.0](docs/V050_UPGRADE_FROM_V040.md)，再[更新两件](docs/V051_UPGRADE.md)。
+如需分步安装，也可以[从零安装 v0.5.0](docs/AI_INSTALL_V050.md) 或[从 v0.4.0 升至 v0.5.0](docs/V050_UPGRADE_FROM_V040.md)，再[升级到 v0.5.1](docs/V051_UPGRADE.md)。
 
 ## v0.5.1 更新了什么
 
@@ -39,7 +39,7 @@
 | **屏幕校色** · `ScreenCal.mod` | **2.2.3** | 修正偏绿、偏粉，新增 sRGB D65 预设和 RGB、亮度调节，可按住滑条连续拖动。 |
 | **菜单触控** · `MenuTouchFull.mod` | **3.5.4** | 修复翻页后选项跳回第一项和 Fn 最右列难以点中的问题，改进滑动、拍摄参数列表和确认弹窗触控。 |
 
-**实机升级通过。** 机主从 v0.5.0 升级后反馈 11 项检查全部通过，包括背屏与 EVF 切换、照片保存回放及两次冷启动。[查看测试汇总](docs/V051_HARDWARE_VALIDATION.md) · [v0.5.0 升级与回退](docs/V051_UPGRADE.md) · [原作者 v0.5.1 完整说明](https://github.com/waisiwei17/sony-a7c-open-plugin/releases/tag/v0.5.1)
+**首次安装、从 v0.4.0 音效修正版直升、从 v0.5.0 升级均已通过实机验证。** 其中，从 v0.5.0 升级的机主反馈 11 项检查全部通过，包括背屏与 EVF 切换、照片保存回放及两次冷启动。[查看测试汇总](docs/V051_HARDWARE_VALIDATION.md) · [v0.5.0 升级与回退](docs/V051_UPGRADE.md) · [原作者 v0.5.1 完整说明](https://github.com/waisiwei17/sony-a7c-open-plugin/releases/tag/v0.5.1)
 
 <details>
 <summary><strong>屏幕校色 2.2.3</strong>　预设、八轴微调和取景器切换</summary>
@@ -76,7 +76,7 @@
 
 ## 实机画面与验证范围
 
-**[v0.5.1 双插件升级实测与截图](docs/V051_HARDWARE_VALIDATION.md)**　11 项检查通过。下图是 v0.5.0 的校色界面，供对照。
+**[v0.5.1 实机验证记录](docs/V051_HARDWARE_VALIDATION.md)**　含从 v0.5.0 升级的 11 项检查与截图。下图是 v0.5.0 的校色界面，供对照。
 
 <img src="https://raw.githubusercontent.com/yyffqq261020-yu/sony-a7c-fw203-adapter/main/docs/images/v050-fw203-screen-cal-real-test.jpg" alt="v0.5.0 屏幕校色面板实拍" width="620">
 

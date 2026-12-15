@@ -1,6 +1,6 @@
 # 首次安装 v0.5.1 · 一代 Sony α7C / FW 2.03
 
-**可以直接安装，无需先装旧版。** 仅供一代 `ILCE-7C`、机身显示 `Ver. 2.03`、从未安装第三方插件底座的用户。首装经过离线包校验和模拟，**尚未实机验证这条首装路径**。已有的 [11 项实机反馈](V051_HARDWARE_VALIDATION.md)来自 v0.5.0 的 SD 卡升级。
+**v0.5.1 首次安装已通过[实机验证](V051_HARDWARE_VALIDATION.md)，无需先装旧版。** 仅供一代 `ILCE-7C`、机身显示 `Ver. 2.03`、从未安装第三方插件底座的用户。
 
 [下载首装完整包](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/raw/refs/heads/main/artifacts/A7C-v0.5.1-FW2.03-Runtime.zip) · [让 Codex 按当前状态引导](AI_V051.md) · [已有底座请改用 SD 升级](../README.md#按你现在的版本选择)
 
