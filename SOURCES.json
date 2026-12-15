@@ -106,8 +106,8 @@
     "published_zip_sha256": {
       "A7C-v0.5.1-FW2.03-Update-Only.zip": "85d0dc64932c8a98ebd1c9c691dec85a22d1dfb6e2a6c2aa7d5b8909752c8f03",
       "A7C-v0.5.1-FW2.03-Rollback-to-v0.5.0.zip": "32e2103a5e60ea8e8f9b13c79de61ce750f14d9cc2d3cc484108f80965ff350d",
-      "A7C-v0.5.1-FW2.03-Runtime.zip": "aaa5dc9ed079256879a00134fbbd457f705ca23fe968093c288cd29ee934fa75",
-      "A7C-v0.5.1-FW2.03-From-v0.4.0.zip": "a4a2958dd08d9f54439dd51b7f6b680c90ffa1fbb9643ddcc386575e61d23bbb"
+      "A7C-v0.5.1-FW2.03-Runtime.zip": "d64e7520009400b831cc40ced30e149baff2b212b698a011a882809be7075254",
+      "A7C-v0.5.1-FW2.03-From-v0.4.0.zip": "d21227ec6ec03761b0fe1e62a7743aa05640b0353901bb9f3153b90f1f60c0a6"
     },
     "fw203_modules_sha256": {
       "mods/ScreenCal.mod": "10b4d215dedf90362465209c235ea340232414af098925ae5339d4c0e4b2c3a1",

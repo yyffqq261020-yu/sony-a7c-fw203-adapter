@@ -2,7 +2,7 @@
 
 将 **[waisiwei17 / sony-a7c-open-plugin](https://github.com/waisiwei17/sony-a7c-open-plugin)** 的五个默认插件移植到一代 **ILCE-7C · Ver. 2.03**。原作者的发行包面向 FW 2.00，两版文件不能混用。柔肤菜单另有独立候选包。
 
-**v0.5.1 可以直接安装。** 新用户选完整包，老用户只更新 SD 卡。已有 v0.5.1 的用户无需重复操作。
+**v0.5.1 可以直接安装。** 首次安装选完整包。已装本仓库 v0.4.0 音效修正版或 v0.5.0，只需更新 SD 卡。已有 v0.5.1 的用户无需重复操作。
 
 [让 Codex 帮我选版本](docs/AI_V051.md) · [首次安装指南](docs/V051_INSTALL.md) · [文件校验](artifacts/SHA256SUMS.txt) · [实机反馈](docs/V051_HARDWARE_VALIDATION.md)
 
@@ -10,12 +10,14 @@
 
 | 你的相机 | 对应下载 | 怎么安装 | 验证情况 |
 | --- | --- | --- | --- |
-| **从未安装** | [下载仓库，含首装包和安装器](https://codeload.github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/zip/refs/heads/main) | [直接安装 v0.5.1](docs/V051_INSTALL.md) · [单独下载运行包](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/raw/refs/heads/main/artifacts/A7C-v0.5.1-FW2.03-Runtime.zip) | **首装实机验证通过** |
+| **从未安装或已确认完整卸载** | [下载仓库，含首装包和安装器](https://codeload.github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/zip/refs/heads/main) | [直接安装 v0.5.1](docs/V051_INSTALL.md) · [单独下载运行包](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/raw/refs/heads/main/artifacts/A7C-v0.5.1-FW2.03-Runtime.zip) | **首装实机验证通过** |
 | **v0.4.0 音效修正版** | [v0.4.0 直升包](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/raw/refs/heads/main/artifacts/A7C-v0.5.1-FW2.03-From-v0.4.0.zip) | [替换触控，新增校色](docs/V051_FROM_V040.md) | **直升实机验证通过** |
 | **v0.5.0** | [v0.5.1 双插件升级包](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/raw/refs/heads/main/artifacts/A7C-v0.5.1-FW2.03-Update-Only.zip) | [替换触控和校色](docs/V051_UPGRADE.md) · [回退到 v0.5.0](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/raw/refs/heads/main/artifacts/A7C-v0.5.1-FW2.03-Rollback-to-v0.5.0.zip) | **11 项实机检查通过** |
 | **v0.5.1** | 无需下载 | 保留当前版本 | 可进行[开机检查](docs/V051_UPGRADE.md#开机检查) |
 
-**不知道自己装过哪个版本？** 先把下方口令交给 Codex。它会核对你用过的插件版本和 SD 卡文件。空卡无法证明机身从未安装。旧音效故障版、第三方底座或混装文件请先[反馈情况](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/issues/new)，不要直接覆盖。
+**装过其他项目的插件底座？** 先备份，按原项目说明完整卸载。**确认机身恢复原厂运行状态后，再按[首次安装指南](docs/V051_INSTALL.md)预检。**清空 SD 卡或重置菜单不能代替卸载，请勿自行重刷固件。
+
+**版本不明、文件混装或用过旧音效故障版？** 不要直接覆盖。先让 Codex 只读检查 SD 卡，再看[旧插件怎么处理](KNOWN_ISSUES.md#旧插件怎么处理)。空卡不能证明机身从未安装。
 
 > - **冷启动**　开机后等 **20–30 秒** 再按 `MENU`。没看到 `Mods` 时，退回拍摄界面，稍等再进。
 > - **首次安装时连接 USB**　装好驱动后相机可能提示「请检查所连接的设备」。电脑端识别和预检都正常时可继续。已有本仓库底座的 SD 卡升级无需连接相机 USB。
@@ -24,7 +26,8 @@
 
 ```text
 请按 https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter 的 README.md 和 docs/AI_V051.md 协助我安装或升级 v0.5.1。
-先确认一代 ILCE-7C、Ver. 2.03 和安装经历，使用仓库的 inspect_sd.py 只读核对 SD 卡，帮我选包。未装过直接用 v0.5.1 完整包，v0.4.0 音效修正版和 v0.5.0 各用对应直升包，已是 v0.5.1 就不重复安装。
+先确认一代 ILCE-7C、Ver. 2.03 和安装经历，使用仓库的 inspect_sd.py 只读核对 SD 卡，帮我选包。装过其他项目、版本不明、混装或旧音效故障时先停，按 KNOWN_ISSUES.md 核实恢复条件，不自动卸载、清卡或刷固件。
+确认无插件底座且满足首装条件后用 v0.5.1 完整包。本仓库 v0.4.0 音效修正版和 v0.5.0 各用对应升级包，已是 v0.5.1 就不重复安装。
 校验文件、明确风险和回退方法，经我确认后备份，分阶段写入和读回。异常即停。不要混用 FW 2.00 文件，不自动安装可选柔肤。
 ```
 
