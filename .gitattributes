@@ -4,3 +4,12 @@
 *.md text eol=lf
 *.ps1 text eol=crlf
 *.cmd text eol=crlf
+
+# Keep GitHub ZIP and Windows checkout checksums identical.
+.gitattributes text eol=lf
+LICENSE text eol=lf
+NOTICE text eol=lf
+SOURCE_MANIFEST.sha256 text eol=lf
+artifacts/SHA256SUMS.txt text eol=lf
+requirements-research.txt text eol=lf
+requirements-usb.txt text eol=lf
