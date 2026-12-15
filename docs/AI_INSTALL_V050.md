@@ -1,5 +1,7 @@
 # 给 Codex 的 v0.5.0 / FW 2.03 安装协助指令
 
+> **已正常使用本仓库 v0.5.0？** 直接按 [v0.5.1 双插件升级](V051_UPGRADE.md) 或 [Codex 指令](AI_UPGRADE_V051.md) 更新 SD 卡，无需重装底座。首次安装或从 v0.4.0 升级，先完成 v0.5.0 的安装和验证。
+
 本仓库发布了基于 [waisiwei17 主项目 v0.5.0](https://github.com/waisiwei17/sony-a7c-open-plugin/releases/tag/v0.5.0) 的 FW 2.03 移植包。**修正版 `ScreenCal.mod` 已在一台原有 v0.4.0 底座的相机上通过短测；另有用户反馈完整 v0.5.0 包从零安装成功。** 已有底座的手动步骤见[快速升级指南](V050_UPGRADE_FROM_V040.md)，新机见[完整包安装说明](INSTALLER.md)。
 
 独立可选 `SoftSkinMenu.mod` **不在默认五模块包内**。已有本仓库 v0.5.0 / FW 2.03 底座且想试柔肤的用户，请使用[专门的可选模块 AI 指令](AI_SOFTSKIN_FW203.md)及[风险与回退说明](SOFTSKIN_FW203_OPTIONAL.md)，不要把它混入本页的首次安装流程。

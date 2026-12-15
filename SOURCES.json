@@ -87,5 +87,29 @@
       "screen_only": "098192b6a134f734c5a269c21668fb9964fc39e3a2d4cd13cf839b119db3ddec"
     },
     "candidate_files": "held locally outside public upload staging; not for distribution"
+  },
+  "v0.5.1": {
+    "upstream": "https://github.com/waisiwei17/sony-a7c-open-plugin/releases/tag/v0.5.1",
+    "commit": "50ff2c55d1434d930183dfeb51e62aff8689a70b",
+    "full_release_zip_sha256": "3e74f127681b7a27b4582b8b97360b0270502b20681260268b2448a03608d355",
+    "update_only_zip_sha256": "56addcc0d72e586970eb6dc833031801d6c744a3634580449be3483beb773037",
+    "all_mods_only_zip_sha256": "c5f1d60abd9bafcb665441c8c40abf63a9c0f00096c8384c42999a17e9f294aa",
+    "softskin_zip_sha256": "f7e2247ddf91181dd1242a8c2a480bbdcac02ec78c24cdea6c92ba7c32ac2669",
+    "checksums_sha256": "02df4d537e0221b699631e45095b0f12f55b977d018900d5093fa95aa25390ea",
+    "modules": {
+      "ScreenCal.mod": "2.2.3",
+      "MenuTouchFull.mod": "3.5.4"
+    },
+    "validation": "Owner reports all 11 checks passed on ILCE-7C FW 2.03 after updating two SD modules from the v0.5.0 port. Two cold starts included. Fresh installation uses v0.5.0 first.",
+    "record": "docs/V051_HARDWARE_VALIDATION.md",
+    "upgrade_guide": "docs/V051_UPGRADE.md",
+    "published_zip_sha256": {
+      "A7C-v0.5.1-FW2.03-Update-Only.zip": "85d0dc64932c8a98ebd1c9c691dec85a22d1dfb6e2a6c2aa7d5b8909752c8f03",
+      "A7C-v0.5.1-FW2.03-Rollback-to-v0.5.0.zip": "32e2103a5e60ea8e8f9b13c79de61ce750f14d9cc2d3cc484108f80965ff350d"
+    },
+    "fw203_modules_sha256": {
+      "mods/ScreenCal.mod": "10b4d215dedf90362465209c235ea340232414af098925ae5339d4c0e4b2c3a1",
+      "mods/MenuTouchFull.mod": "11167ce6e5e803d2ac975b159c03057b2811b81f6cf6fb908a38dfefd4740e3e"
+    }
   }
 }

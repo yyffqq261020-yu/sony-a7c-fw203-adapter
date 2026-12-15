@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Offline, hash-pinned Sony A7C release adapter. Never opens a camera.
+"""Package validation and offline regression helpers. Never opens a camera.
 
 Required Notice: Copyright (c) 2026 Sony a7C (ILCE-7C) Open Plugin Project Contributors
 (https://github.com/waisiwei17/sony-a7c-open-plugin).
@@ -7,20 +7,17 @@ Adaptations of upstream artifacts remain subject to their original licenses.
 """
 from __future__ import annotations
 
-import argparse
 import hashlib
 import json
 import os
 from pathlib import Path, PurePosixPath
 import shutil
-import sys
 import tempfile
 import zipfile
 
 from smod import PayloadError, repair_checksums, validate_payload
 
 HERE = Path(__file__).resolve().parent
-DEFAULT_PROFILE = HERE / "profiles" / "v0.4.0-fw203.json"
 
 
 class AdaptError(ValueError):
@@ -199,43 +196,3 @@ def build(release: Path, output: Path, profile: dict, *, allow_research: bool = 
         if stage.exists():
             shutil.rmtree(stage)
     return report
-
-
-def main(argv: list[str] | None = None) -> int:
-    ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("command", choices=("audit", "adapt"), nargs="?", default="audit")
-    ap.add_argument("--source", type=Path, default=HERE / "upstream")
-    ap.add_argument("--profile", type=Path, default=DEFAULT_PROFILE)
-    ap.add_argument("--output", type=Path, default=HERE / "output" / "v0.4.0-fw203-final")
-    ap.add_argument("--report", type=Path)
-    ap.add_argument("--research-candidate", action="store_true", help="Emit a clearly labeled offline research candidate even when profile items remain unresolved; never installs")
-    args = ap.parse_args(argv)
-    try:
-        profile = load_profile(args.profile)
-        with tempfile.TemporaryDirectory(prefix="a7c-source-") as td:
-            source = args.source.resolve()
-            if source.is_file():
-                extract_zip(source, Path(td))
-                source = Path(td)
-            release = find_release(source)
-            report = audit(release, profile) if args.command == "audit" else build(release, args.output, profile, allow_research=args.research_candidate)
-        if args.report:
-            args.report.parent.mkdir(parents=True, exist_ok=True)
-            args.report.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-        for r in report["files"]:
-            print(f"{r['status']:16} {r['path']}")
-        for issue in report.get("unresolved", []):
-            print("UNRESOLVED:", issue)
-        if report.get("hardware_hold"):
-            print("HARDWARE HOLD:", report["hardware_hold"])
-        print("This adapter run: offline only; no USB or camera writes. The selected release still needs its own hardware validation.")
-        if args.command == "adapt":
-            print("Output:", args.output.resolve())
-        return 0 if report["offline_patch_ready"] else 2
-    except (AdaptError, PayloadError, OSError, ValueError, zipfile.BadZipFile) as e:
-        print(f"[STOP] {e}", file=sys.stderr)
-        return 2
-
-
-if __name__ == "__main__":
-    raise SystemExit(main())
