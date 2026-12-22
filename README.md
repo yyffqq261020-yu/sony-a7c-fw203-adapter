@@ -1,14 +1,14 @@
 # Sony α7C 一代 · FW 2.03 插件中文版 v1.0
 
-将 **[waisiwei17 / sony-a7c-open-plugin](https://github.com/waisiwei17/sony-a7c-open-plugin)** 的 [v1.0 中文版](https://github.com/waisiwei17/sony-a7c-open-plugin/releases/tag/v1.0) 从 FW 2.00 适配到 **ILCE-7C · Ver. 2.03**。沿用原作的安装菜单和六个默认插件，新增**背屏 60 fps** 取景开关。
+基于 **[waisiwei17 / sony-a7c-open-plugin](https://github.com/waisiwei17/sony-a7c-open-plugin)** 的 [v1.0 中文版](https://github.com/waisiwei17/sony-a7c-open-plugin/releases/tag/v1.0)，仅适用于 **一代 ILCE-7C · Ver. 2.03**。保留原作的安装菜单和六个默认插件。
 
-**[下载 v1.0 中文完整包](artifacts/a7c-open-plugin-v1.0-sd-boot-FW2.03.zip?raw=true)**　·　[安装、升级与卸载](docs/V100_INSTALL.md)　·　[AI Agent 协助](docs/AI_INSTALL.md)　·　[SHA-256](artifacts/SHA256SUMS.txt)　·　[实测记录](docs/V100_RELEASE.md)
+**[下载 v1.0 中文主包](artifacts/a7c-open-plugin-v1.0-sd-boot-FW2.03.zip?raw=true)**　·　[安装、升级与卸载](docs/V100_INSTALL.md)　·　[AI 协助](docs/AI_INSTALL.md)　·　[校验值](artifacts/SHA256SUMS.txt)
 
-> **升级也要通过 USB 更新机身底座。** 准备一张 SD 卡、读卡器和 USB 数据线。请先另存重要资料，确认机身为一代 α7C，固件显示 `Ver. 2.03`。其他机型和 FW 2.00 的文件不能混用。
+> **第一次用，下载主包就够了。** 先备份重要资料，准备 SD 卡、读卡器和 USB 数据线。首装和旧版升级都要通过 USB 安装机身底座。不要混用其他机型或 FW 2.00 的文件。
 
-## 本次实测
+**已装好 v1.0？** [选装人像柔肤和 OpenGate 3:2](docs/V100_OPTIONAL.md)。可以只装一个，也可以两个一起装，无需重装底座。OpenGate 仅限 NTSC 全画幅 4K 24p。
 
-2026 年 12 月 22 日收到机主反馈，**安装成功，六个插件均在菜单中显示，拍照正常**。六项功能的逐项操作、长期稳定性、旧版升级及卸载重装仍待实机验证。[查看验证范围和已知限制](docs/V100_RELEASE.md#实机验证)
+机主反馈六项均显示、拍照正常，两个选装插件实测可用。[看实机图与录像比例对照](docs/V100_PHOTOS.md)　·　[验证范围](docs/V100_RELEASE.md#实机验证)
 
 ## 六个默认插件
 
@@ -21,26 +21,24 @@
 | 屏幕校色 · `ScreenCal` | 2.3.0 | 调整背屏显示的色彩和亮度 |
 | 快门音效 · `ShutterSound` | 2.2 | 试听并选择自定义快门音 |
 
-**人像柔肤（SoftSkinMenu）和 OpenGate 3:2 暂不发布。** 两个可选插件会分别进行 FW 2.03 实机测试，验证通过后再更新。 请勿从历史包或 FW 2.00 包补装。
-
 ## 按你现在的版本选择
 
 | 机身现状 | 建议操作 |
 | --- | --- |
 | 从未安装插件，或已确认完整卸载 | [首次安装](docs/V100_INSTALL.md#首次安装)，无需先安装旧版 |
 | 本仓库 v0.4.0 音效修正版 SS001、v0.5.0、v0.5.1 | [用原卡和 USB 升级](docs/V100_INSTALL.md#升级和重装)，这三条路径已完成本地模拟 |
-| 本次 v1.0 已正常运行 | 无需重复安装。相同版本也会覆盖写入 |
-| 装过可选插件、来自其他项目、版本不明或混装 | [先核对现有状态](KNOWN_ISSUES.md#安装前如何判断)，不要直接覆盖 |
+| 本次 v1.0 已正常运行 | [加装或移出选装插件](docs/V100_OPTIONAL.md)，只用读卡器 |
+| 装过旧选装、来自其他项目、版本不明或混装 | [先核对现有状态](KNOWN_ISSUES.md#安装前如何判断)，不要直接覆盖 |
 
-解压本页的独立 ZIP，进入 `v0.3-sd-boot`。这是原作沿用的目录名，插件版本为 v1.0。Windows 双击 `install_windows.bat`。手动操作看包内 `MANUAL_INSTALL.md`，其他系统请同时核对包内平台说明。仓库根目录的旧工具只适用于历史版本。
+首装或升级请解压**主包**，进入 `v0.3-sd-boot`。这是原作沿用的目录名。Windows 双击 `install_windows.bat`，其他系统看包内 `MANUAL_INSTALL.md` 和平台说明。仓库根目录的旧工具只适用于历史版本。
 
 ## 让 AI Agent 协助
 
-复制以下内容给能读取本地文件的 AI Agent，或请它逐步指导你操作。
+复制下方指令给能读取本地文件的 AI，或直接选用[首装与升级指令](docs/AI_INSTALL.md#首装升级与卸载)和[选装与移出指令](docs/AI_INSTALL.md#选装或移出插件)。
 
 ```text
 请按 https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter 的 docs/AI_INSTALL.md 协助我使用一代 α7C FW 2.03 插件 v1.0。
-先核对机型、固件、安装经历、ZIP 文件名与 SHA-256，阅读包内 DEPLOY_FOR_AGENT.md。只使用六个默认插件。
+先核对机型、固件、安装经历、ZIP 文件名与 SHA-256。默认只装主包。若我指定选装，先确认六项正常，再按 docs/V100_OPTIONAL.md 单装或同装，不重装底座。
 逐步说明当前操作、覆盖范围和风险。修改驱动、写卡、连接机身、安装或卸载前分别等我确认。出现冲突或结果不明时停止，保留日志。
 ```
 

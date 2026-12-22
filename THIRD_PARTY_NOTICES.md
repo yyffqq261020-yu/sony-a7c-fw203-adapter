@@ -69,6 +69,7 @@ SOFTWARE.
 ## 四、FW 2.03 移植版补充署名
 
 - [v1.0 中文六插件版](https://github.com/waisiwei17/sony-a7c-open-plugin/releases/tag/v1.0)的功能、原始底座与插件来自 [waisiwei17/sony-a7c-open-plugin](https://github.com/waisiwei17/sony-a7c-open-plugin)。上文保留原作者的完整声明。提到的社区工具和可选模块不随本适配版 v1.0 完整包分发。
+- FW 2.03 v1.0 另附[独立选装包](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/blob/main/docs/V100_OPTIONAL.md)。人像柔肤来自 [@reproducepark 的 PR #5](https://github.com/waisiwei17/sony-a7c-open-plugin/pull/5)，适用 PolyForm Noncommercial 1.0.0。[OpenGate 3:2](https://github.com/waisiwei17/sony-a7c-open-plugin/tree/v1.0/experimental/open_gate_fw200) 由 jerry / @jbera123 贡献，保留上述 MIT 许可与版权。感谢 ivica00/bionz-x-research、AlphaPrism-dev/prism-mods 和实测图提供者。七张实测图仅用于说明本版测试结果。
 - 讨论群入口请参阅[原项目](https://github.com/waisiwei17/sony-a7c-open-plugin)。
 
 

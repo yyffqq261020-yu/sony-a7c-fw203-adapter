@@ -127,7 +127,8 @@
     "target": "ILCE-7C FW 2.03",
     "language": "zh",
     "published_zip_sha256": {
-      "a7c-open-plugin-v1.0-sd-boot-FW2.03.zip": "2bd8ebfdf524d8e859328d0c81156b0e4809810b1cb3ad0b8e8e2c037964102b"
+      "a7c-open-plugin-v1.0-sd-boot-FW2.03.zip": "2bd8ebfdf524d8e859328d0c81156b0e4809810b1cb3ad0b8e8e2c037964102b",
+      "a7c-open-plugin-v1.0-optional-mods-FW2.03.zip": "78fe8bfb82ab2f97a33b5e9b1147fe6c8245f0c2bb974980a16208abef9b8631"
     },
     "fw203_modules_sha256": {
       "mods/AspectCrop.mod": "a27706a75811ae1f0931baea62d85646eb5e26fdd7366c6fbee2796206c56557",
@@ -149,7 +150,22 @@
     "reported_2026_12_22": [
       "installation succeeded",
       "six menu entries visible",
-      "normal photo capture"
-    ]
+      "normal photo capture",
+      "Soft Skin Menu and OpenGate 3:2 reported working on FW 2.03",
+      "both entries enabled together in the two-page Mods menu",
+      "player screenshots: 3840x2160 at 23.976 fps, display ratios 1.78:1 and 1.5:1"
+    ],
+    "optional_pack": {
+      "archive": "a7c-open-plugin-v1.0-optional-mods-FW2.03.zip",
+      "upstream_sha256": "fec8d059fed8f7e58d3fdebcf1957fb174e0710cd980aa0430098a10c1d3beb2",
+      "modules_sha256": {
+        "mods/SoftSkinMenu.mod": "03a9983b75fee15fa342414f2a43e5e77ce7eaf27ec7b19f9dc632c22e56f181",
+        "mods/OpenGate32.mod": "0699c64353e79cf67f9be107f3f6d8a78aded756b3435cd2abf613b619606c9e"
+      },
+      "bundled_with_main": false,
+      "can_install_together": true,
+      "guide": "docs/V100_OPTIONAL.md",
+      "photos": "docs/V100_PHOTOS.md"
+    }
   }
 }
