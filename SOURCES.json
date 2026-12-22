@@ -117,5 +117,39 @@
     "v040_upgrade_guide": "docs/V051_FROM_V040.md",
     "sd_detection": "inspect_sd.py",
     "ai_guide": "docs/AI_V051.md"
+  },
+  "v1.0": {
+    "upstream": "https://github.com/waisiwei17/sony-a7c-open-plugin/releases/tag/v1.0",
+    "upstream_model": "ILCE-7C FW 2.00",
+    "full_release_zip_sha256": "21d6ffcb6118bbb4b696b8468321f6e42e18684db6f0bb900c021c282f351b63",
+    "upstream_manifest": "docs/upstream/v1.0-zh/MANIFEST.sha256",
+    "upstream_manifest_sha256": "2b8bb312d7f8515db10c92e60e1cf188464afef3d65fe56619f1d3df039c89f9",
+    "target": "ILCE-7C FW 2.03",
+    "language": "zh",
+    "published_zip_sha256": {
+      "a7c-open-plugin-v1.0-sd-boot-FW2.03.zip": "2bd8ebfdf524d8e859328d0c81156b0e4809810b1cb3ad0b8e8e2c037964102b"
+    },
+    "fw203_modules_sha256": {
+      "mods/AspectCrop.mod": "a27706a75811ae1f0931baea62d85646eb5e26fdd7366c6fbee2796206c56557",
+      "mods/LookPicker.mod": "c87013d778b9cc0ef4ef211f7f5118681a1163cfaf73f539d5a7abcb05e57ca6",
+      "mods/MenuTouchFull.mod": "11167ce6e5e803d2ac975b159c03057b2811b81f6cf6fb908a38dfefd4740e3e",
+      "mods/RearLcd60fps.mod": "810f5ef6e73bbaf5802ceab7e6df82a9752f819ae131cddf71f6f9bfaad3a5b0",
+      "mods/ScreenCal.mod": "2f6407e00c40a749630e17305f8e2acd02cd54a0015f87c583b4d274605ec86b",
+      "mods/ShutterSound.mod": "0e464394358fb0b70873c398cfde5ab884be3dae04cb756f428d71c4aef3e78f"
+    },
+    "fresh_install_guide": "docs/V100_INSTALL.md",
+    "upgrade_simulated_from": [
+      "v0.4.0 SS001",
+      "v0.5.0",
+      "v0.5.1"
+    ],
+    "ai_guide": "docs/AI_INSTALL.md",
+    "record": "docs/V100_RELEASE.md",
+    "optional_modules_included": [],
+    "reported_2026_12_22": [
+      "installation succeeded",
+      "six menu entries visible",
+      "normal photo capture"
+    ]
   }
 }

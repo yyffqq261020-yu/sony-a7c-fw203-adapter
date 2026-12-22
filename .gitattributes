@@ -13,3 +13,4 @@ SOURCE_MANIFEST.sha256 text eol=lf
 artifacts/SHA256SUMS.txt text eol=lf
 requirements-research.txt text eol=lf
 requirements-usb.txt text eol=lf
+docs/upstream/v1.0-zh/MANIFEST.sha256 text eol=lf

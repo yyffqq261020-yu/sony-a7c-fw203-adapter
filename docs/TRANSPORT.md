@@ -1,6 +1,8 @@
 # FW 2.03 连接层
 
-> 2026-12-11 暂停安装的提示针对旧版快门音效故障包。[SS-001 修正版](SS001_HARDWARE_VALIDATION.md)已通过专项复测。最新版请按 [v0.5.1 首次安装](V051_INSTALL.md)执行。
+> 旧版资料，仅适用于本页标明的版本。要安装或升级到 v1.0，请看 [v1.0 安装指南](V100_INSTALL.md)。
+
+> 2026-12-11 暂停安装的提示针对旧版快门音效故障包。[SS-001 修正版](SS001_HARDWARE_VALIDATION.md)已通过专项复测。安装 v0.5.1 请按 [v0.5.1 首次安装](V051_INSTALL.md)执行。
 
 `fw203_transport.py` 基于 [dino2048/zv-e10-toolkit](https://github.com/dino2048/zv-e10-toolkit) 的 MIT Jiritsu 后端，为 A7C 一代的 `39119_08.2026013101` 加了独立版本锁。已有精确匹配机型的实机连接、安装回读与冷启动案例，见 [实机记录](HARDWARE_TEST.md)。开发离线测试与测试者观察分别记录。
 

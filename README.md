@@ -1,125 +1,59 @@
-# Sony α7C 一代 · FW 2.03 插件适配版
+# Sony α7C 一代 · FW 2.03 插件中文版 v1.0
 
-将 **[waisiwei17 / sony-a7c-open-plugin](https://github.com/waisiwei17/sony-a7c-open-plugin)** 的五个默认插件移植到一代 **ILCE-7C · Ver. 2.03**。原作者的发行包面向 FW 2.00，两版文件不能混用。柔肤菜单另有独立候选包。
+将 **[waisiwei17 / sony-a7c-open-plugin](https://github.com/waisiwei17/sony-a7c-open-plugin)** 的 [v1.0 中文版](https://github.com/waisiwei17/sony-a7c-open-plugin/releases/tag/v1.0) 从 FW 2.00 适配到 **ILCE-7C · Ver. 2.03**。沿用原作的安装菜单和六个默认插件，新增**背屏 60 fps** 取景开关。
 
-**v0.5.1 可以直接安装。** 首次安装选完整包。已装本仓库 v0.4.0 音效修正版或 v0.5.0，只需更新 SD 卡。已有 v0.5.1 的用户无需重复操作。
+**[下载 v1.0 中文完整包](artifacts/a7c-open-plugin-v1.0-sd-boot-FW2.03.zip?raw=true)**　·　[安装、升级与卸载](docs/V100_INSTALL.md)　·　[AI Agent 协助](docs/AI_INSTALL.md)　·　[SHA-256](artifacts/SHA256SUMS.txt)　·　[实测记录](docs/V100_RELEASE.md)
 
-[让 Codex 帮我选版本](docs/AI_V051.md) · [首次安装指南](docs/V051_INSTALL.md) · [文件校验](artifacts/SHA256SUMS.txt) · [实机反馈](docs/V051_HARDWARE_VALIDATION.md)
+> **升级也要通过 USB 更新机身底座。** 准备一张 SD 卡、读卡器和 USB 数据线。请先另存重要资料，确认机身为一代 α7C，固件显示 `Ver. 2.03`。其他机型和 FW 2.00 的文件不能混用。
+
+## 本次实测
+
+2026 年 12 月 22 日收到机主反馈，**安装成功，六个插件均在菜单中显示，拍照正常**。六项功能的逐项操作、长期稳定性、旧版升级及卸载重装仍待实机验证。[查看验证范围和已知限制](docs/V100_RELEASE.md#实机验证)
+
+## 六个默认插件
+
+| 插件 | 版本 | 按原作设计可做什么 |
+| --- | --- | --- |
+| **背屏 60 fps** · `RearLcd60fps` | 2.2 | 提高待机取景的背屏刷新率，约 59.94 或 50 fps，录像帧率不变 |
+| 创意滤镜 · `LookPicker` | 2.3.1 | 选择和微调滤镜，加载卡上的扩展滤镜包 |
+| 菜单触控 · `MenuTouchFull` | 3.5.4 | 触控操作菜单、Fn 面板和确认弹窗 |
+| 构图裁切 · `AspectCrop` | 1.1 | 预览构图画幅，按需裁切 JPEG |
+| 屏幕校色 · `ScreenCal` | 2.3.0 | 调整背屏显示的色彩和亮度 |
+| 快门音效 · `ShutterSound` | 2.2 | 试听并选择自定义快门音 |
+
+**人像柔肤（SoftSkinMenu）和 OpenGate 3:2 暂不发布。** 两个可选插件会分别进行 FW 2.03 实机测试，验证通过后再更新。 请勿从历史包或 FW 2.00 包补装。
 
 ## 按你现在的版本选择
 
-| 你的相机 | 对应下载 | 怎么安装 | 验证情况 |
-| --- | --- | --- | --- |
-| **从未安装或已确认完整卸载** | [下载仓库，含首装包和安装器](https://codeload.github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/zip/refs/heads/main) | [直接安装 v0.5.1](docs/V051_INSTALL.md) · [单独下载运行包](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/raw/refs/heads/main/artifacts/A7C-v0.5.1-FW2.03-Runtime.zip) | **首装实机验证通过** |
-| **v0.4.0 音效修正版** | [v0.4.0 直升包](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/raw/refs/heads/main/artifacts/A7C-v0.5.1-FW2.03-From-v0.4.0.zip) | [替换触控，新增校色](docs/V051_FROM_V040.md) | **直升实机验证通过** |
-| **v0.5.0** | [v0.5.1 双插件升级包](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/raw/refs/heads/main/artifacts/A7C-v0.5.1-FW2.03-Update-Only.zip) | [替换触控和校色](docs/V051_UPGRADE.md) · [回退到 v0.5.0](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/raw/refs/heads/main/artifacts/A7C-v0.5.1-FW2.03-Rollback-to-v0.5.0.zip) | **11 项实机检查通过** |
-| **v0.5.1** | 无需下载 | 保留当前版本 | 可进行[开机检查](docs/V051_UPGRADE.md#开机检查) |
+| 机身现状 | 建议操作 |
+| --- | --- |
+| 从未安装插件，或已确认完整卸载 | [首次安装](docs/V100_INSTALL.md#首次安装)，无需先安装旧版 |
+| 本仓库 v0.4.0 音效修正版 SS001、v0.5.0、v0.5.1 | [用原卡和 USB 升级](docs/V100_INSTALL.md#升级和重装)，这三条路径已完成本地模拟 |
+| 本次 v1.0 已正常运行 | 无需重复安装。相同版本也会覆盖写入 |
+| 装过可选插件、来自其他项目、版本不明或混装 | [先核对现有状态](KNOWN_ISSUES.md#安装前如何判断)，不要直接覆盖 |
 
-**装过其他项目的插件底座？** 先备份，按原项目说明完整卸载。**确认机身恢复原厂运行状态后，再按[首次安装指南](docs/V051_INSTALL.md)预检。**清空 SD 卡或重置菜单不能代替卸载，请勿自行重刷固件。
+解压本页的独立 ZIP，进入 `v0.3-sd-boot`。这是原作沿用的目录名，插件版本为 v1.0。Windows 双击 `install_windows.bat`。手动操作看包内 `MANUAL_INSTALL.md`，其他系统请同时核对包内平台说明。仓库根目录的旧工具只适用于历史版本。
 
-**版本不明、文件混装或用过旧音效故障版？** 不要直接覆盖。先让 Codex 只读检查 SD 卡，再看[旧插件怎么处理](KNOWN_ISSUES.md#旧插件怎么处理)。空卡不能证明机身从未安装。
+## 让 AI Agent 协助
 
-> - **冷启动**　开机后等 **20–30 秒** 再按 `MENU`。没看到 `Mods` 时，退回拍摄界面，稍等再进。
-> - **首次安装时连接 USB**　装好驱动后相机可能提示「请检查所连接的设备」。电脑端识别和预检都正常时可继续。已有本仓库底座的 SD 卡升级无需连接相机 USB。
-
-### 直接复制给 Codex
+复制以下内容给能读取本地文件的 AI Agent，或请它逐步指导你操作。
 
 ```text
-请按 https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter 的 README.md 和 docs/AI_V051.md 协助我安装或升级 v0.5.1。
-先确认一代 ILCE-7C、Ver. 2.03 和安装经历，使用仓库的 inspect_sd.py 只读核对 SD 卡，帮我选包。装过其他项目、版本不明、混装或旧音效故障时先停，按 KNOWN_ISSUES.md 核实恢复条件，不自动卸载、清卡或刷固件。
-确认无插件底座且满足首装条件后用 v0.5.1 完整包。本仓库 v0.4.0 音效修正版和 v0.5.0 各用对应升级包，已是 v0.5.1 就不重复安装。
-校验文件、明确风险和回退方法，经我确认后备份，分阶段写入和读回。异常即停。不要混用 FW 2.00 文件，不自动安装可选柔肤。
+请按 https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter 的 docs/AI_INSTALL.md 协助我使用一代 α7C FW 2.03 插件 v1.0。
+先核对机型、固件、安装经历、ZIP 文件名与 SHA-256，阅读包内 DEPLOY_FOR_AGENT.md。只使用六个默认插件。
+逐步说明当前操作、覆盖范围和风险。修改驱动、写卡、连接机身、安装或卸载前分别等我确认。出现冲突或结果不明时停止，保留日志。
 ```
 
-如需分步安装，也可以[从零安装 v0.5.0](docs/AI_INSTALL_V050.md) 或[从 v0.4.0 升至 v0.5.0](docs/V050_UPGRADE_FROM_V040.md)，再[升级到 v0.5.1](docs/V051_UPGRADE.md)。
+## 使用中遇到问题
 
-## v0.5.1 更新了什么
+- **看不到 Mods**　正常冷启动后稍等再打开菜单。仍未出现时请保留日志，避免连续开关机或反复重装。
+- **只想停用或需要卸载**　先看[停用与卸载](docs/V100_INSTALL.md#停用与卸载)。卸载清空机身项目目录，卡上文件保留，旧版本不会自动恢复。
+- **反馈异常**　请用[问题模板](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/issues/new?template=fw203.md)，附机型、版本、操作步骤及脱敏提示。请遮住机身编号、用户名和本地路径。
 
-从 v0.4.0 音效修正版或 v0.5.0 直升都只改两个插件，保留底座和其他文件。两版卡上的旧文件不同，请使用上表对应的包和回退说明。
+[已知问题](KNOWN_ISSUES.md) · [v0.5.1 历史记录](docs/V051_HARDWARE_VALIDATION.md) · [原作者项目及讨论群入口](https://github.com/waisiwei17/sony-a7c-open-plugin)
 
-| 本次更新 | 新版本 | 使用时能看到的变化 |
-| --- | --- | --- |
-| **屏幕校色** · `ScreenCal.mod` | **2.2.3** | 修正偏绿、偏粉，新增 sRGB D65 预设和 RGB、亮度调节，可按住滑条连续拖动。 |
-| **菜单触控** · `MenuTouchFull.mod` | **3.5.4** | 修复翻页后选项跳回第一项和 Fn 最右列难以点中的问题，改进滑动、拍摄参数列表和确认弹窗触控。 |
+## 来源与使用范围
 
-**首次安装、从 v0.4.0 音效修正版直升、从 v0.5.0 升级均已通过实机验证。** 其中，从 v0.5.0 升级的机主反馈 11 项检查全部通过，包括背屏与 EVF 切换、照片保存回放及两次冷启动。[查看测试汇总](docs/V051_HARDWARE_VALIDATION.md) · [v0.5.0 升级与回退](docs/V051_UPGRADE.md) · [原作者 v0.5.1 完整说明](https://github.com/waisiwei17/sony-a7c-open-plugin/releases/tag/v0.5.1)
+原作 [waisiwei17 / sony-a7c-open-plugin](https://github.com/waisiwei17/sony-a7c-open-plugin)，FW 2.03 研究参考 [tinthien7918](https://github.com/tinthien7918/sony-a7c-lut-and-menu)，适配与维护 [yyffqq261020-yu](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter)。感谢原作者、贡献者和实机测试者。转载及制作教程请保留以上来源与[完整致谢](THIRD_PARTY_NOTICES.md)。
 
-<details>
-<summary><strong>屏幕校色 2.2.3</strong>　预设、八轴微调和取景器切换</summary>
-
-- 上游修正了色彩矩阵的排列方式，改善调节饱和度时的偏色。默认预设为「01 sRGB 标准」，另有 sRGB 柔和、通透自然、户外强光，可随时切换原屏 A/B 对照。
-- 「微调」可调冷暖、绿品、饱和度和反差。「RGB」页可分别调红、绿、蓝和亮度，共八轴。灰色半透明侧栏支持按住滑条左右拖动。
-- 按原作者设计，校色默认仅作用于背屏，切到 EVF 恢复原显示。屏幕校色只调节屏幕观感，不改变 JPG / RAW 的照片色彩。机内滤镜请使用 Look Picker。
-
-</details>
-
-<details>
-<summary><strong>菜单触控 3.5.4</strong>　菜单翻页、Fn 和确认弹窗</summary>
-
-- 点击页签、页点或左右滑动后，右侧显示和二级菜单的高亮项跟随当前设置，避免 JPEG 被误显示为 RAW。修正第一组选项第 4 页及空「我的菜单」的滑页问题。
-- Fn 十二格的最右上、最右下触控区域得到修正，底部选择条支持横滑或点按。拍摄与 Fn 左侧的 ISO、白平衡、对焦等参数列表可拖动、切换和点选。
-- 确认及警告弹窗支持触控。轻点未选中的选项会先高亮，再点已高亮项才会确认。谨慎处理删除、格式化等不可撤销操作。
-
-</details>
-
-## 原项目与适配版的功能对照
-
-功能设计来自 [waisiwei17 的原项目](https://github.com/waisiwei17/sony-a7c-open-plugin/blob/v0.5.1/README.md)。下表列出本仓库 v0.5.1 的 **FW 2.03** 文件。五个默认插件中，构图、滤镜和快门音效沿用 v0.5.0。
-
-| 插件 | 版本 / 本版大小 | 功能 | 分发 |
-| --- | --- | --- | --- |
-| `ScreenCal.mod` | v2.2.3 / 16.1 KiB | 背屏校色、sRGB 预设、八轴微调和原屏 A/B | 默认 · 本次更新 |
-| `MenuTouchFull.mod` | v3.5.4 / 11.3 KiB | 原生菜单触控、翻页、Fn 十二格和弹窗 | 默认 · 本次更新 |
-| `LookPicker.mod` | v2.2.3 / 61.6 KiB | 机内创意外观、胶片模拟、六轴微调和 SD 卡扩展滤镜 | 默认 |
-| `AspectCrop.mod` | v1.0 / 23.8 KiB | 九种构图比例、遮幅和可选 JPEG 裁切，输出到 `SD:/CROP/` | 默认 |
-| `ShutterSound.mod` | v2.1 / 13.4 KiB | 三种内置音色、音量调节和 SD 卡自定义快门音效 | 默认 |
-| `SoftSkinMenu.mod` | 社区 PR #5 / 304 B | 显示原厂柔肤效果菜单，用于静态 JPEG | [独立可选候选](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/raw/refs/heads/main/artifacts/A7C-v0.5.0-FW2.03-Optional-SoftSkinMenu-Candidate.zip) |
-
-柔肤功能来自 [@reproducepark 的 PR #5](https://github.com/waisiwei17/sony-a7c-open-plugin/pull/5)。本次升级保留已安装的柔肤模块。此前的柔肤测试基于 v0.5.0，移除前务必将柔肤设为「关」。[风险与回退说明](docs/SOFTSKIN_FW203_OPTIONAL.md) · [柔肤专用 AI 指令](docs/AI_SOFTSKIN_FW203.md)
-
-## 实机画面与验证范围
-
-**[v0.5.1 实机验证记录](docs/V051_HARDWARE_VALIDATION.md)**　含从 v0.5.0 升级的 11 项检查与截图。下图是 v0.5.0 的校色界面，供对照。
-
-<img src="https://raw.githubusercontent.com/yyffqq261020-yu/sony-a7c-fw203-adapter/main/docs/images/v050-fw203-screen-cal-real-test.jpg" alt="v0.5.0 屏幕校色面板实拍" width="620">
-
-*本仓库 FW 2.03 机身实拍：修正后的屏幕校色面板。v0.5.1 的界面与预设已更新。*
-
-- **v0.4.0 / FW 2.03：** 两台机身有成功运行反馈；[第二台的三图记录](docs/V040_SECOND_CAMERA.md)。
-- **v0.5.0 / FW 2.03：** 一台原先运行 v0.4.0 的机身，只新增修正版屏幕校色后，菜单、预设、LCD / EVF、照片回放、旧模块共存和冷启动短测通过；[分步记录](docs/V050_HARDWARE_VALIDATION.md)。
-- **从零安装 v0.5.0：** 另有一位用户反馈，在一代 ILCE-7C、Ver. 2.03 上使用本仓库完整包首次安装后可以正常使用；见[首次安装反馈](docs/V050_FRESH_INSTALL_FEEDBACK.md)。
-- **可选柔肤候选：** 同一台机身的菜单重复进入、柔肤开/关后的 JPEG 保存回放和冷启动短测正常；[记录](docs/SOFTSKIN_FW203_TEST_RECORD.md)。没有模特，尚无同场景人脸 JPEG 效果对照。
-
-**验证范围：** 以上是实际安装与短程使用反馈；长期稳定性和全部效果仍需持续使用验证。
-
-<details>
-<summary>更多预览：原项目 Look Picker 效果图</summary>
-
-![原项目 v0.5.0 Look Picker 索尼创意外观对比](https://raw.githubusercontent.com/yyffqq261020-yu/sony-a7c-fw203-adapter/main/docs/images/upstream-lookpicker-01-08-sony.jpg)
-
-图片来自[waisiwei17 原项目](https://github.com/waisiwei17/sony-a7c-open-plugin/blob/v0.5.0/docs/assets/color_compare_01_08_sony.jpg)，展示原项目效果；更多功能与预览请查看[主项目](https://github.com/waisiwei17/sony-a7c-open-plugin)。
-
-</details>
-
-快门音效和屏幕校色的早期故障已修正。[历史问题与旧包识别](KNOWN_ISSUES.md) · [版本来源与校验信息](SOURCES.json)
-
-## 非商业使用、致谢与反馈
-
-**严格非商业用途。严禁任何收费代装、淘宝/闲鱼/付费群倒卖、软硬件捆绑或去署名再分发。** 保留随包 [`LICENSE`](LICENSE)、[`NOTICE`](NOTICE) 和[第三方声明](THIRD_PARTY_NOTICES.md)。
-
-转载、制作教程或再分发时，请注明原插件及功能设计：[waisiwei17/sony-a7c-open-plugin](https://github.com/waisiwei17/sony-a7c-open-plugin)；FW 2.03 研究参考：[tinthien7918/sony-a7c-lut-and-menu](https://github.com/tinthien7918/sony-a7c-lut-and-menu)；本版移植与维护：[yyffqq261020-yu/sony-a7c-fw203-adapter](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter)。可选柔肤模块另感谢 [@reproducepark](https://github.com/waisiwei17/sony-a7c-open-plugin/pull/5)。也感谢 [dino2048/zv-e10-toolkit](https://github.com/dino2048/zv-e10-toolkit) 及其他上游贡献者和实机测试者；完整名单见第三方声明。
-
-Sony / α7C / ILCE-7C 为 Sony Corporation 的商标或注册商标；本项目与索尼公司无关。操作前请严格核对机身固件 `Ver. 2.03`，遵循[安全安装说明](docs/INSTALLER.md)。
-
-FW 2.03 适配问题请在[本仓库 Issues](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/issues/new)反馈，写明机型固件、使用的包、安装阶段与实际现象。原项目问题请到[主项目 Issues](https://github.com/waisiwei17/sony-a7c-open-plugin/issues)。
-
-<details>
-<summary>原项目作者联系方式与讨论群</summary>
-
-原作者 waisiwei17 微信号：`wxid_otx86wdj4kxe22`（备注 `a7c`）。这不是本移植版维护者的微信号。讨论群：`a7c-open-plugin`，移植维护者也在群中；FW 2.03 问题仍建议在本仓库 Issues 留档。
-
-<img src="https://raw.githubusercontent.com/yyffqq261020-yu/sony-a7c-fw203-adapter/main/docs/images/a7c-open-plugin-group-qr-2026-12-19.jpg" alt="a7c-open-plugin 微信讨论群二维码，图片注明 2026 年 12 月 19 日前有效" width="300">
-
-图片注明二维码在 2026 年 12 月 19 日前有效；过期请查看[主项目最新入群方式](https://github.com/waisiwei17/sony-a7c-open-plugin)，或在本仓库 Issues 询问。
-
-</details>
+**严格非商业用途，严禁任何收费代装、淘宝/闲鱼/付费群倒卖、软硬件捆绑或去署名再分发。** 请保留 [LICENSE](LICENSE) 和 [NOTICE](NOTICE)。本项目与 Sony Corporation 无关。

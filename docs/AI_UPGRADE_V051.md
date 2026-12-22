@@ -1,6 +1,8 @@
-# 让 Codex 协助升级 v0.5.1
+# 让 AI Agent 协助升级 v0.5.1
 
-已经在一代 α7C 上使用本仓库 **v0.5.0 / FW 2.03** 的用户，准备读卡器，把下面一段复制给能访问本地文件的 Codex。相机无需连接电脑。
+> 旧版资料，仅适用于本页标明的版本。要安装或升级到 v1.0，请看 [v1.0 安装指南](V100_INSTALL.md)。
+
+已经在一代 α7C 上使用本仓库 **v0.5.0 / FW 2.03** 的用户，准备读卡器，把下面一段复制给能访问本地文件的 AI Agent。相机无需连接电脑。
 
 ```text
 请按 https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter 的 docs/V051_UPGRADE.md 和 artifacts/SHA256SUMS.txt 协助我从 v0.5.0 升到 v0.5.1。先读说明，按同一提交获取 FW 2.03 的 Update-Only 和 Rollback-to-v0.5.0 两个 ZIP，核对各自 SHA-256，分开解压到电脑。不要用原项目 FW 2.00 文件。

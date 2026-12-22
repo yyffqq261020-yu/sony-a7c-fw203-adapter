@@ -1,6 +1,8 @@
 # FW 2.03 安装说明
 
-> **安装最新版请先看 [v0.5.1 首装](V051_INSTALL.md)、[v0.4.0 直升](V051_FROM_V040.md)、[v0.5.0 升级](V051_UPGRADE.md) 或 [Codex 自动选择](AI_V051.md)。** 下方命令保留给旧版。v0.5.1 需要使用对应的完整包和校验清单，不能照抄旧版命令。
+> 旧版资料，仅适用于本页标明的版本。要安装或升级到 v1.0，请看 [v1.0 安装指南](V100_INSTALL.md)。
+
+> **如需安装 v0.5.1，请看 [v0.5.1 首装](V051_INSTALL.md)、[v0.4.0 直升](V051_FROM_V040.md)、[v0.5.0 升级](V051_UPGRADE.md) 或 [AI Agent 协助选包](AI_V051.md)。** 下方命令保留给旧版。v0.5.1 需要使用对应的完整包和校验清单，不能照抄旧版命令。
 
 > **v0.5.0 入口：** 本页下方的示例命令和“九件”布局按 v0.4.0 编写。v0.5.0 新增 ScreenCal，SD 布局为十件。已安装 v0.4.0 底座的机身使用[单模块升级指令](AI_INSTALL_V050.md)；另有用户反馈完整 v0.5.0 包从零安装成功。新机路径须先解压 v0.5.0 完整包，再在每条 `verify-local`、`prepare-sd`、`check-only` 和 `install` 命令中显式加入 `--package output/v0.5.0-fw203-sc001-validated --profile profiles/v0.5.0-fw203.json`，以免使用默认的 v0.4.0 包。先核对[新版包哈希](../artifacts/SHA256SUMS.txt)及[首次安装反馈](V050_FRESH_INSTALL_FEEDBACK.md)。
 
@@ -14,9 +16,9 @@
 
 使用已适配成品时，将 `artifacts/A7C-v0.4.0-FW2.03-Runtime-SS001-Validated.zip` 解压到仓库根目录下的 `output/v0.4.0-fw203-final/`，并先核对 [SHA-256](../artifacts/SHA256SUMS.txt)。旧 `Runtime-Experimental.zip` 的音效模块曾导致死机，不应用于新安装。源码、安装器与依赖仍在本仓库中。
 
-希望用 Codex 协助时，可复制 [AI 安装指令](AI_INSTALL.md)。
+希望用 AI Agent 协助时，可复制 [AI 安装指令](AI_INSTALL_V040.md)。
 
-以下命令均在仓库根目录执行。每一步先核对设备、路径、备份和输出；新包首次整包安装仍需独立验收。先准备本地输入并建立 USB 虚拟环境：
+以下命令均在仓库根目录执行。每一步先核对设备、路径、备份和输出；此处命令仅适用于对应旧包。先准备本地输入并建立 USB 虚拟环境：
 
 ```powershell
 python tools/prepare_inputs.py --download

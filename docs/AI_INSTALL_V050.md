@@ -1,6 +1,8 @@
-# 给 Codex 的 v0.5.0 / FW 2.03 安装协助指令
+# 给 AI Agent 的 v0.5.0 / FW 2.03 安装协助指令
 
-> **已正常使用本仓库 v0.5.0？** 直接按 [v0.5.1 双插件升级](V051_UPGRADE.md) 或 [Codex 指令](AI_UPGRADE_V051.md) 更新 SD 卡，无需重装底座。本页保留 v0.5.0 分步路径。想直接安装 v0.5.1 或从 v0.4.0 直接升级，请看[新版入口](AI_V051.md)。
+> 旧版资料，仅适用于本页标明的版本。要安装或升级到 v1.0，请看 [v1.0 安装指南](V100_INSTALL.md)。
+
+> **已正常使用本仓库 v0.5.0？** 直接按 [v0.5.1 双插件升级](V051_UPGRADE.md) 或 [AI Agent 指令](AI_UPGRADE_V051.md) 更新 SD 卡，无需重装底座。本页保留 v0.5.0 分步路径。想直接安装 v0.5.1 或从 v0.4.0 直接升级，请看[v0.5.1 入口](AI_V051.md)。
 
 本仓库发布了基于 [waisiwei17 主项目 v0.5.0](https://github.com/waisiwei17/sony-a7c-open-plugin/releases/tag/v0.5.0) 的 FW 2.03 移植包。**修正版 `ScreenCal.mod` 已在一台原有 v0.4.0 底座的相机上通过短测；另有用户反馈完整 v0.5.0 包从零安装成功。** 已有底座的手动步骤见[快速升级指南](V050_UPGRADE_FROM_V040.md)，新机见[完整包安装说明](INSTALLER.md)。
 
@@ -8,7 +10,7 @@
 
 先从 [SHA256SUMS.txt](../artifacts/SHA256SUMS.txt) 校验下载包。修正版 `ScreenCal.mod` 的 SHA-256 必须是 `a0ba0775114c5fb183d748015bf546b7361d10b8ea8a3b1d4766e44e003534e6`。首测故障模块 SHA-256 `017788269d421af0e91dad513616179bec7ecabe7169b85162362dda4c423a0b` 不可使用。
 
-把下面的指令复制给有本地文件和读卡器操作能力的 Codex。操作相机时，机主应在场，逐步核对设备和结果。
+把下面的指令复制给有本地文件和读卡器操作能力的 AI Agent。操作相机时，机主应在场，逐步核对设备和结果。
 
 ```text
 请协助我分阶段安装或验证 https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter 的 v0.5.0 / FW2.03 SC-001 修正版。

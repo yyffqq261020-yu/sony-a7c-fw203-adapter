@@ -17,6 +17,7 @@
 | [`nolan2628/ZVE10-Plugin`](https://github.com/nolan2628/ZVE10-Plugin) | `b5ebe44b` | **GPL-3.0** | 感谢其在 Cortex-A5 `softfp` / `GLIBC` ABI 校验规范方面的工程经验参考。 |
 | [`PCIEARIA/A6400-Extra-Menu`](https://github.com/PCIEARIA/A6400-Extra-Menu) | `542bac01` | **PolyForm Noncommercial 1.0.0** | 感谢其在 BIONZ X 原生菜单与纯 RAM 注入领域的早期探索与经验总结。`Required Notice: Copyright 2026 A6400 Extra-Menu contributors.` |
 | [`jbera123/sony-a7c-jerry`](https://github.com/jbera123/sony-a7c-jerry) | `3f8b2d5a` | **PolyForm Noncommercial 1.0.0** | 感谢其基于本项目适配 α7C 的早期探索与纯 RAM 快门音效行替换思路参考。 |
+| [`AlphaPrism-dev/prism-mods`](https://github.com/AlphaPrism-dev/prism-mods) | `14965ae2` | **MIT** | 感谢其在 BIONZ X Open Gate 传感器模式研究方面的参考思路。 |
 | [`751K/sony-look-bridge`](https://github.com/751K/sony-look-bridge) | 社区参考 | **MIT**（代码与工具方法；附带第三方相机配置数据不涵盖 MIT） | 感谢其在索尼创意外观参数对比与管线对齐方法方面的开源研究参考。 |
 | [`abpy/FujifilmCameraProfiles`](https://github.com/abpy/FujifilmCameraProfiles) | 社区参考 | **CC BY-NC-SA 4.0** | 感谢社区整理的富士胶片模拟风格参考资料（遵循非商业、署名与同协议共享原则）。 |
 
@@ -27,8 +28,13 @@
 以下 MIT 版权与许可声明适用于随本仓库及发行包一同分发的上游 MIT 组件：
 
 1. **`bionz-x-research` (`mlv2` / SMOD v2 架构参考与衍生)**：`Copyright (c) 2026 ivica00` (MIT License)
-2. **`zvc_fl4.ko`（源自早期 MIT `ZV-E10-Custom-LUT` α7C 移植件）与 `zve10_senser.py` (`zv-e10-toolkit`)**：`Copyright (c) 2026 dino2048` (MIT License)
+2. **`zvc_fl4.ko`（源自早期 MIT `ZV-E10-Custom-LUT` commit `12c8fa4f` 与 `a7c-look-picker` α7C FW 2.00 锚点，已在 `v1.0` 由协作者 `jerry / @jbera123` 升级两代 Grid 回收与零栈 Gamma 路径，仅通过 `write(2)` fd 与用户态 `.mod` 隔离）与 `zve10_senser.py` (`zv-e10-toolkit`)**：`Copyright (c) 2026 dino2048` & `Copyright (c) 2026 Sony a7C (ILCE-7C) Open Plugin Project Contributors` (MIT License)
 3. **`Sony-PMCA-RE` (`pmca/` USB 通信层)**：`Copyright (c) 2015 ma1co` (MIT License)
+4. **`OpenGate32.mod`（`OpenGate 3:2` 开放式取景插件）**：由协作者 **`jerry`（[@jbera123](https://github.com/jbera123)）** 贡献并经项目安全加固，`Copyright (c) 2026 jbera123` & `Sony a7C Open Plugin Project Contributors`（Clean-Room **MIT License**，致谢 `ivica00/bionz-x-research` 与 `AlphaPrism-dev/prism-mods` `14965ae2`）。
+5. **`RearLcd60fps.mod`（`背屏 60fps` / `Rear LCD 60fps` 插件）**：`Copyright (c) 2026 Sony a7C (ILCE-7C) Open Plugin Project Contributors`（Clean-Room **MIT License**，致谢 `ivica00/bionz-x-research` `E0740` 概念来源）。
+6. **社区生态与可选贡献致谢**：
+   - **`CardPick`（导片）**：[`niubima948-ctrl/CardPick`](https://github.com/niubima948-ctrl/CardPick) — 由 **[@niubima948-ctrl](https://github.com/niubima948-ctrl)** 开发（**PolyForm Noncommercial 1.0.0**，严格非商用，外部独立 Android 配套工具，不随本包分发）。
+   - **`SoftSkinMenu.mod`（柔肤菜单解锁，PR #5）**：由 **[@reproducepark](https://github.com/reproducepark)** 贡献（按本仓库 **PolyForm Noncommercial 1.0.0** 作为可选插件收录于 `optional-mods.zip`）。
 
 ```text
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -62,6 +68,10 @@ SOFTWARE.
 
 ## 四、FW 2.03 移植版补充署名
 
+- [v1.0 中文六插件版](https://github.com/waisiwei17/sony-a7c-open-plugin/releases/tag/v1.0)的功能、原始底座与插件来自 [waisiwei17/sony-a7c-open-plugin](https://github.com/waisiwei17/sony-a7c-open-plugin)。上文保留原作者的完整声明。提到的社区工具和可选模块不随本适配版 v1.0 完整包分发。
+- 讨论群入口请参阅[原项目](https://github.com/waisiwei17/sony-a7c-open-plugin)。
+
+
 - 屏幕校色 2.2.3 和菜单触控 3.5.4 移植自 [waisiwei17 的 v0.5.1](https://github.com/waisiwei17/sony-a7c-open-plugin/releases/tag/v0.5.1)，原作者及贡献者保留原有权利。感谢提供双插件升级测试及 `docs/images/v051-fw203-upgrade-report.png` 实测汇总的机主。
 
 - 本 FW 2.03 适配版的发布与维护：[@yyffqq261020-yu](https://github.com/yyffqq261020-yu)，仓库 [sony-a7c-fw203-adapter](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter)。转载、制作教程或再分发本移植版时，请在保留原作者署名的同时注明本移植仓库与维护者；这不改变原项目插件的作者与许可证。
@@ -70,4 +80,4 @@ SOFTWARE.
 - `docs/images/upstream-lookpicker-01-08-sony.jpg` 原文件为主项目 tag `v0.5.0` 的 `docs/assets/color_compare_01_08_sony.jpg`，用于展示原项目 Look Picker 的索尼创意外观对比，未作为本移植版 FW 2.03 实机验收图。版权及非商业条件遵循主项目。
 - `docs/images/v050-fw203-screen-cal-real-test.jpg` 为本移植版单机短测的实机照片，感谢测试者提供；图片只证明屏幕校色面板可见。
 - `docs/images/v040-second-camera-*.jpg` 为另一位群友提供的三张 v0.4.0 / FW 2.03 实机照片；图片仅展示 Mods、Aspect Crop 与 Look Picker 界面，未附安装日志或机内版本照片。
-- 独立可选 `SoftSkinMenu.mod` 的原始 FW 2.00 实现及公开源码来自 [@reproducepark 的主项目 PR #5](https://github.com/waisiwei17/sony-a7c-open-plugin/pull/5)，由 [waisiwei17 主项目](https://github.com/waisiwei17/sony-a7c-open-plugin) 作为社区可选实验包发布。本仓库 `research/softskin_fw203_candidate.py` 只将该模块移植到 FW 2.03 的已核对地址，发布维护者为 `yyffqq261020-yu`；FW 2.03 研究参考 `tinthien7918`。默认五模块包未加入此模块。严格遵循原项目 LICENSE/NOTICE 和非商业、署名要求。
+- 独立可选 `SoftSkinMenu.mod` 的原始 FW 2.00 实现及公开源码来自 [@reproducepark 的主项目 PR #5](https://github.com/waisiwei17/sony-a7c-open-plugin/pull/5)，由 [waisiwei17 主项目](https://github.com/waisiwei17/sony-a7c-open-plugin) 作为社区可选实验包发布。本仓库 `research/softskin_fw203_candidate.py` 只将该模块移植到 FW 2.03 的已核对地址，发布维护者为 `yyffqq261020-yu`；FW 2.03 研究参考 `tinthien7918`。该记载仅适用于历史版本。v1.0 六插件包不含该选装模块。严格遵循原项目 LICENSE/NOTICE 和非商业、署名要求。

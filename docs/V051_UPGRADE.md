@@ -1,6 +1,8 @@
 # v0.5.0 → v0.5.1 · 一代 α7C / FW 2.03
 
-[原作者 waisiwei17 的升级说明](https://github.com/waisiwei17/sony-a7c-open-plugin/releases/tag/v0.5.1) · [本版实测记录](V051_HARDWARE_VALIDATION.md) · [交给 Codex 升级](AI_UPGRADE_V051.md)
+> 旧版资料，仅适用于本页标明的版本。要安装或升级到 v1.0，请看 [v1.0 安装指南](V100_INSTALL.md)。
+
+[原作者 waisiwei17 的升级说明](https://github.com/waisiwei17/sony-a7c-open-plugin/releases/tag/v0.5.1) · [本版实测记录](V051_HARDWARE_VALIDATION.md) · [交给 AI Agent 升级](AI_UPGRADE_V051.md)
 
 **只适用于已正常运行本仓库 v0.5.0 的 ILCE-7C，机身显示 `Ver. 2.03`。** 只换 SD 卡上的两个插件。无需连接相机 USB、安装驱动或重装底座。原作者的包面向 FW 2.00，请使用此页的 2.03 包。
 

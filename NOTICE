@@ -42,3 +42,9 @@ https://github.com/waisiwei17/sony-a7c-open-plugin
 4. 商标与免责声明
    Sony、α7C、ILCE-7C、BIONZ X 为 Sony Corporation 注册商标。本项目为独立非官方社区研究，
    与索尼公司无任何关联、授权或背书。请严格核对机身固件为 Ver. 2.00 并按安全指引使用。
+
+FW 2.03 适配说明
+上文 Ver. 2.00 指原作。本版只用于一代 ILCE-7C Ver. 2.03。
+原作 waisiwei17 / https://github.com/waisiwei17/sony-a7c-open-plugin
+研究参考 tinthien7918 / https://github.com/tinthien7918/sony-a7c-lut-and-menu
+适配与维护 yyffqq261020-yu / https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter

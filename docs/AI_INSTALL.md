@@ -1,27 +1,26 @@
-# 给 Codex 的 FW 2.03 安装协助指令
+# AI Agent 协助安装 · 一代 α7C FW 2.03 v1.0
 
-> 本页保留旧版指导。首次安装 v0.5.1 或直接升级，请看[新版 Codex 口令](AI_V051.md)。
+基于 [waisiwei17 / sony-a7c-open-plugin](https://github.com/waisiwei17/sony-a7c-open-plugin) 的中文标准包。只操作本次 FW 2.03 完整包。请先看[安装与卸载](V100_INSTALL.md)、[实测范围](V100_RELEASE.md)和[已知问题](../KNOWN_ISSUES.md)。
 
-将下面整段复制到有本地文件与 USB 操作能力的 Codex。当前推荐包的音效模块已在一台此前安装同版底座的 ILCE-7C FW 2.03 上通过短程专项验证；**新成品包首次整包安装尚未单独实测**。请先阅读[实机记录](SS001_HARDWARE_VALIDATION.md)与[安装说明](INSTALLER.md)。
+**操作前先确认版本。** 使用旧版说明维护原有环境时，请分别回到 [v0.4.0 SS001](AI_INSTALL_V040.md)、[v0.5.0](AI_INSTALL_V050.md) 或 [v0.5.1](AI_V051.md)。不要用仓库根目录的旧工具处理 v1.0。
+
+## 可复制给 AI Agent
 
 ```text
-请协助我使用公开仓库 https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter 安装一代 Sony ILCE-7C 原厂 FW 2.03 的 v0.4.0 插件移植版。
+请协助我使用 https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter 的一代 Sony α7C FW 2.03 插件 v1.0。
+先确认目标是首装、升级、查询、卸载还是重装，核对 ILCE-7C、机身 Ver. 2.03、旧版来源和已装的选装模块。
+不能确认机身或卡上文件来源、存在其他项目底座、遇到启动保护或上次写入中断时，先停下核实。不要自行删除文件、强行重试或刷固件。
 
-先读仓库最新 README.md、KNOWN_ISSUES.md、SOURCES.json、artifacts/SHA256SUMS.txt、docs/INSTALLER.md、docs/TRANSPORT.md、docs/SS001_HARDWARE_VALIDATION.md，并记录实际提交号。只使用标为 Runtime-SS001-Validated 的新 ZIP；旧 Runtime-Experimental ZIP 的快门音效有实机死机记录，历史 Candidate 包仅供追溯。不得用旧包、旧安装器或跳过哈希/固件锁。
-
-先问我相机是否已经安装过插件、是否正常开机、机身是否确为一代 ILCE-7C，以及屏幕版本是否为 Ver. 2.03。若已安装，先核对现状与已有备份/journal，避免重放首次安装；若机型或固件不符，停止。
-
-在独立目录获取最新仓库。保留已有 output、backups、sessions、用户改动，不强制重置。下载推荐包，按 SHA256SUMS.txt 检查 ZIP 的实收 SHA-256；解压到 output/v0.4.0-fw203-final/，再执行 install_fw203.py --mode verify-local。确认 11 个目标组件与 SD 九件结构全部通过，尤其 ShutterSound.mod 的 SHA-256 为 5d1c7eac295e466ef1579fff37f746b9f7e02496a1c033cd2805c94df11d270b。校验失败即停止，不自行改 profile 或组件。
-
-可运行 tools/prepare_inputs.py --download 准备固定原版输入、PMCA 与 toolkit；显示原版 ZIP 外层 SHA 变化时检查脚本支持的两份已核验包，不关闭校验。建立项目虚拟环境并安装 requirements-usb.txt，检查 pip 依赖。任何来源或下载校验异常都先停止。
-
-动 SD 前请明确盘符和内容，备份并核对原卡。运行 install_fw203.py --mode prepare-sd --sd-dir <明确盘符>，保存 backups 中的备份与回读记录。脚本只处理 mods 四件、ZVC 一件、a7c_boot 四件。不要猜盘符、格式化卡或清理照片。
-
-连接相机前按 docs/TRANSPORT.md 核对 USB 设备 VID/PID、接口与驱动。正常大容量存储 054C:0D29 和服务模式 054C:0336 是两种身份；成功案例均使用 libusb-win32 1.4.0.0。驱动变更应由我在设备管理器/Zadig 中确认并手动操作，你只读复核。超时要保存日志并定位，不自动重试。check-only 虽然只读业务状态，Jiritsu 启动仍会暂存 /tmp/jiritsu，不能称为零写入。
-
-当本地包、SD 回读、驱动和机型版本都通过后，先运行一次带独立 --session-dir 的 check-only。审阅预检输出、现有 preload 与可能冲突；任何版本不符、未知状态、部分完成的旧事务都停止。若确认为首次安装并由我明确决定执行，才运行 install_fw203.py --mode install --confirm-install --sd-dir <明确盘符> --session-dir <新目录>。记录七路径备份、六件逐件回读、最终 preload 状态与 journal。USB 超时或状态不确定时不要自动回滚或重复安装。
-
-正常结束后关闭连接，关机、拔 USB、取电池约 30 秒，再插 SD 冷启动。按步骤确认拍照界面、Mods、Aspect Crop、Look Picker、音效菜单第一次进入/退出、第二次进入/退出、一次音效或快门、照片回放保存，最后再断电冷启动复查。每步有异常就停止，不反复点击或压力测试。单机短测不能宣称普遍稳定。
-
-最后给我 REPORT.md：实际仓库提交、ZIP/模块哈希、机型固件、依赖和驱动、SD/机身备份位置、每个步骤的真实结果、日志与未验证范围。区分脚本校验、相机日志和我的主观观察；不要把未执行步骤写成通过。保留上游 waisiwei17、2.03 参考 tinthien7918 与连接项目 dino2048 的署名。
+读取同一版本的 docs/V100_INSTALL.md、docs/V100_RELEASE.md 和 artifacts/SHA256SUMS.txt。
+只使用 a7c-open-plugin-v1.0-sd-boot-FW2.03.zip，SHA-256 应为
+2bd8ebfdf524d8e859328d0c81156b0e4809810b1cb3ad0b8e8e2c037964102b
+完整解压，进入 v0.3-sd-boot，阅读 MANUAL_INSTALL.md、DEPLOY_FOR_AGENT.md 和 UPGRADE_AND_FAQ.md。先做 [1] 离线检查。
+说明覆盖范围、手动备份和卸载限制。修改驱动、写卡、连接相机、安装、卸载前分别等我确认。不能操作电脑时，一次只指导一步。
+首装或升级先用读卡器准备原卡，安全弹出后装回相机，再更新机身。Windows 体检通过后可在同一会话继续安装，只体检请选 [0] 结束。
+体检和状态查询会暂存连接文件。每次独立会话结束先确认 USB 关闭和读写停止，再按手册正常关机断开并取电池至少 30 秒。
+卸载会清空整个机身项目目录，包含其中未知文件，不会恢复旧版本。不要代我确认。
+只用六个默认插件。若卡上有原有选装文件，先停下核实，勿自动清理。
+出错或结果不明时停止，不强制断电、不重复写入。请分开记录程序输出、我的机身反馈和待确认项，不上传完整日志。
 ```
+
+**人像柔肤（SoftSkinMenu）和 OpenGate 3:2 暂不发布。** 两个可选插件会分别进行 FW 2.03 实机测试，验证通过后再更新。
