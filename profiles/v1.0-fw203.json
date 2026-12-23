@@ -1,0 +1,175 @@
+{
+  "schema": 1,
+  "source_firmware": "39119_05.2021111501",
+  "target_firmware": "39119_08.2026013101",
+  "source_release": "waisiwei17/sony-a7c-open-plugin v1.0",
+  "upstream_commit": "910c85878461893b1a14c91c980d7153d6a65916",
+  "profile_id": "ilce7c-v1.0-fw203-runtime",
+  "purpose": "Published package verification only",
+  "language": "zh",
+  "packages": {
+    "main": {
+      "source": "a7c-open-plugin-v1.0-sd-boot.zip",
+      "source_sha256": "21d6ffcb6118bbb4b696b8468321f6e42e18684db6f0bb900c021c282f351b63",
+      "target": "a7c-open-plugin-v1.0-sd-boot-FW2.03.zip",
+      "target_sha256": "2bd8ebfdf524d8e859328d0c81156b0e4809810b1cb3ad0b8e8e2c037964102b",
+      "root": "v0.3-sd-boot/"
+    },
+    "optional": {
+      "source": "a7c-open-plugin-v1.0-optional-mods.zip",
+      "source_sha256": "fec8d059fed8f7e58d3fdebcf1957fb174e0710cd980aa0430098a10c1d3beb2",
+      "target": "a7c-open-plugin-v1.0-optional-mods-FW2.03.zip",
+      "target_sha256": "ad191135c3f5a799179c19016b3087be4e6aa720a6d37fb648bbdf6643f3f11b",
+      "root": ""
+    }
+  },
+  "files": [
+    {
+      "package": "main",
+      "path": "payloads/boot_shell/a7c_preload.so",
+      "source_path": "payloads/boot_shell/a7c_preload.so",
+      "bytes_before": 4876,
+      "bytes_after": 4876,
+      "sha256_before": "c8a6e3356763aeef6d096b41f3dbcf240390d740ec47a81aa1e22f0c9c08b25d",
+      "sha256_after": "e71bf894870f239a20a76095633795856f959f09950299843facb8935894ac55"
+    },
+    {
+      "package": "main",
+      "path": "payloads/boot_shell/a7c_bootd.elf",
+      "source_path": "payloads/boot_shell/a7c_bootd.elf",
+      "bytes_before": 18348,
+      "bytes_after": 18348,
+      "sha256_before": "781b743701dafd5fbfa957a22a81e00e6d66bbe534b726ed5c77172bb89f1d42",
+      "sha256_after": "ebd694a2a73a8f66f47156dce092a3c351d947d07a18a1382b2b171e3a6fedd4"
+    },
+    {
+      "package": "main",
+      "path": "payloads/boot_shell/core.bin",
+      "source_path": "payloads/boot_shell/core.bin",
+      "bytes_before": 14756,
+      "bytes_after": 14756,
+      "sha256_before": "8c55dd4dcc3f5d662925514e58dfc215b6edccf5056c405226c00cd1a7de5d6b",
+      "sha256_after": "21814a82c4d79ad063d559e8f2e52fdc460d53c61101ce5911a3121b5dd29ef6"
+    },
+    {
+      "package": "main",
+      "path": "payloads/boot_shell/mlv2.req",
+      "source_path": "payloads/boot_shell/mlv2.req",
+      "bytes_before": 1396,
+      "bytes_after": 1396,
+      "sha256_before": "c6e6bb199dd2e0b3539bfe122a2fed48988574b7094ff90b78bbf5d8a4c8e14e",
+      "sha256_after": "059514339fb02cfd958bfb73183972c6682318203f9807d246fb22799234c1c5"
+    },
+    {
+      "package": "main",
+      "path": "payloads/boot_shell/mlv2_guard",
+      "source_path": "payloads/boot_shell/mlv2_guard",
+      "bytes_before": 17532,
+      "bytes_after": 17532,
+      "sha256_before": "86b63db49c164b19f67cedc0436c91a7d4edaf159036a495460b7583a93e7849",
+      "sha256_after": "4acca7cab4b0786ff16fc7a0f1f674c713f7d0e0b0628b1343110bfa237a1530"
+    },
+    {
+      "package": "main",
+      "path": "payloads/boot_shell/zvc_fl4.ko",
+      "source_path": "payloads/boot_shell/zvc_fl4.ko",
+      "bytes_before": 16484,
+      "bytes_after": 16484,
+      "sha256_before": "a23c4f37b155d77d8766ea62cc37d7426e9dfe2eb96935c22e8c1854d76da498",
+      "sha256_after": "0bce113d9a216ce750b4f542062d1618a09611f9f5a976d407bcec38be805b2e",
+      "changed_aligned_32bit_words": 14,
+      "changed_bytes": 26
+    },
+    {
+      "package": "main",
+      "path": "sd_card_files/mods/MenuTouchFull.mod",
+      "source_path": "sd_card_files/mods/MenuTouchFull.mod",
+      "bytes_before": 11568,
+      "bytes_after": 11568,
+      "sha256_before": "1962fdc381ca24bc5be502c3d715cf2b3fbdb7ab30c849845735e6eb04346959",
+      "sha256_after": "11167ce6e5e803d2ac975b159c03057b2811b81f6cf6fb908a38dfefd4740e3e"
+    },
+    {
+      "package": "main",
+      "path": "sd_card_files/mods/LookPicker.mod",
+      "source_path": "sd_card_files/mods/LookPicker.mod",
+      "bytes_before": 62988,
+      "bytes_after": 62988,
+      "sha256_before": "1d38e3eba8482c1379d016d93f45f0dc34e4f5e5e14e632f784b5f32b4b69864",
+      "sha256_after": "c87013d778b9cc0ef4ef211f7f5118681a1163cfaf73f539d5a7abcb05e57ca6"
+    },
+    {
+      "package": "main",
+      "path": "sd_card_files/mods/AspectCrop.mod",
+      "source_path": "sd_card_files/mods/AspectCrop.mod",
+      "bytes_before": 27032,
+      "bytes_after": 27032,
+      "sha256_before": "d23d3fccc317f7200ec544270d0dfdd519e3cde41ca245fccaf0a69555f33312",
+      "sha256_after": "a27706a75811ae1f0931baea62d85646eb5e26fdd7366c6fbee2796206c56557"
+    },
+    {
+      "package": "main",
+      "path": "sd_card_files/mods/ShutterSound.mod",
+      "source_path": "sd_card_files/mods/ShutterSound.mod",
+      "bytes_before": 14272,
+      "bytes_after": 14272,
+      "sha256_before": "661948dc2453097f3273e966979c284913540cabf2a2dc520298e53a936ffc0a",
+      "sha256_after": "0e464394358fb0b70873c398cfde5ab884be3dae04cb756f428d71c4aef3e78f"
+    },
+    {
+      "package": "main",
+      "path": "sd_card_files/mods/ScreenCal.mod",
+      "source_path": "sd_card_files/mods/ScreenCal.mod",
+      "bytes_before": 17276,
+      "bytes_after": 17276,
+      "sha256_before": "c933868c2ea39a805d7c4ded2470cb831f6c6e464e9fd056757f6b3a15525b5a",
+      "sha256_after": "2f6407e00c40a749630e17305f8e2acd02cd54a0015f87c583b4d274605ec86b"
+    },
+    {
+      "package": "main",
+      "path": "sd_card_files/mods/RearLcd60fps.mod",
+      "source_path": "sd_card_files/mods/RearLcd60fps.mod",
+      "bytes_before": 944,
+      "bytes_after": 944,
+      "sha256_before": "b82f327d2fb9d47157b8051d23731695651d466d66c8abbf3e9cb9fe9babd07a",
+      "sha256_after": "810f5ef6e73bbaf5802ceab7e6df82a9752f819ae131cddf71f6f9bfaad3a5b0"
+    },
+    {
+      "package": "main",
+      "path": "sd_card_files/ZVC/a7c_extra_11.bin",
+      "source_path": "sd_card_files/ZVC/a7c_extra_11.bin",
+      "bytes_before": 23740,
+      "bytes_after": 23740,
+      "sha256_before": "87cba169eec82cf29cb2d0b55c0dfddcb1409768767785aa3459a8f5ddf58dc3",
+      "sha256_after": "87cba169eec82cf29cb2d0b55c0dfddcb1409768767785aa3459a8f5ddf58dc3"
+    },
+    {
+      "package": "optional",
+      "path": "mods/SoftSkinMenu.mod",
+      "source_path": "SoftSkinMenu/mods/SoftSkinMenu.mod",
+      "bytes_before": 288,
+      "bytes_after": 304,
+      "sha256_before": "cb01b0365fe550f776161b5c57c140f173916a4b2cb8d975db6436a92ca48931",
+      "sha256_after": "03a9983b75fee15fa342414f2a43e5e77ce7eaf27ec7b19f9dc632c22e56f181"
+    },
+    {
+      "package": "optional",
+      "path": "mods/OpenGate32.mod",
+      "source_path": "OpenGate32/zh/mods/OpenGate32.mod",
+      "bytes_before": 7036,
+      "bytes_after": 7548,
+      "sha256_before": "ece9dd1d58488da03de7d7191b29a6c252a349f0f43d0412cb7ebf5114674e0b",
+      "sha256_after": "0699c64353e79cf67f9be107f3f6d8a78aded756b3435cd2abf613b619606c9e",
+      "net_change_bytes": 512,
+      "checked_sites": 243,
+      "runtime_site_indices": [
+        238,
+        239,
+        240,
+        241,
+        242
+      ],
+      "notes": "Existing FW 2.03 hardening includes write and rollback checks and a full tkhd callback check."
+    }
+  ]
+}

@@ -128,7 +128,7 @@
     "language": "zh",
     "published_zip_sha256": {
       "a7c-open-plugin-v1.0-sd-boot-FW2.03.zip": "2bd8ebfdf524d8e859328d0c81156b0e4809810b1cb3ad0b8e8e2c037964102b",
-      "a7c-open-plugin-v1.0-optional-mods-FW2.03.zip": "78fe8bfb82ab2f97a33b5e9b1147fe6c8245f0c2bb974980a16208abef9b8631"
+      "a7c-open-plugin-v1.0-optional-mods-FW2.03.zip": "ad191135c3f5a799179c19016b3087be4e6aa720a6d37fb648bbdf6643f3f11b"
     },
     "fw203_modules_sha256": {
       "mods/AspectCrop.mod": "a27706a75811ae1f0931baea62d85646eb5e26fdd7366c6fbee2796206c56557",
@@ -146,6 +146,7 @@
     ],
     "ai_guide": "docs/AI_INSTALL.md",
     "record": "docs/V100_RELEASE.md",
+    "profile": "profiles/v1.0-fw203.json",
     "optional_modules_included": [],
     "reported_2026_12_22": [
       "installation succeeded",

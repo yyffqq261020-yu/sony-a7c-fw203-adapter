@@ -2,11 +2,11 @@
 
 基于 **[waisiwei17 / sony-a7c-open-plugin](https://github.com/waisiwei17/sony-a7c-open-plugin)** 的 [v1.0 中文版](https://github.com/waisiwei17/sony-a7c-open-plugin/releases/tag/v1.0)，仅适用于 **一代 ILCE-7C · Ver. 2.03**。保留原作的安装菜单和六个默认插件。
 
-**[下载 v1.0 中文主包](artifacts/a7c-open-plugin-v1.0-sd-boot-FW2.03.zip?raw=true)**　·　[安装、升级与卸载](docs/V100_INSTALL.md)　·　[AI 协助](docs/AI_INSTALL.md)　·　[校验值](artifacts/SHA256SUMS.txt)
-
 > **第一次用，下载主包就够了。** 先备份重要资料，准备 SD 卡、读卡器和 USB 数据线。首装和旧版升级都要通过 USB 安装机身底座。不要混用其他机型或 FW 2.00 的文件。
 
-**已装好 v1.0？** [选装人像柔肤和 OpenGate 3:2](docs/V100_OPTIONAL.md)。可以只装一个，也可以两个一起装，无需重装底座。OpenGate 仅限 NTSC 全画幅 4K 24p。
+**[下载 v1.0 中文主包](artifacts/a7c-open-plugin-v1.0-sd-boot-FW2.03.zip?raw=true)**　·　[安装、升级与卸载](docs/V100_INSTALL.md)　·　[AI 协助](docs/AI_INSTALL.md)　·　[校验值](artifacts/SHA256SUMS.txt)
+
+**已装好 v1.0？** 柔肤和 OpenGate 3:2 可单装或同装，无需重装底座。柔肤强度会保存在机身，OpenGate 仅限 NTSC 全画幅 4K 24p。[先看注意事项，再选装](docs/V100_OPTIONAL.md)。
 
 机主反馈六项均显示、拍照正常，两个选装插件实测可用。[看实机图与录像比例对照](docs/V100_PHOTOS.md)　·　[验证范围](docs/V100_RELEASE.md#实机验证)
 
@@ -38,7 +38,7 @@
 
 ```text
 请按 https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter 的 docs/AI_INSTALL.md 协助我使用一代 α7C FW 2.03 插件 v1.0。
-先核对机型、固件、安装经历、ZIP 文件名与 SHA-256。默认只装主包。若我指定选装，先确认六项正常，再按 docs/V100_OPTIONAL.md 单装或同装，不重装底座。
+先核对机型、固件、安装经历和校验值。默认只装主包。若我指定选装，先确认六项正常，按 docs/V100_OPTIONAL.md 解释柔肤设置残留和录像开关限制，再下载。
 逐步说明当前操作、覆盖范围和风险。修改驱动、写卡、连接机身、安装或卸载前分别等我确认。出现冲突或结果不明时停止，保留日志。
 ```
 

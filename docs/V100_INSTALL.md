@@ -33,7 +33,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath '.\a7c-open-plugin-v1.0-sd-boot-FW2.
 
 ## 加装人像柔肤或 OpenGate
 
-六项正常后，可用读卡器[只装一个或两个都装](V100_OPTIONAL.md)。不需要再次制卡或连接机身。只用六项可跳过此步。
+六项正常后可用读卡器加装，不必重装底座。柔肤强度会保存在机身。OpenGate 仅限 NTSC 全画幅 4K 24p。[先读限制与开关顺序，再选装](V100_OPTIONAL.md)。
 
 ## 升级和重装
 
@@ -44,7 +44,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath '.\a7c-open-plugin-v1.0-sd-boot-FW2.
 
 ## 停用与卸载
 
-若已加装，先按[选装说明](V100_OPTIONAL.md#移出一项或两项)关闭相应功能并确认恢复。只移出选装插件不用执行 `[6]`。
+**停用或卸载前先复原选装设置。** 柔肤须在原厂菜单设回「关」，退出再进核实，再关闭 Soft Skin Menu。`A7C_OFF` 或卸载不会清除强度。OpenGate 须在全画幅拍照 P 档确认普通 `OFF`。只[移出选装插件](V100_OPTIONAL.md#移出一项或两项)不用执行 `[6]`。
 
 - **临时停用**　按包内手册在 SD 卡根目录放空文件 `A7C_OFF` 后冷启动。机身底座仍在。移除标记并冷启动可恢复加载。
 - **查看状态**　`[5]` 查询机身状态及日志。遵循上方的会话关闭与断电要求。

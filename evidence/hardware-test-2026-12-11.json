@@ -50,8 +50,12 @@
   "photos": [
     {
       "path": "docs/images/experience-summary.png",
-      "sha256": "d00658572fd38b86ea994c82f204904c92f6e610d20bdec0f6728e51e07d02ce",
-      "bytes": 155456,
+      "sha256": "91161d7f989cd407e7a04120c8dae6153bebd5c326afbd75085a18ebb6a70acd",
+      "bytes": 155435,
+      "before_metadata_cleanup": {
+        "sha256": "d00658572fd38b86ea994c82f204904c92f6e610d20bdec0f6728e51e07d02ce",
+        "bytes": 155456
+      },
       "visual_content_modified": false
     },
     {
