@@ -43,7 +43,7 @@
 
 ## 下载与核验
 
-[下载选装包](../artifacts/a7c-open-plugin-v1.0-optional-mods-FW2.03.zip?raw=true)　·　[校验表](../artifacts/SHA256SUMS.txt)　·　[实测图](V100_PHOTOS.md)　·　[复制给 AI](AI_INSTALL.md#选装或移出插件)
+[下载选装包](../artifacts/a7c-open-plugin-v1.0-optional-mods-FW2.03.zip?raw=true)　·　[校验表](../artifacts/SHA256SUMS.txt)　·　[实测图](V100_PHOTOS.md)　·　[复制给 AI](AI_INSTALL_V100.md#选装或移出插件)
 
 在电脑上核对 `a7c-open-plugin-v1.0-optional-mods-FW2.03.zip` 的 SHA-256，确认与校验表中同名文件一致，单独解压。不要把整个包解压到卡上。
 

@@ -1,20 +1,31 @@
-# AI Agent 协助安装 · 一代 α7C FW 2.03 v1.0
+# 一代 α7C FW 2.03 · v1.1.0 AI 操作指南
 
-适用 [waisiwei17 原作](https://github.com/waisiwei17/sony-a7c-open-plugin) 的中文适配版。**初次安装或升级**用第一段。**已有 v1.0，想加装或移出插件**，直接用[第二段](#选装或移出插件)。
+请只复制符合现状的一段。完整包会接触机身，已经装好本项目 v1.0 的用户升级只需读卡器。[维护旧版 v1.0](AI_INSTALL_V100.md)
 
-**操作前先确认版本。** 使用旧版说明维护原有环境时，请分别回到 [v0.4.0 SS001](AI_INSTALL_V040.md)、[v0.5.0](AI_INSTALL_V050.md) 或 [v0.5.1](AI_V051.md)。不要用仓库根目录的旧工具处理 v1.0。
+## v1.0 原卡升级
+
+```text
+请按 https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/blob/v1.1.0/docs/V110_INSTALL.md 协助将本项目 v1.0 中文版升级到 v1.1.0。
+只适用一代 ILCE-7C、FW 2.03、原卡六项默认插件正常。核对原卡盘符、备份和插件来源。版本不明、已有对焦包围、混装、启动异常时停下。
+若已装选装，先读 docs/V110_OPTIONAL.md。让机主在全画幅拍照 P 档实时取景确认 OpenGate 为普通 OFF，再正常关机，等待读写结束。已装的正式柔肤与 OpenGate 均保留。若要停用柔肤，先将原厂美肤效果设回关并确认。
+只使用 a7c-open-plugin-v1.1.0-update-only-zh-FW2.03.zip，核对 SHA-256 为
+ee972f3052b4ec7aafc4c277ee90697074878e15ec9a593a662e60231d64b119
+只用读卡器。先核对原卡文件与备份，列出拟变动的五件，等我确认后合并到已有 mods 里。新增 FocusBracket，覆盖 LookPicker、AspectCrop、ScreenCal、ShutterSound，保留其余内容。不得换掉整个目录或套成 mods/mods。
+核对新文件和未改动项。安全弹卡，关机且读写停止后取出电池至少 30 秒，装回卡和电池开机，确认七个默认入口和原有选装。出现异常停止并保留信息。
+不要连接相机 USB、修改驱动或重装底座。
+```
 
 ## 首装、升级与卸载
 
 ```text
-请协助我使用 https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter 的一代 Sony α7C FW 2.03 插件 v1.0。
-先确认目标是首装、升级、查询、卸载还是重装，核对 ILCE-7C、机身 Ver. 2.03、旧版来源和已装的选装模块。
+请协助我使用 https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter 的一代 Sony α7C FW 2.03 插件 v1.1.0。
+先确认目标是首装、从受支持的 v0.x 升级、查询、卸载还是重装，核对 ILCE-7C、机身 Ver. 2.03、旧版来源和已装的选装模块。
 不能确认机身或卡上文件来源、存在其他项目底座、遇到启动保护或上次写入中断时，先停下核实。不要自行删除文件、强行重试或刷固件。
-主包默认只装六项。若已有选装，先读 docs/V100_OPTIONAL.md。关机前请我确认已装的 OpenGate 已回到普通 OFF。停用、移出、用 A7C_OFF 跳过或卸载前，若装了柔肤，等我确认已在原厂菜单将美肤效果设回关。不要自动清理文件。只做选装直接用下一段。
+主包默认只装七项。若已有选装，先读 docs/V110_OPTIONAL.md。关机前请我确认已装的 OpenGate 已回到普通 OFF。停用、移出、用 A7C_OFF 跳过或卸载前，若装了柔肤，等我确认已在原厂菜单将美肤效果设回关。不要自动清理文件。只做选装直接用下一段。若本项目 v1.0 六项正常且只升级插件，停止完整安装，改用本页第一段。
 
-读取同一版本的 docs/V100_INSTALL.md、docs/V100_RELEASE.md 和 artifacts/SHA256SUMS.txt。
-只使用 a7c-open-plugin-v1.0-sd-boot-FW2.03.zip，SHA-256 应为
-2bd8ebfdf524d8e859328d0c81156b0e4809810b1cb3ad0b8e8e2c037964102b
+读取同一版本的 docs/V110_INSTALL.md、docs/V110_RELEASE.md 和 artifacts/SHA256SUMS.txt。
+只使用 a7c-open-plugin-v1.1.0-sd-boot-FW2.03.zip，SHA-256 应为
+4351f3724abcef4fa14764010bec0db2625938be7ce400d090c7b3dcbfb12a99
 完整解压，进入 v0.3-sd-boot，阅读 MANUAL_INSTALL.md、DEPLOY_FOR_AGENT.md 和 UPGRADE_AND_FAQ.md。先做 [1] 离线检查。
 说明覆盖范围、手动备份和卸载限制。修改驱动、写卡、连接相机、安装、卸载前分别等我确认。不能操作电脑时，一次只指导一步。
 首装或升级先用读卡器准备原卡，安全弹出后装回相机，再更新机身。Windows 体检通过后可在同一会话继续安装，只体检请选 [0] 结束。
@@ -25,19 +36,19 @@
 
 ## 选装或移出插件
 
-[选装说明](V100_OPTIONAL.md)　·　[实测图片](V100_PHOTOS.md)
+[选装说明](V110_OPTIONAL.md)　·　[实测图片](V110_PHOTOS.md)
 
 ```text
-请按 https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/blob/main/docs/V100_OPTIONAL.md 帮我操作 v1.0 选装插件。
-先问我要加装还是移出，选择人像柔肤、OpenGate 3:2 或两项。确认一代 ILCE-7C、Ver. 2.03、已装本仓库 v1.0 且六项正常，已备份重要资料。
+请按 https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/blob/v1.1.0/docs/V110_OPTIONAL.md 帮我操作 v1.1.0 选装插件。
+先问我要加装还是移出，选择人像柔肤、OpenGate 3:2 或两项。确认一代 ILCE-7C、Ver. 2.03、已装本仓库 v1.1.0 且七项正常，已备份重要资料。
 下载或写卡前，先向我说明所选功能的限制。
 柔肤只显示原厂菜单，仅用于静态 JPEG。强度保存在机身，停用、移出、用 A7C_OFF 跳过或卸载都不会自动清除。停用前先将原厂美肤效果设回关，退出重进核实，再关 Soft Skin Menu。
 OpenGate 仅限 NTSC 全画幅 4K 24p。在全画幅拍照 P 档实时取景时开关，关机前确认普通 OFF。未关就关机，下次开机不要直接录像。
-只用 a7c-open-plugin-v1.0-optional-mods-FW2.03.zip，按 main 的 artifacts/SHA256SUMS.txt 核对 ZIP 后在电脑单独解压。不要混用旧包、检查版或同名文件。
+只用 a7c-open-plugin-v1.1.0-optional-mods-FW2.03.zip，按 v1.1.0 的 artifacts/SHA256SUMS.txt 核对 ZIP 后在电脑单独解压。不要混用旧包、检查版或同名文件。
 取卡前，已装 OpenGate 时须由我确认普通 OFF。停用或移出柔肤前须由我确认已按上述顺序关好。状态不明先停。
 正常关机且停止读写后才取卡。只用读卡器。让我确认原卡盘符，按当前组合运行只读 verify.py（base、skin、video、both）。不通过就停，不清卡。
 列出需要变动的文件，等我确认再操作。仅复制缺少的指定 .mod 或将核验一致且指定移出的 .mod 移回电脑，保留另一项及所有其他文件。按目标组合再次核验。
-不连接相机 USB、不重装、不改驱动、不格式化。指导安全弹出、冷启动和菜单确认。
+不连接相机 USB、不重装、不改驱动、不格式化。指导安全弹出，关机且读写停止后取电池至少 30 秒，再装卡冷启动，核对七项加所选插件。
 柔肤在 Mods 开启后按 MENU 退回取景，再按 MENU，检查相机设置 1 → 拍摄辅助 14/14 第 4 项。录像须看到 3:2 ON 再进视频档，停录写卡完成后回全画幅拍照 P 档关闭，确认普通 OFF。
 机内状态由我确认。任何异常、OFF(130) 或写入回滚先停下并记录，勿重试、强制断电或继续录像。
 ```

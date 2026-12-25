@@ -2,7 +2,7 @@
 
 适配自 [waisiwei17 / sony-a7c-open-plugin](https://github.com/waisiwei17/sony-a7c-open-plugin)。仅限一代 `ILCE-7C`，机身固件 `Ver. 2.03`。安装会写入机身，操作中断可能导致插件无法加载或相机无法正常启动。
 
-[下载中文完整包](../artifacts/a7c-open-plugin-v1.0-sd-boot-FW2.03.zip?raw=true) · [查看校验表](../artifacts/SHA256SUMS.txt) · [AI Agent 指南](AI_INSTALL.md) · [实测范围](V100_RELEASE.md)
+[下载中文完整包](../artifacts/a7c-open-plugin-v1.0-sd-boot-FW2.03.zip?raw=true) · [查看校验表](../artifacts/SHA256SUMS.txt) · [AI Agent 指南](AI_INSTALL_V100.md) · [实测范围](V100_RELEASE.md)
 
 ## 开始前
 

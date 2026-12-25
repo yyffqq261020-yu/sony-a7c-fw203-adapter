@@ -168,5 +168,49 @@
       "guide": "docs/V100_OPTIONAL.md",
       "photos": "docs/V100_PHOTOS.md"
     }
+  },
+  "v1.1.0": {
+    "upstream": "https://github.com/waisiwei17/sony-a7c-open-plugin/releases/tag/v1.1.0",
+    "upstream_commit": "71bf9b8d2fe86e5a5a6479487593506517a5a1ea",
+    "upstream_model": "ILCE-7C FW 2.00",
+    "upstream_manifest": "docs/upstream/v1.1.0-zh/MANIFEST.sha256",
+    "upstream_manifest_sha256": "785cbec6bd97198a77751d11c6aa0511e264ba0bfbf34624ec1dcaf3503d03a9",
+    "target": "ILCE-7C FW 2.03",
+    "language": "zh",
+    "published_zip_sha256": {
+      "a7c-open-plugin-v1.1.0-sd-boot-FW2.03.zip": "4351f3724abcef4fa14764010bec0db2625938be7ce400d090c7b3dcbfb12a99",
+      "a7c-open-plugin-v1.1.0-update-only-zh-FW2.03.zip": "ee972f3052b4ec7aafc4c277ee90697074878e15ec9a593a662e60231d64b119",
+      "a7c-open-plugin-v1.1.0-all-mods-zh-FW2.03.zip": "b850b0aef562239346e7d680b2fccee4e14f7e8aaa22c26f89638e0492d7e3c3",
+      "a7c-open-plugin-v1.1.0-optional-mods-FW2.03.zip": "848d1237888cc4f204060a5115889c34df7a6991a0e62f94a19326023c7654cd"
+    },
+    "profile": "profiles/v1.1.0-fw203.json",
+    "selected_updates": [
+      "mods/AspectCrop.mod",
+      "mods/FocusBracket.mod",
+      "mods/LookPicker.mod",
+      "mods/ScreenCal.mod",
+      "mods/ShutterSound.mod"
+    ],
+    "optional_unchanged_from": "v1.0 FW2.03",
+    "guide": "docs/V110_INSTALL.md",
+    "observations": "docs/V110_PHOTOS.md",
+    "verification": "docs/V110_RELEASE.md",
+    "media": [
+      {
+        "path": "docs/images/v1.1.0/focus-menu.jpg",
+        "sha256": "123709557751f15a6604b8f55f44076b2b96a1a0da039e2ce8fe07434c302b38",
+        "bytes": 119376
+      },
+      {
+        "path": "docs/images/v1.1.0/focus-settings.jpg",
+        "sha256": "3cc9d6a5e242a486dea8528dbf2e09a23550d0b03a9cae6b7ad35de21e8625d4",
+        "bytes": 71155
+      },
+      {
+        "path": "docs/images/v1.1.0/look-picker.mp4",
+        "sha256": "86290ab8f950d2b542965ccc347507c4848ae9bc90c86cab554285720e62128c",
+        "bytes": 3477352
+      }
+    ]
   }
 }
