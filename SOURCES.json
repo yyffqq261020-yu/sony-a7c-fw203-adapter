@@ -212,5 +212,40 @@
         "bytes": 3477352
       }
     ]
+  },
+  "v1.2.0": {
+    "upstream": "https://github.com/waisiwei17/sony-a7c-open-plugin/releases/tag/v1.2.0",
+    "upstream_commit": "e5b4844a3a836bab29901b1e1c1f0758c4b44d85",
+    "upstream_model": "ILCE-7C FW 2.00",
+    "upstream_manifest": "docs/upstream/v1.2.0-zh/MANIFEST.sha256",
+    "upstream_manifest_sha256": "fc2fece208aa2addcaff58de4e56066b80c5c02b24c4a8e3d4f2c461607abf6c",
+    "target": "ILCE-7C FW 2.03",
+    "language": "zh",
+    "published_zip_sha256": {
+      "a7c-open-plugin-v1.2.0-sd-boot-FW2.03.zip": "22c3951c2a62c628e16cdad4385c445a8d8a54c42aa0af07dfa0d347da55175a",
+      "a7c-open-plugin-v1.2.0-optional-mods-FW2.03.zip": "a2508c94209aa310b146a61a2a609b13b3c4dd8f0ffeda119cf1eeb983f5b3c9",
+      "a7c-open-plugin-v1.2.0-update-only-zh-FW2.03.zip": "5ea864e6818660bed4998e056e909137566de964574d2b3f5c6bc8f86c9043be",
+      "a7c-open-plugin-v1.2.0-all-mods-zh-FW2.03.zip": "cfd989dfbefb02249613e6d40fe0c51debcfc2b85847d18709d77cb9923143b1",
+      "a7c-open-plugin-v1.2.0-GalleryTouch-v1.1.1-FW2.03.zip": "d4a5f211da89d676c21c4fbd54af0577af86b24f82dfd713a58236c57a24bc1d"
+    },
+    "profile": "profiles/v1.2.0-fw203.json",
+    "selected_updates": [
+      "mods/AspectCrop.mod",
+      "mods/GalleryTouch.mod",
+      "mods/HistLevel.mod",
+      "mods/LookPicker.mod",
+      "mods/RecTally.mod",
+      "mods/ShutterSound.mod"
+    ],
+    "gallery_touch": {
+      "version": "1.1.1",
+      "sha256": "cb228ead22ce93faccdd42805191f0782fdaaaa4f1b98cc408869315c956d346",
+      "source": "https://github.com/waisiwei17/sony-a7c-open-plugin/tree/e5b4844a3a836bab29901b1e1c1f0758c4b44d85/experimental/gallery_touch_fw200"
+    },
+    "optional_unchanged_from": "v1.0 FW2.03",
+    "guide": "docs/V120_INSTALL.md",
+    "observations": "docs/V120_RELEASE.md",
+    "verification": "docs/V120_RELEASE.md",
+    "verify_card": "tools/verify_card_v120.py"
   }
 }

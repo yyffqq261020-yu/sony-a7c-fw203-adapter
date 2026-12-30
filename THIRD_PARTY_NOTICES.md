@@ -29,14 +29,16 @@
 以下 MIT 版权与许可声明适用于随本仓库及发行包一同分发的上游 MIT 组件：
 
 1. **`bionz-x-research` (`mlv2` / SMOD v2 架构参考与衍生)**：`Copyright (c) 2026 ivica00` (MIT License)
-2. **`zvc_fl4.ko`（源自早期 MIT `ZV-E10-Custom-LUT` commit `12c8fa4f` 与 `a7c-look-picker` α7C FW 2.00 锚点，已在 `v1.0` 由协作者 `jerry / @jbera123` 升级两代 Grid 回收与零栈 Gamma 路径，仅通过 `write(2)` fd 与用户态 `.mod` 隔离）与 `zve10_senser.py` (`zv-e10-toolkit`)**：`Copyright (c) 2026 dino2048` & `Copyright (c) 2026 Sony a7C (ILCE-7C) Open Plugin Project Contributors` (MIT License)
+2. **`zvc_fl4.ko`（源自早期 MIT `ZV-E10-Custom-LUT` commit `12c8fa4f` 与 `a7c-look-picker` α7C FW 2.00 锚点，已在 `v1.0` 由协作者 `jerry / @jbera123` 升级两代 Grid 回收与零栈 Gamma 路径，并在 `v1.2.0` 修复实时取景 3D-LUT SRAM 按需写入消除 EVF 跳动横线，仅通过 `write(2)` fd 与用户态 `.mod` 隔离）与 `zve10_senser.py` (`zv-e10-toolkit`)**：`Copyright (c) 2026 dino2048` & `Copyright (c) 2026 Sony a7C (ILCE-7C) Open Plugin Project Contributors` (MIT License)
 3. **`Sony-PMCA-RE` (`pmca/` USB 通信层)**：`Copyright (c) 2015 ma1co` (MIT License)
 4. **`OpenGate32.mod`（`OpenGate 3:2` 开放式取景插件）**：由协作者 **`jerry`（[@jbera123](https://github.com/jbera123)）** 贡献并经项目安全加固，`Copyright (c) 2026 jbera123` & `Sony a7C Open Plugin Project Contributors`（Clean-Room **MIT License**，致谢 `ivica00/bionz-x-research` 与 `AlphaPrism-dev/prism-mods` `14965ae2`）。
 5. **`RearLcd60fps.mod`（`背屏 60fps` / `Rear LCD 60fps` 插件）**：`Copyright (c) 2026 Sony a7C (ILCE-7C) Open Plugin Project Contributors`（Clean-Room **MIT License**，致谢 `ivica00/bionz-x-research` `E0740` 概念来源）。
 6. **`FocusBracket.mod`（`对焦包围` / `Focus Bracket` 插件）**：`Copyright (c) 2026 Sony a7C (ILCE-7C) Open Plugin Project Contributors`（Clean-Room **MIT License**，单模块零线程零 Hook 重构；致谢协作者 **`@yj455211`** 在 α7C FW 2.00 实机验证 OSAL 对焦/快门/`AF/MF HOLD` 注入协议，以及社区 MIT 项目 **`zxc8023xiao-cell/a7c-look-focus-dualexp`** 提供的 `FocusDist` 屈光度闭环对焦包围思路与稳定窗经验）。
-7. **社区生态与可选贡献致谢**：
+7. **`RecTally.mod`（`录制红框` / `Rec Frame` 插件）与 `HistLevel.mod`（`直方图+水平仪` / `Hist + Level` 插件）与 `AspectCrop.mod`（构图遮罩与无损裁切）**：`Copyright (c) 2026 Sony a7C (ILCE-7C) Open Plugin Project Contributors`（Clean-Room **MIT License**）。
+8. **社区生态与贡献致谢**：
+   - **`GalleryTouch.mod`（回放全触控与真·双指捏合缩放，PR #20）**：由 **[@reproducepark](https://github.com/reproducepark)** 贡献（按本仓库 **PolyForm Noncommercial 1.0.0** 授权；`v1.2.0` 起已纳入默认核心插件预装，初始 OFF，完整源码保留于 `experimental/gallery_touch_fw200/`）。
    - **`CardPick`（导片）**：[`niubima948-ctrl/CardPick`](https://github.com/niubima948-ctrl/CardPick) — 由 **[@niubima948-ctrl](https://github.com/niubima948-ctrl)** 开发（**PolyForm Noncommercial 1.0.0**，严格非商用，外部独立 Android 配套工具，不随本包分发）。
-   - **`SoftSkinMenu.mod`（柔肤菜单解锁，PR #5）**：由 **[@reproducepark](https://github.com/reproducepark)** 贡献（按本仓库 **PolyForm Noncommercial 1.0.0** 作为可选插件收录于 `optional-mods.zip`）。
+   - **`SoftSkinMenu.mod`（柔肤菜单解锁，PR #5）与 `NativeT.mod`（USB Remote Transfer，PR #12）**：由 **[@reproducepark](https://github.com/reproducepark)** 贡献（按本仓库 **PolyForm Noncommercial 1.0.0** 发布，独立存放于 `experimental/`，请先阅读各自说明页后再于页底下载）。
 
 ```text
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -85,4 +87,7 @@ SOFTWARE.
 - `docs/images/v040-second-camera-*.jpg` 为另一位群友提供的三张 v0.4.0 / FW 2.03 实机照片；图片仅展示 Mods、Aspect Crop 与 Look Picker 界面，未附安装日志或机内版本照片。
 - 独立可选 `SoftSkinMenu.mod` 的原始 FW 2.00 实现及公开源码来自 [@reproducepark 的主项目 PR #5](https://github.com/waisiwei17/sony-a7c-open-plugin/pull/5)，由 [waisiwei17 主项目](https://github.com/waisiwei17/sony-a7c-open-plugin) 作为社区可选实验包发布。本仓库 `research/softskin_fw203_candidate.py` 只将该模块移植到 FW 2.03 的已核对地址，发布维护者为 `yyffqq261020-yu`；FW 2.03 研究参考 `tinthien7918`。该记载仅适用于历史版本。v1.0 六插件包不含该选装模块。严格遵循原项目 LICENSE/NOTICE 和非商业、署名要求。
 - [上游 v1.1.0](https://github.com/waisiwei17/sony-a7c-open-plugin/releases/tag/v1.1.0) 的七个默认插件与两个独立选装由 yyffqq261020-yu 适配至 FW 2.03。对焦包围沿用上文 MIT 许可，感谢 @yj455211 和 zxc8023xiao-cell 的贡献。
-- 感谢机主提供本版两张实机照片和一段无声滤镜操作视频。请尊重原拍摄者的权利。
+- 感谢机主提供 v1.1.0 两张实机照片和一段无声滤镜操作视频。请尊重原拍摄者的权利。
+
+- [上游 v1.2.0](https://github.com/waisiwei17/sony-a7c-open-plugin/releases/tag/v1.2.0) 由 waisiwei17 与贡献者维护。感谢 @reproducepark 提供 Gallery Touch，感谢 waisiwei17 修复曝光补偿非零时的回放识别。原作基于 FW 2.00，本项目由 yyffqq261020-yu 适配至 FW 2.03。回放触控使用 AlphaPrism-dev/prism-loader 的 SMOD v2 打包工具（9db8837）。
+- 感谢 jerry（@jbera123）的取景器修正与 OpenGate，感谢机主反馈 [外置滤镜问题](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/issues/5) 和回放手势测试。

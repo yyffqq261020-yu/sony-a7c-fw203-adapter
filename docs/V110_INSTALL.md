@@ -25,7 +25,7 @@
 
 适用于首次安装、已完整卸载后重装及本项目 v0.4.0 音效修正版 SS001、v0.5.0、v0.5.1 升级。来源不明或有启动异常时请先停下。
 
-[下载中文完整包](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/releases/download/v1.1.0/a7c-open-plugin-v1.1.0-sd-boot-FW2.03.zip) · [查看校验表](../artifacts/SHA256SUMS.txt) · [AI Agent 指南](AI_INSTALL.md) · [实测范围](V110_RELEASE.md)
+[下载中文完整包](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/releases/download/v1.1.0/a7c-open-plugin-v1.1.0-sd-boot-FW2.03.zip) · [查看校验表](../artifacts/SHA256SUMS.txt) · [AI Agent 指南](AI_INSTALL_V110.md) · [实测范围](V110_RELEASE.md)
 
 ## 完整安装前
 

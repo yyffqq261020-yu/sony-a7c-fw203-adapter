@@ -14,3 +14,8 @@ b850b0aef562239346e7d680b2fccee4e14f7e8aaa22c26f89638e0492d7e3c3  a7c-open-plugi
 848d1237888cc4f204060a5115889c34df7a6991a0e62f94a19326023c7654cd  a7c-open-plugin-v1.1.0-optional-mods-FW2.03.zip
 4351f3724abcef4fa14764010bec0db2625938be7ce400d090c7b3dcbfb12a99  a7c-open-plugin-v1.1.0-sd-boot-FW2.03.zip
 ee972f3052b4ec7aafc4c277ee90697074878e15ec9a593a662e60231d64b119  a7c-open-plugin-v1.1.0-update-only-zh-FW2.03.zip
+d4a5f211da89d676c21c4fbd54af0577af86b24f82dfd713a58236c57a24bc1d  a7c-open-plugin-v1.2.0-GalleryTouch-v1.1.1-FW2.03.zip
+cfd989dfbefb02249613e6d40fe0c51debcfc2b85847d18709d77cb9923143b1  a7c-open-plugin-v1.2.0-all-mods-zh-FW2.03.zip
+a2508c94209aa310b146a61a2a609b13b3c4dd8f0ffeda119cf1eeb983f5b3c9  a7c-open-plugin-v1.2.0-optional-mods-FW2.03.zip
+22c3951c2a62c628e16cdad4385c445a8d8a54c42aa0af07dfa0d347da55175a  a7c-open-plugin-v1.2.0-sd-boot-FW2.03.zip
+5ea864e6818660bed4998e056e909137566de964574d2b3f5c6bc8f86c9043be  a7c-open-plugin-v1.2.0-update-only-zh-FW2.03.zip
