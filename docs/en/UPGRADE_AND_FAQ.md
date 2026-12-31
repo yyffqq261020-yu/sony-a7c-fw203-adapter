@@ -22,3 +22,9 @@ This project's first English release has no earlier public English v1.1.0. For a
 A card-only change keeps the installed boot shell. Owners of v1.0 or v1.1.0 who also want the newer EVF filter fix can separately choose [full installation](MANUAL_INSTALL.md). It overwrites the entire boot shell. Keep your original installer and backup. If Mods does not appear, check Bluetooth, Airplane Mode, the card root and skip markers. Do not keep reinstalling.
 
 Look Picker reads [filter bundles](LUT_IMPORT_GUIDE.md). Use [English Sound Studio](../../README_EN.md#tools) locally for custom shutter sounds. Existing filter and sound filenames, embedded look names and optional plugin labels keep their original language.
+
+## After USB preflight
+
+In the manual Windows menu, `USB session open` means the connection is still active. At the pause prompt press Space once, wait for `Enter choice [0-6]` and choose 0 to finish checking or 4 to install with approval. A standalone `check-only` command requires no keys. Wait for `[PASS] check-only complete.` and `USB session closed`. Follow the [cold-start steps](MANUAL_INSTALL.md) before reconnecting.
+
+On `Existing loader workspace`, stop. Keep existing files and share only redacted diagnostics. Avoid deleting files, uninstalling or retrying the connection.

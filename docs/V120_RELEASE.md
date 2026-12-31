@@ -9,9 +9,17 @@
 - **FW 2.03 专项**　修复 Look Picker 无法列出外置滤镜包的问题，同时更新快门音效的文件读取。相较上游四件增量，本版多更新这两个插件。
 - **取景器横线**　完整包同步了上游滤镜横线修复。正常使用纯 v1.0 或 v1.1.0 的用户可按需更新底座。只更新卡上插件无需 USB，不改变机身底座。
 
+## 安装流程更新
+
+中英文完整包同步更新。已正常使用 v1.2.0 的用户无需重装。机身底座、插件和滤镜文件均未改动。
+
+- AI 按原作者的 Python 命令逐步操作。单独体检须等命令正常退出、核实会话关闭，冷启动后再连接安装。Windows 手动菜单可在同一会话中继续安装。
+- 电脑端在临时文件清理和 USB 关闭后记录结果。体检通过后仍须等待关闭提示。若最后一步报错，机身可能已经写入，请保留日志，勿重复安装。
+- 本次安装调整仅做本地模拟，未实机复测。中英文各核对了 19 组命令和会话场景，包含断开异常、旧工作文件保护及重新接机检查。
+
 ## 英文版
 
-[English v1.2.0](../README_EN.md) 与下方中文版共用底座和 Gallery Touch v1.1.1。英文版仅模拟验证，未在相机上测试。切换语言用十插件全量包。原中文 ZIP 保持不变。
+[English v1.2.0](../README_EN.md) 与下方中文版共用底座和 Gallery Touch v1.1.1。英文版仅模拟验证，未在相机上测试。切换语言用十插件全量包。
 
 ## 实机与模拟范围
 
@@ -50,7 +58,7 @@
 <details>
 <summary>核对下载文件的 SHA-256</summary>
 
-- `a7c-open-plugin-v1.2.0-sd-boot-FW2.03.zip`  `22c3951c2a62c628e16cdad4385c445a8d8a54c42aa0af07dfa0d347da55175a`
+- `a7c-open-plugin-v1.2.0-sd-boot-FW2.03.zip`  `24d6a8404fda662e87d54f5120d49613e00c8f4fe5a9c83e70123ca2545f9bf3`
 - `a7c-open-plugin-v1.2.0-update-only-zh-FW2.03.zip`  `5ea864e6818660bed4998e056e909137566de964574d2b3f5c6bc8f86c9043be`
 - `a7c-open-plugin-v1.2.0-all-mods-zh-FW2.03.zip`  `cfd989dfbefb02249613e6d40fe0c51debcfc2b85847d18709d77cb9923143b1`
 - `a7c-open-plugin-v1.2.0-GalleryTouch-v1.1.1-FW2.03.zip`  `d4a5f211da89d676c21c4fbd54af0577af86b24f82dfd713a58236c57a24bc1d`

@@ -52,22 +52,24 @@ Windows PowerShell
 Get-FileHash -Algorithm SHA256 -LiteralPath './a7c-open-plugin-v1.2.0-sd-boot-FW2.03.zip'
 ```
 
-macOS 用 `shasum -a 256`，Linux 用 `sha256sum`，后接下载文件名。预期 SHA-256 为 `22c3951c2a62c628e16cdad4385c445a8d8a54c42aa0af07dfa0d347da55175a`。
+macOS 用 `shasum -a 256`，Linux 用 `sha256sum`，后接下载文件名。预期 SHA-256 为 `24d6a8404fda662e87d54f5120d49613e00c8f4fe5a9c83e70123ca2545f9bf3`。
 
 </details>
 
-**Windows**　双击 `install_windows.bat`。首次运行会建立环境并安装依赖。首次绑定 USB 驱动请逐项对照包内手册。
+使用 AI 时请按[独立命令流程](AI_INSTALL.md#独立命令流程)，不要同时打开手动菜单。
+
+**Windows 手动安装**　双击 `install_windows.bat`。首次运行会建立环境并安装依赖。首次绑定 USB 驱动请逐项对照包内手册。
 
 | 步骤 | 操作 |
 | --- | --- |
 | 1 | 暂不接相机，选 `[1]` 离线自检，确认通过。 |
 | 2 | 用读卡器备份整卡。选 `[2]` 制卡，确认盘符。通过回读后安全弹出，关机时把卡装回机身。 |
-| 3 | 蓝牙开、飞行模式关、USB 大容量存储。连接相机后选 `[3]` 体检，看到 `Preflight PASS` 才继续。 |
-| 4 | 同一窗口选 `[4]`，确认后键入 `YES`。等 `[PASS] install complete.` 并核对回读结果和 USB 会话关闭。 |
+| 3 | 蓝牙开、飞行模式关、USB 大容量存储。连接相机后选 `[3]` 体检，看到 `Preflight PASS` 连接仍开着。出现暂停提示时按一次空格，等 `Enter choice [0-6]`。 |
+| 4 | 留在原窗口。只体检选 `[0]`，等 `[PASS] check-only complete.`。要安装选 `[4]`，确认后亲自键入 `YES`，核对回读和 `[PASS] install complete.`。两种情况都等 `USB session closed`。 |
 
 **macOS / Linux**　按 `MANUAL_INSTALL.md` 第三节使用 Python 命令行。不要启动 Windows 菜单。独立体检会话关闭后须冷启动再接机安装。两平台未在 FW 2.03 上实机验证。
 
-**关机与验收**　体检和查询也会在机身暂存三个辅助文件，正常结束时清理。Windows 只做体检时选 `[0]` 退出。每次独立 USB 会话结束后，确认关闭并等读写停止，再关机、断开 USB，等灯灭取电池至少 30 秒。重新开机，等 10～20 秒，查看 Mods、拍照、保存和回放。结果不明请停下，保存提示，不强拔线或反复写入。
+**关机与验收**　体检和查询也会在机身暂存三个辅助文件，正常结束时清理。遇到 `Existing loader workspace` 先停，保留已有连接文件。每次独立 USB 会话结束后，确认关闭并等读写停止，再关机、断开 USB，等灯灭取电池至少 30 秒。重新开机，等 10～20 秒，查看 Mods、拍照、保存和回放。结果不明请停下，保存提示，不强拔线或反复写入。
 
 ## 外置滤镜
 

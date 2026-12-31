@@ -216,33 +216,39 @@ def run_with_camera(callback: Callable[[FW203Transport], T],
             # Instance-specific guard; preserve the upstream ZV-E10 table.
             self.expected = EXPECTED_VERSION
 
+    status = {}
+
     def connected(camera):
         camera.readHasp()
         backend = A7CBackend(camera)
         transport = None
-        failure = None
         try:
             # Upstream start() reads /version.txt twice BEFORE MOUNT/upload;
             # accepts only four zero UID values in the root-ready marker.
             backend.start()
             transport = FW203Transport(backend, jiritsu)
             result["value"] = callback(transport)
-        except BaseException as exc:
-            failure = repr(exc)
-            raise
         finally:
             try:
                 if transport is not None:
                     transport.close()
             finally:
-                status = (transport.status if transport else
-                          dict(backend.status, validation="candidate-unconfirmed"))
-                status.update(error=failure, session_dir=str(session),
-                              requires_physical_power_removal=bool(backend.status.get("requires_power_cycle")))
-                (session / "a7c-transport-status.json").write_text(
-                    json.dumps(status, ensure_ascii=False, indent=2), encoding="utf-8")
+                status.update(transport.status if transport else
+                              dict(backend.status, validation="candidate-unconfirmed"))
 
-    common.connect(connected, driver)
-    if "value" not in result:
-        raise TransportError("Service connection ended without completing the callback")
-    return result["value"]
+    # The USB driver still has to stop after the callback has cleaned up.
+    failure = None
+    try:
+        common.connect(connected, driver)
+        if "value" not in result:
+            raise TransportError("Service connection ended without completing the callback")
+        return result["value"]
+    except BaseException as exc:
+        failure = repr(exc)
+        raise
+    finally:
+        if status:
+            status.update(error=failure, usb_session_closed=failure is None, session_dir=str(session),
+                          requires_physical_power_removal=bool(status.get("requires_power_cycle")))
+            (session / "a7c-transport-status.json").write_text(
+                json.dumps(status, ensure_ascii=False, indent=2), encoding="utf-8")

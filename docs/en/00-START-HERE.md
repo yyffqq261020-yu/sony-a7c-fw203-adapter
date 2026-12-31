@@ -17,7 +17,7 @@ If OpenGate is installed, check for plain `OFF` in full-frame P stills live view
 
 ## Ask an AI assistant
 
-> Read DEPLOY_FOR_AGENT_EN.md in this folder. Check my camera model, firmware, installation history, optional plugins and computer OS. Guide me through one step at a time. Ask before changing drivers, writing the card, checking the camera or installing anything.
+> Read DEPLOY_FOR_AGENT_EN.md here. Check my OS, model, firmware, installation history and optional plugins. Use card-only steps when possible. For a full install, guide me through the Python commands one at a time. Never drive the interactive menu. Ask separately before driver changes, card writes, USB checks, installation or removal. Verify closure and wait for my cold-start confirmation before reconnecting. Stop on errors.
 
 ## After a cold start
 

@@ -32,9 +32,10 @@
 先读下面的指南，确认一代 ILCE-7C、FW 2.03、
 电脑系统、已装版本和选装状态，再帮我选一个包。
 首次安装只装默认十项。能只更新原卡就不用 USB。
+完整安装请逐条运行包内 Python 命令，不代按 Windows 菜单。
 先备份和校验。改驱动、写卡、连接相机、体检、
-安装或卸载前逐项等我确认。遇到异常先停。
-https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/blob/v1.2.0/docs/AI_INSTALL.md
+安装或卸载前逐项等我确认。每次 USB 命令结束核对关闭，等我确认冷启动再连接。异常先停。
+https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/blob/main/docs/AI_INSTALL.md
 ```
 
 AI 打不开链接？[复制详细指令](docs/AI_INSTALL.md)。加装或移出插件请用[选装指令](docs/AI_INSTALL.md#选装或移出插件)。
@@ -45,12 +46,12 @@ AI 打不开链接？[复制详细指令](docs/AI_INSTALL.md)。加装或移出�
 
 备好满电电池、读卡器、USB 数据线和 Python 3.10+。**先别接相机。** 解压[中文完整包](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/releases/download/v1.2.0/a7c-open-plugin-v1.2.0-sd-boot-FW2.03.zip)一次，打开 `00-先读我.txt`。macOS / Linux 用包内 `MANUAL_INSTALL.md` 第三节的命令行，尚未在 FW 2.03 实机验证。
 
-**Windows** 双击 `install_windows.bat`，按顺序操作。
+**Windows 手动安装** 双击 `install_windows.bat`，按顺序操作。
 
 1. **检查电脑**　选 `[1] 离线自检`，通过后再继续。
 2. **写入 SD 卡**　插入读卡器，确认备份和盘符，选 `[2] 制卡`。成功后安全弹卡，关机时装回相机。
 3. **连接相机**　开机，打开蓝牙，关闭飞行模式，USB 设为「大容量存储器」。连接电脑，选 `[3] 机身体检`。首次装驱动请看包内手册。体检会暂存连接文件。
-4. **安装底座**　看到 `Preflight PASS` 后，若提示按任意键，按一次空格，等原窗口重新显示菜单再选 `[4]`，核对提示后输入 `YES`。确认安装成功、USB 会话正常关闭且读写结束，再关机、拔线，灯灭后取电池至少 **30 秒**。
+4. **体检后选择**　看到 `Preflight PASS` 和暂停提示后，按一次空格，等原窗口出现菜单。只体检选 `[0]`，继续安装选 `[4]` 并亲自输入 `YES`。核对本次操作成功和 `USB session closed`。等读写停止再关机、拔线，灯灭后取电池至少 **30 秒**。
 
 装回电池开机，等 10～20 秒，按 **MENU → Mods** 翻页看十个默认插件，试拍并回放一张照片。异常就停下，保留提示，不强行断电或重复安装。[完整教程](docs/V120_INSTALL.md#完整安装) · [排查问题](KNOWN_ISSUES.md)
 

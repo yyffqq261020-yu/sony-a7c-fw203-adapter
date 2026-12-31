@@ -12,7 +12,7 @@
       "source": "a7c-open-plugin-v1.2.0-sd-boot.zip",
       "source_sha256": "d8e8012c8836d59817829ead6820f4b02157e671558c1f448a71fa90e994d7e9",
       "target": "a7c-open-plugin-v1.2.0-sd-boot-FW2.03.zip",
-      "target_sha256": "22c3951c2a62c628e16cdad4385c445a8d8a54c42aa0af07dfa0d347da55175a",
+      "target_sha256": "24d6a8404fda662e87d54f5120d49613e00c8f4fe5a9c83e70123ca2545f9bf3",
       "root": ""
     },
     "update": {

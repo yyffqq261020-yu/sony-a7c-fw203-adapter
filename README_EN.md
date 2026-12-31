@@ -27,14 +27,15 @@ Help me set up English v1.2.0 for my Sony ILCE-7C FW 2.03.
 Read https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/blob/main/docs/en/DEPLOY_FOR_AGENT_EN.md
 Confirm my OS, model, firmware, install history and existing optional plugins.
 Use all ten plugins for a language switch. Guide me one step at a time.
-Ask before each change or camera operation. Stop on uncertainty.
+For a full install use standalone Python commands. Never automate the Windows menu.
+Ask before each change or camera operation. Check closure and wait for my cold-start confirmation before reconnecting. Stop on uncertainty.
 ```
 
 [Open the full AI instructions](docs/en/DEPLOY_FOR_AGENT_EN.md)
 
 ## Installation
 
-- **First time** · Extract the full ZIP once on the computer and read [Start here](docs/en/00-START-HERE.md). Keep the camera disconnected for offline checks and prepare the card with a reader first. On Windows open `install_windows.bat`. On macOS/Linux use section 3 of the [manual](docs/en/MANUAL_INSTALL.md).
+- **First time** · Extract the full ZIP once on the computer and read [Start here](docs/en/00-START-HERE.md). Keep the camera disconnected for offline checks and prepare the card with a reader first. For manual installation on Windows open `install_windows.bat`. On macOS/Linux use section 3 of the [manual](docs/en/MANUAL_INSTALL.md).
 - **Card only** · After the shutdown and backup steps, merge the individual files inside `mods/` into the existing folder. Preserve personal files. No camera USB connection or boot update is needed. Follow [card upgrades and rollback](docs/en/UPGRADE_AND_FAQ.md).
 - **Gallery Touch v1.1.1** · Enable Sony Touch Operation and set **Mods → Gallery Touch → Mod Status → ON**. Swipe between stills or spread two fingers to zoom. The plugin defaults to off.
 - **USB check** · A Windows preflight can pause before the next prompt. Press Space once at the pause, wait for the menu, then choose [0] to close or [4] for an authorized installation. Wait for normal closure. Never force-quit an open session. Stop on a workspace conflict.
