@@ -1,0 +1,57 @@
+{
+  "model": "Sony original ILCE-7C",
+  "firmware": "2.03",
+  "adapter": "v1.2.0",
+  "scope": "One owner-reported successful Spanish boot and Mods menu use after an SD-only replacement of eleven modules, including OpenGate32.mod. Persistent base unchanged.",
+  "report_type": "Owner report, not independently instrumented hardware certification",
+  "english_hardware_tested": false,
+  "all_module_features_hardware_tested": false,
+  "recovery_hardware_validated": false,
+  "soft_skin_installed_in_trial": false,
+  "modules_es": {
+    "AspectCrop.mod": {
+      "sha256": "9701357be4a183f1ef51b90cae964a4c4c1e3759efea3122f2939aa92e4cad3b",
+      "bytes": 30040
+    },
+    "FocusBracket.mod": {
+      "sha256": "430033c167e903e949bf2714e23dbc8b1180a61f7e4a9f0ea7f1b15072907031",
+      "bytes": 35780
+    },
+    "GalleryTouch.mod": {
+      "sha256": "13eafb8ccfabc86445e6a05f79a925ae7b2dfb2d6cb96695aaf58902f55a11b6",
+      "bytes": 20316
+    },
+    "HistLevel.mod": {
+      "sha256": "1012afa34a63b258d954bc38a43167962e7d9775771a14da57d046da19218f1e",
+      "bytes": 4420
+    },
+    "LookPicker.mod": {
+      "sha256": "7b391cba97a7f89c11296a7ecd1b0a559c62465126b41feb740c35d408953c20",
+      "bytes": 65436
+    },
+    "MenuTouchFull.mod": {
+      "sha256": "e1a93a40b9dac537667104142b246c9b81a26c4538fee99ee596c11ac2c9cc15",
+      "bytes": 11568
+    },
+    "OpenGate32.mod": {
+      "sha256": "06f08e361f833523d021d68eb525ba6bb3ba7e56d76e9ae353c55ca3843156eb",
+      "bytes": 7548
+    },
+    "RearLcd60fps.mod": {
+      "sha256": "8c4a7cfaa9985bd7a22e5110bce0a178a8de6667faacff05b2d2e9ad40df9904",
+      "bytes": 944
+    },
+    "RecTally.mod": {
+      "sha256": "f4163b356867f8cf5d8dabbd64d0475e55a6bc15f8b0cadc08f11229cc4ec98a",
+      "bytes": 2504
+    },
+    "ScreenCal.mod": {
+      "sha256": "5dd06a56116a7aad183b5b6ca12cf3fa03151d796406d94f04460d5959bc4397",
+      "bytes": 17936
+    },
+    "ShutterSound.mod": {
+      "sha256": "b73d2b93b69e2f3814a4d7a7dec52d2393bf3e14ed879d4157944bfaaa0c8181",
+      "bytes": 14964
+    }
+  }
+}
