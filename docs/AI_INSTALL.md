@@ -2,6 +2,8 @@
 
 [安装与退回](V120_INSTALL.md) · [选装限制](V120_OPTIONAL.md) · [文件校验](../artifacts/SHA256SUMS.txt) · [waisiwei17 原作](https://github.com/waisiwei17/sony-a7c-open-plugin)
 
+以下是中文版流程。英文或切换语言请先读 [English guide](../README_EN.md)。
+
 复制下方整段给 AI。想加装或移出人像柔肤、OpenGate 时，使用[第二段](#选装或移出插件)。
 
 ## 首装或升级

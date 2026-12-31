@@ -19,3 +19,6 @@ cfd989dfbefb02249613e6d40fe0c51debcfc2b85847d18709d77cb9923143b1  a7c-open-plugi
 a2508c94209aa310b146a61a2a609b13b3c4dd8f0ffeda119cf1eeb983f5b3c9  a7c-open-plugin-v1.2.0-optional-mods-FW2.03.zip
 22c3951c2a62c628e16cdad4385c445a8d8a54c42aa0af07dfa0d347da55175a  a7c-open-plugin-v1.2.0-sd-boot-FW2.03.zip
 5ea864e6818660bed4998e056e909137566de964574d2b3f5c6bc8f86c9043be  a7c-open-plugin-v1.2.0-update-only-zh-FW2.03.zip
+3e6af23deadccd587a705a1ddbd8425df9a8577be8940215649ad5db3d88431a  a7c-open-plugin-v1.2.0-all-mods-en-FW2.03.zip
+53429f5c3b6df9d48d008e78aa55103d6a975f8643226141b4ee2978c29e8a3d  a7c-open-plugin-v1.2.0-sd-boot-en-FW2.03.zip
+2fcfcb6dd07f7e1cbbec2e15dbe73b4fad1e3b6e78b162942c6b45c7c61ecf33  a7c-open-plugin-v1.2.0-update-only-en-FW2.03.zip

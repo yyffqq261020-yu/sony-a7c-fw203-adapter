@@ -1,24 +1,31 @@
 <h1 align="center">Sony α7C 插件</h1>
 
 <p align="center">一代 <strong>ILCE-7C</strong> · <strong>FW 2.03</strong> · v1.2.0</p>
-<p align="center"><strong><a href="#ai-安装指令">AI 安装指令</a></strong> · <a href="#首次安装">首次安装</a> · <a href="#原卡升级">原卡升级</a></p>
+<p align="center"><a href="README_EN.md"><strong>English</strong></a> · <strong><a href="#ai-安装指令">AI 安装指令</a></strong> · <a href="#首次安装">首次安装</a> · <a href="#原卡升级">原卡升级</a></p>
 
-**第一次装，只下载中文完整包。** 先[核对机身版本](docs/images/v100-fw203-version.jpg)，备份整张 SD 卡。原作者的 FW 2.00 包不能混用。
+**首次安装选一个完整包。** 先[核对机身版本](docs/images/v100-fw203-version.jpg)，备份整张 SD 卡。原作者的 FW 2.00 包不能混用。
 
 > **装过选装插件？** 关机前在全画幅拍照 P 档取景确认 OpenGate 为普通 `OFF`。停用柔肤前先把原厂「美肤效果」设回「关」。[查看注意事项](docs/V120_OPTIONAL.md)
 
-| 你的情况 | 只选一个包 |
-| --- | --- |
-| [首次安装](#首次安装)或确认卸载后重装 | **[中文完整包](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/releases/download/v1.2.0/a7c-open-plugin-v1.2.0-sd-boot-FW2.03.zip)** |
-| [v1.1.0 七项正常](#原卡升级) | **[六件增量包](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/releases/download/v1.2.0/a7c-open-plugin-v1.2.0-update-only-zh-FW2.03.zip)** |
-| [纯 v1.0 六项正常](#原卡升级) | **[十件全量插件包](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/releases/download/v1.2.0/a7c-open-plugin-v1.2.0-all-mods-zh-FW2.03.zip)** |
-| [已装早期 v1.2.0](docs/V120_INSTALL.md#只更新回放触控) | [只更新 Gallery Touch 至 v1.1.1](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/releases/download/v1.2.0/a7c-open-plugin-v1.2.0-GalleryTouch-v1.1.1-FW2.03.zip) |
+**英文版仅模拟验证，未上机。** English build verified in simulation only. No hardware testing.
+
+**已装本项目纯版 v1.x，切换语言用十插件全量包。** 只用读卡器，保留原底座和选装。
+
+| 用途 · Choose one | 简体中文 | English · Simulation only |
+| --- | --- | --- |
+| 首次安装、重装或更新底座 · Full installation | **[中文完整包](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/releases/download/v1.2.0/a7c-open-plugin-v1.2.0-sd-boot-FW2.03.zip)** | **[Full installer](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/releases/download/v1.2.0/a7c-open-plugin-v1.2.0-sd-boot-en-FW2.03.zip)** |
+| 切换语言或更新全部插件 · Switch language | [十插件全量包](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/releases/download/v1.2.0/a7c-open-plugin-v1.2.0-all-mods-zh-FW2.03.zip) | [All 10 plugins](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/releases/download/v1.2.0/a7c-open-plugin-v1.2.0-all-mods-en-FW2.03.zip) |
+| 同语言更新 · Same language only | [v1.1.0 六件增量](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/releases/download/v1.2.0/a7c-open-plugin-v1.2.0-update-only-zh-FW2.03.zip) | [Refresh 6 files](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/releases/download/v1.2.0/a7c-open-plugin-v1.2.0-update-only-en-FW2.03.zip)¹ |
+
+¹ 英文增量包只用于已有英文版且其余四项校验一致的卡。For a Chinese card, use **All 10 plugins**. The six-file refresh requires an English card matching `RETAINED.sha256`.
+
+已装早期中文 v1.2.0 只想修复回放触控？[先核对版本](docs/V120_INSTALL.md#只更新回放触控)，再[单独更新 Gallery Touch v1.1.1](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/releases/download/v1.2.0/a7c-open-plugin-v1.2.0-GalleryTouch-v1.1.1-FW2.03.zip)。
 
 [旧版 v0.x 或版本不明](KNOWN_ISSUES.md#安装前如何判断) · [核对下载文件](artifacts/SHA256SUMS.txt) · [本次更新](docs/V120_RELEASE.md)
 
 ## AI 安装指令
 
-**可以先让 AI 帮你选包。** 点击代码框右上角的复制按钮，把整段发给 AI。
+[English AI instructions](README_EN.md#ai-installation) · **可以先让 AI 帮你选包。** 点击代码框右上角的复制按钮，把整段发给 AI。
 
 ```text
 请一步一步带我安装或升级 α7C 中文插件。
@@ -34,6 +41,8 @@ AI 打不开链接？[复制详细指令](docs/AI_INSTALL.md)。加装或移出�
 
 ## 首次安装
 
+以下为中文版步骤。英文版请看 [English setup](README_EN.md#installation)。
+
 备好满电电池、读卡器、USB 数据线和 Python 3.10+。**先别接相机。** 解压[中文完整包](https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter/releases/download/v1.2.0/a7c-open-plugin-v1.2.0-sd-boot-FW2.03.zip)一次，打开 `00-先读我.txt`。macOS / Linux 用包内 `MANUAL_INSTALL.md` 第三节的命令行，尚未在 FW 2.03 实机验证。
 
 **Windows** 双击 `install_windows.bat`，按顺序操作。
@@ -41,13 +50,13 @@ AI 打不开链接？[复制详细指令](docs/AI_INSTALL.md)。加装或移出�
 1. **检查电脑**　选 `[1] 离线自检`，通过后再继续。
 2. **写入 SD 卡**　插入读卡器，确认备份和盘符，选 `[2] 制卡`。成功后安全弹卡，关机时装回相机。
 3. **连接相机**　开机，打开蓝牙，关闭飞行模式，USB 设为「大容量存储器」。连接电脑，选 `[3] 机身体检`。首次装驱动请看包内手册。体检会暂存连接文件。
-4. **安装底座**　看到 `Preflight PASS` 后，在同一窗口选 `[4]`，核对提示后输入 `YES`。确认安装成功、USB 会话正常关闭且读写结束，再关机、拔线，灯灭后取电池至少 **30 秒**。
+4. **安装底座**　看到 `Preflight PASS` 后，若提示按任意键，按一次空格，等原窗口重新显示菜单再选 `[4]`，核对提示后输入 `YES`。确认安装成功、USB 会话正常关闭且读写结束，再关机、拔线，灯灭后取电池至少 **30 秒**。
 
 装回电池开机，等 10～20 秒，按 **MENU → Mods** 翻页看十个默认插件，试拍并回放一张照片。异常就停下，保留提示，不强行断电或重复安装。[完整教程](docs/V120_INSTALL.md#完整安装) · [排查问题](KNOWN_ISSUES.md)
 
 ## 原卡升级
 
-本项目纯 v1.0 或 v1.1.0 正常运行时，**只用读卡器**。若要修复取景器使用滤镜时的横线，另按[完整流程更新底座](docs/V120_INSTALL.md#完整安装)。
+本项目纯 v1.0、v1.1.0 正常升级，或 v1.2.0 切换中英文时，**只用读卡器**。若要修复取景器使用滤镜时的横线，另按[完整流程更新底座](docs/V120_INSTALL.md#完整安装)。
 
 1. 先按上方选装提示处理。等写卡结束再关机，指示灯熄灭后取电池至少 30 秒。用读卡器备份整卡。
 2. 在电脑解压对应的插件包，把 `mods` **里面的文件**复制到原卡的 `mods`，只覆盖同名文件。保留选装插件、`ZVC` 和个人文件。

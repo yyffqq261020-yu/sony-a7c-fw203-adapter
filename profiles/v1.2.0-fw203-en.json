@@ -1,0 +1,366 @@
+{
+  "schema": 1,
+  "source_firmware": "39119_05.2021111501",
+  "target_firmware": "39119_08.2026013101",
+  "source_release": "waisiwei17/sony-a7c-open-plugin v1.2.0",
+  "upstream_commit": "e5b4844a3a836bab29901b1e1c1f0758c4b44d85",
+  "profile_id": "ilce7c-v1.2.0-fw203-en-runtime",
+  "purpose": "Published package verification only",
+  "language": "en",
+  "packages": {
+    "main": {
+      "source": "a7c-open-plugin-v1.2.0-sd-boot-en.zip",
+      "source_sha256": "1cbd0fa43faf117ef37464c00917735a0ccb9bb1b34bd2c55d370dcf5ede64d3",
+      "target": "a7c-open-plugin-v1.2.0-sd-boot-en-FW2.03.zip",
+      "target_sha256": "53429f5c3b6df9d48d008e78aa55103d6a975f8643226141b4ee2978c29e8a3d",
+      "root": ""
+    },
+    "all": {
+      "source": "a7c-open-plugin-v1.2.0-all-mods-en.zip",
+      "source_sha256": "4f48ff50b689162adef763e26bb4e5152387ead99866187bf9c470b3aeed292e",
+      "target": "a7c-open-plugin-v1.2.0-all-mods-en-FW2.03.zip",
+      "target_sha256": "3e6af23deadccd587a705a1ddbd8425df9a8577be8940215649ad5db3d88431a",
+      "root": ""
+    },
+    "update": {
+      "source": "a7c-open-plugin-v1.2.0-update-only-en.zip",
+      "source_sha256": "da2bd8a97a5a7d2a68481a33fe9a85bc20437087e1ffe638dc70689827fccbef",
+      "target": "a7c-open-plugin-v1.2.0-update-only-en-FW2.03.zip",
+      "target_sha256": "2fcfcb6dd07f7e1cbbec2e15dbe73b4fad1e3b6e78b162942c6b45c7c61ecf33",
+      "root": ""
+    }
+  },
+  "files": [
+    {
+      "package": "main",
+      "path": "payloads/boot_shell/a7c_bootd.elf",
+      "source_path": "payloads/boot_shell/a7c_bootd.elf",
+      "source_archive": "a7c-open-plugin-v1.2.0-sd-boot-en.zip",
+      "bytes_before": 18348,
+      "bytes_after": 18348,
+      "sha256_before": "781b743701dafd5fbfa957a22a81e00e6d66bbe534b726ed5c77172bb89f1d42",
+      "sha256_after": "ebd694a2a73a8f66f47156dce092a3c351d947d07a18a1382b2b171e3a6fedd4"
+    },
+    {
+      "package": "main",
+      "path": "payloads/boot_shell/a7c_preload.so",
+      "source_path": "payloads/boot_shell/a7c_preload.so",
+      "source_archive": "a7c-open-plugin-v1.2.0-sd-boot-en.zip",
+      "bytes_before": 4876,
+      "bytes_after": 4876,
+      "sha256_before": "c8a6e3356763aeef6d096b41f3dbcf240390d740ec47a81aa1e22f0c9c08b25d",
+      "sha256_after": "e71bf894870f239a20a76095633795856f959f09950299843facb8935894ac55"
+    },
+    {
+      "package": "main",
+      "path": "payloads/boot_shell/core.bin",
+      "source_path": "payloads/boot_shell/core.bin",
+      "source_archive": "a7c-open-plugin-v1.2.0-sd-boot-en.zip",
+      "bytes_before": 14756,
+      "bytes_after": 14756,
+      "sha256_before": "8c55dd4dcc3f5d662925514e58dfc215b6edccf5056c405226c00cd1a7de5d6b",
+      "sha256_after": "21814a82c4d79ad063d559e8f2e52fdc460d53c61101ce5911a3121b5dd29ef6"
+    },
+    {
+      "package": "main",
+      "path": "payloads/boot_shell/mlv2.req",
+      "source_path": "payloads/boot_shell/mlv2.req",
+      "source_archive": "a7c-open-plugin-v1.2.0-sd-boot-en.zip",
+      "bytes_before": 1396,
+      "bytes_after": 1396,
+      "sha256_before": "c6e6bb199dd2e0b3539bfe122a2fed48988574b7094ff90b78bbf5d8a4c8e14e",
+      "sha256_after": "059514339fb02cfd958bfb73183972c6682318203f9807d246fb22799234c1c5"
+    },
+    {
+      "package": "main",
+      "path": "payloads/boot_shell/mlv2_guard",
+      "source_path": "payloads/boot_shell/mlv2_guard",
+      "source_archive": "a7c-open-plugin-v1.2.0-sd-boot-en.zip",
+      "bytes_before": 17532,
+      "bytes_after": 17532,
+      "sha256_before": "86b63db49c164b19f67cedc0436c91a7d4edaf159036a495460b7583a93e7849",
+      "sha256_after": "4acca7cab4b0786ff16fc7a0f1f674c713f7d0e0b0628b1343110bfa237a1530"
+    },
+    {
+      "package": "main",
+      "path": "payloads/boot_shell/zvc_fl4.ko",
+      "source_path": "payloads/boot_shell/zvc_fl4.ko",
+      "source_archive": "a7c-open-plugin-v1.2.0-sd-boot-en.zip",
+      "bytes_before": 17240,
+      "bytes_after": 17240,
+      "sha256_before": "926b41bee189d40c7af9f9ca140e7ab7140921b1890e10dcaebfa47b185d2e2f",
+      "sha256_after": "76416ea81f226f3b4c711dc69f86b775d05f82656274b29b5a78ebafa48f28f9"
+    },
+    {
+      "package": "main",
+      "path": "sd_card_files/ZVC/a7c_extra_11.bin",
+      "source_path": "sd_card_files/ZVC/a7c_extra_11.bin",
+      "source_archive": "a7c-open-plugin-v1.2.0-sd-boot-en.zip",
+      "bytes_before": 23740,
+      "bytes_after": 23740,
+      "sha256_before": "87cba169eec82cf29cb2d0b55c0dfddcb1409768767785aa3459a8f5ddf58dc3",
+      "sha256_after": "87cba169eec82cf29cb2d0b55c0dfddcb1409768767785aa3459a8f5ddf58dc3"
+    },
+    {
+      "package": "main",
+      "path": "sd_card_files/mods/AspectCrop.mod",
+      "source_path": "sd_card_files/mods/AspectCrop.mod",
+      "source_archive": "a7c-open-plugin-v1.2.0-sd-boot-en.zip",
+      "bytes_before": 30000,
+      "bytes_after": 30000,
+      "sha256_before": "2205ec854c15c5def4a232e251a8f535ad4bf9377ca102a1b2291c370a5fd575",
+      "sha256_after": "a8312540869e1a8dc64a1cec5612356b6039d08892a18c7efc949f8dff32607b"
+    },
+    {
+      "package": "main",
+      "path": "sd_card_files/mods/FocusBracket.mod",
+      "source_path": "sd_card_files/mods/FocusBracket.mod",
+      "source_archive": "a7c-open-plugin-v1.2.0-sd-boot-en.zip",
+      "bytes_before": 35340,
+      "bytes_after": 35340,
+      "sha256_before": "add5a08c2b7b2d02c3047fb0fa13b321d298d1759a116248255cf039773dc258",
+      "sha256_after": "114fa771ba3a2715c8833400ddfc6af43b19867314d90207863649795571fb66"
+    },
+    {
+      "package": "main",
+      "path": "sd_card_files/mods/GalleryTouch.mod",
+      "source_path": "sd_card_files/mods/GalleryTouch.mod",
+      "source_archive": "a7c-open-plugin-v1.2.0-sd-boot-en.zip",
+      "bytes_before": 19932,
+      "bytes_after": 20316,
+      "sha256_before": "0dcea95de1e43e95bf0585adeb9c93d5cebcb92bcfdb5e851129fd3c07a8f3d5",
+      "sha256_after": "cb228ead22ce93faccdd42805191f0782fdaaaa4f1b98cc408869315c956d346"
+    },
+    {
+      "package": "main",
+      "path": "sd_card_files/mods/HistLevel.mod",
+      "source_path": "sd_card_files/mods/HistLevel.mod",
+      "source_archive": "a7c-open-plugin-v1.2.0-sd-boot-en.zip",
+      "bytes_before": 4416,
+      "bytes_after": 4416,
+      "sha256_before": "bb0d6251222d6eefaf2a3daaf01cad560a4beb428298cb8c57ae2f4e2e023b83",
+      "sha256_after": "58dfa60299ca262d26f8df40261cf6454e36c0e0df21c5b80edde77c57bb12f1"
+    },
+    {
+      "package": "main",
+      "path": "sd_card_files/mods/LookPicker.mod",
+      "source_path": "sd_card_files/mods/LookPicker.mod",
+      "source_archive": "a7c-open-plugin-v1.2.0-sd-boot-en.zip",
+      "bytes_before": 65320,
+      "bytes_after": 65320,
+      "sha256_before": "b0e43080b357abff8c0437c89d25e2532e75e875892b8cd3daec973710226ca1",
+      "sha256_after": "68bbe7a1171695838921a0b4e42fc92035f71d8821891490f3bd5093b4417f74"
+    },
+    {
+      "package": "main",
+      "path": "sd_card_files/mods/MenuTouchFull.mod",
+      "source_path": "sd_card_files/mods/MenuTouchFull.mod",
+      "source_archive": "a7c-open-plugin-v1.2.0-sd-boot-en.zip",
+      "bytes_before": 11568,
+      "bytes_after": 11568,
+      "sha256_before": "1962fdc381ca24bc5be502c3d715cf2b3fbdb7ab30c849845735e6eb04346959",
+      "sha256_after": "11167ce6e5e803d2ac975b159c03057b2811b81f6cf6fb908a38dfefd4740e3e"
+    },
+    {
+      "package": "main",
+      "path": "sd_card_files/mods/RearLcd60fps.mod",
+      "source_path": "sd_card_files/mods/RearLcd60fps.mod",
+      "source_archive": "a7c-open-plugin-v1.2.0-sd-boot-en.zip",
+      "bytes_before": 944,
+      "bytes_after": 944,
+      "sha256_before": "84ad785624e4fe9ee1bd439749f483770248422f6b733694e082bc689b697398",
+      "sha256_after": "d50f36fdc4f59143a5b970163c57c69b1d30c10d266f930f3bf67c5ce8ff4cf8"
+    },
+    {
+      "package": "main",
+      "path": "sd_card_files/mods/RecTally.mod",
+      "source_path": "sd_card_files/mods/RecTally.mod",
+      "source_archive": "a7c-open-plugin-v1.2.0-sd-boot-en.zip",
+      "bytes_before": 2504,
+      "bytes_after": 2504,
+      "sha256_before": "702628fc3e935689565466eadcaffd14fe76f524ccfc05850320103b9a750083",
+      "sha256_after": "55f97f5898009a6109a7f952ae551032598073f684ee7a07a6b8ac0a3084b36a"
+    },
+    {
+      "package": "main",
+      "path": "sd_card_files/mods/ScreenCal.mod",
+      "source_path": "sd_card_files/mods/ScreenCal.mod",
+      "source_archive": "a7c-open-plugin-v1.2.0-sd-boot-en.zip",
+      "bytes_before": 17900,
+      "bytes_after": 17900,
+      "sha256_before": "47d90eb3b4fb7a5e4fcff403714f6f2e2db4ce5ac2468a62717cb748770c0e7e",
+      "sha256_after": "4af309820712cd03ba5f949209ed8108a288b8a5145638a99fc357d417840bc4"
+    },
+    {
+      "package": "main",
+      "path": "sd_card_files/mods/ShutterSound.mod",
+      "source_path": "sd_card_files/mods/ShutterSound.mod",
+      "source_archive": "a7c-open-plugin-v1.2.0-sd-boot-en.zip",
+      "bytes_before": 14904,
+      "bytes_after": 14904,
+      "sha256_before": "50d81af4d481f42529aa147c4914e2235ec31ddaa537a756803dc76e1d244d4a",
+      "sha256_after": "d084d1111fe04e2b7c9187d8517e5ae9faa710cadf690c50296f7a96ff1b6c77"
+    },
+    {
+      "package": "all",
+      "path": "mods/AspectCrop.mod",
+      "source_path": "mods/AspectCrop.mod",
+      "source_archive": "a7c-open-plugin-v1.2.0-all-mods-en.zip",
+      "bytes_before": 30000,
+      "bytes_after": 30000,
+      "sha256_before": "2205ec854c15c5def4a232e251a8f535ad4bf9377ca102a1b2291c370a5fd575",
+      "sha256_after": "a8312540869e1a8dc64a1cec5612356b6039d08892a18c7efc949f8dff32607b"
+    },
+    {
+      "package": "all",
+      "path": "mods/FocusBracket.mod",
+      "source_path": "mods/FocusBracket.mod",
+      "source_archive": "a7c-open-plugin-v1.2.0-all-mods-en.zip",
+      "bytes_before": 35340,
+      "bytes_after": 35340,
+      "sha256_before": "add5a08c2b7b2d02c3047fb0fa13b321d298d1759a116248255cf039773dc258",
+      "sha256_after": "114fa771ba3a2715c8833400ddfc6af43b19867314d90207863649795571fb66"
+    },
+    {
+      "package": "all",
+      "path": "mods/GalleryTouch.mod",
+      "source_path": "mods/GalleryTouch.mod",
+      "source_archive": "a7c-open-plugin-v1.2.0-all-mods-en.zip",
+      "bytes_before": 19932,
+      "bytes_after": 20316,
+      "sha256_before": "0dcea95de1e43e95bf0585adeb9c93d5cebcb92bcfdb5e851129fd3c07a8f3d5",
+      "sha256_after": "cb228ead22ce93faccdd42805191f0782fdaaaa4f1b98cc408869315c956d346"
+    },
+    {
+      "package": "all",
+      "path": "mods/HistLevel.mod",
+      "source_path": "mods/HistLevel.mod",
+      "source_archive": "a7c-open-plugin-v1.2.0-all-mods-en.zip",
+      "bytes_before": 4416,
+      "bytes_after": 4416,
+      "sha256_before": "bb0d6251222d6eefaf2a3daaf01cad560a4beb428298cb8c57ae2f4e2e023b83",
+      "sha256_after": "58dfa60299ca262d26f8df40261cf6454e36c0e0df21c5b80edde77c57bb12f1"
+    },
+    {
+      "package": "all",
+      "path": "mods/LookPicker.mod",
+      "source_path": "mods/LookPicker.mod",
+      "source_archive": "a7c-open-plugin-v1.2.0-all-mods-en.zip",
+      "bytes_before": 65320,
+      "bytes_after": 65320,
+      "sha256_before": "b0e43080b357abff8c0437c89d25e2532e75e875892b8cd3daec973710226ca1",
+      "sha256_after": "68bbe7a1171695838921a0b4e42fc92035f71d8821891490f3bd5093b4417f74"
+    },
+    {
+      "package": "all",
+      "path": "mods/MenuTouchFull.mod",
+      "source_path": "mods/MenuTouchFull.mod",
+      "source_archive": "a7c-open-plugin-v1.2.0-all-mods-en.zip",
+      "bytes_before": 11568,
+      "bytes_after": 11568,
+      "sha256_before": "1962fdc381ca24bc5be502c3d715cf2b3fbdb7ab30c849845735e6eb04346959",
+      "sha256_after": "11167ce6e5e803d2ac975b159c03057b2811b81f6cf6fb908a38dfefd4740e3e"
+    },
+    {
+      "package": "all",
+      "path": "mods/RearLcd60fps.mod",
+      "source_path": "mods/RearLcd60fps.mod",
+      "source_archive": "a7c-open-plugin-v1.2.0-all-mods-en.zip",
+      "bytes_before": 944,
+      "bytes_after": 944,
+      "sha256_before": "84ad785624e4fe9ee1bd439749f483770248422f6b733694e082bc689b697398",
+      "sha256_after": "d50f36fdc4f59143a5b970163c57c69b1d30c10d266f930f3bf67c5ce8ff4cf8"
+    },
+    {
+      "package": "all",
+      "path": "mods/RecTally.mod",
+      "source_path": "mods/RecTally.mod",
+      "source_archive": "a7c-open-plugin-v1.2.0-all-mods-en.zip",
+      "bytes_before": 2504,
+      "bytes_after": 2504,
+      "sha256_before": "702628fc3e935689565466eadcaffd14fe76f524ccfc05850320103b9a750083",
+      "sha256_after": "55f97f5898009a6109a7f952ae551032598073f684ee7a07a6b8ac0a3084b36a"
+    },
+    {
+      "package": "all",
+      "path": "mods/ScreenCal.mod",
+      "source_path": "mods/ScreenCal.mod",
+      "source_archive": "a7c-open-plugin-v1.2.0-all-mods-en.zip",
+      "bytes_before": 17900,
+      "bytes_after": 17900,
+      "sha256_before": "47d90eb3b4fb7a5e4fcff403714f6f2e2db4ce5ac2468a62717cb748770c0e7e",
+      "sha256_after": "4af309820712cd03ba5f949209ed8108a288b8a5145638a99fc357d417840bc4"
+    },
+    {
+      "package": "all",
+      "path": "mods/ShutterSound.mod",
+      "source_path": "mods/ShutterSound.mod",
+      "source_archive": "a7c-open-plugin-v1.2.0-all-mods-en.zip",
+      "bytes_before": 14904,
+      "bytes_after": 14904,
+      "sha256_before": "50d81af4d481f42529aa147c4914e2235ec31ddaa537a756803dc76e1d244d4a",
+      "sha256_after": "d084d1111fe04e2b7c9187d8517e5ae9faa710cadf690c50296f7a96ff1b6c77"
+    },
+    {
+      "package": "update",
+      "path": "mods/AspectCrop.mod",
+      "source_path": "mods/AspectCrop.mod",
+      "source_archive": "a7c-open-plugin-v1.2.0-update-only-en.zip",
+      "bytes_before": 30000,
+      "bytes_after": 30000,
+      "sha256_before": "2205ec854c15c5def4a232e251a8f535ad4bf9377ca102a1b2291c370a5fd575",
+      "sha256_after": "a8312540869e1a8dc64a1cec5612356b6039d08892a18c7efc949f8dff32607b"
+    },
+    {
+      "package": "update",
+      "path": "mods/GalleryTouch.mod",
+      "source_path": "mods/GalleryTouch.mod",
+      "source_archive": "a7c-open-plugin-v1.2.0-update-only-en.zip",
+      "bytes_before": 19932,
+      "bytes_after": 20316,
+      "sha256_before": "0dcea95de1e43e95bf0585adeb9c93d5cebcb92bcfdb5e851129fd3c07a8f3d5",
+      "sha256_after": "cb228ead22ce93faccdd42805191f0782fdaaaa4f1b98cc408869315c956d346"
+    },
+    {
+      "package": "update",
+      "path": "mods/HistLevel.mod",
+      "source_path": "mods/HistLevel.mod",
+      "source_archive": "a7c-open-plugin-v1.2.0-update-only-en.zip",
+      "bytes_before": 4416,
+      "bytes_after": 4416,
+      "sha256_before": "bb0d6251222d6eefaf2a3daaf01cad560a4beb428298cb8c57ae2f4e2e023b83",
+      "sha256_after": "58dfa60299ca262d26f8df40261cf6454e36c0e0df21c5b80edde77c57bb12f1"
+    },
+    {
+      "package": "update",
+      "path": "mods/LookPicker.mod",
+      "source_path": "mods/LookPicker.mod",
+      "source_archive": "a7c-open-plugin-v1.2.0-all-mods-en.zip",
+      "bytes_before": 65320,
+      "bytes_after": 65320,
+      "sha256_before": "b0e43080b357abff8c0437c89d25e2532e75e875892b8cd3daec973710226ca1",
+      "sha256_after": "68bbe7a1171695838921a0b4e42fc92035f71d8821891490f3bd5093b4417f74"
+    },
+    {
+      "package": "update",
+      "path": "mods/RecTally.mod",
+      "source_path": "mods/RecTally.mod",
+      "source_archive": "a7c-open-plugin-v1.2.0-update-only-en.zip",
+      "bytes_before": 2504,
+      "bytes_after": 2504,
+      "sha256_before": "702628fc3e935689565466eadcaffd14fe76f524ccfc05850320103b9a750083",
+      "sha256_after": "55f97f5898009a6109a7f952ae551032598073f684ee7a07a6b8ac0a3084b36a"
+    },
+    {
+      "package": "update",
+      "path": "mods/ShutterSound.mod",
+      "source_path": "mods/ShutterSound.mod",
+      "source_archive": "a7c-open-plugin-v1.2.0-all-mods-en.zip",
+      "bytes_before": 14904,
+      "bytes_after": 14904,
+      "sha256_before": "50d81af4d481f42529aa147c4914e2235ec31ddaa537a756803dc76e1d244d4a",
+      "sha256_after": "d084d1111fe04e2b7c9187d8517e5ae9faa710cadf690c50296f7a96ff1b6c77"
+    }
+  ],
+  "verification": "Offline simulation only. No hardware validation for the English build."
+}

@@ -247,5 +247,33 @@
     "observations": "docs/V120_RELEASE.md",
     "verification": "docs/V120_RELEASE.md",
     "verify_card": "tools/verify_card_v120.py"
+  },
+  "v1.2.0-en": {
+    "upstream": "https://github.com/waisiwei17/sony-a7c-open-plugin/releases/tag/v1.2.0",
+    "upstream_commit": "e5b4844a3a836bab29901b1e1c1f0758c4b44d85",
+    "upstream_model": "ILCE-7C FW 2.00",
+    "language": "en",
+    "target": "ILCE-7C FW 2.03",
+    "published_zip_sha256": {
+      "a7c-open-plugin-v1.2.0-sd-boot-en-FW2.03.zip": "53429f5c3b6df9d48d008e78aa55103d6a975f8643226141b4ee2978c29e8a3d",
+      "a7c-open-plugin-v1.2.0-all-mods-en-FW2.03.zip": "3e6af23deadccd587a705a1ddbd8425df9a8577be8940215649ad5db3d88431a",
+      "a7c-open-plugin-v1.2.0-update-only-en-FW2.03.zip": "2fcfcb6dd07f7e1cbbec2e15dbe73b4fad1e3b6e78b162942c6b45c7c61ecf33"
+    },
+    "profile": "profiles/v1.2.0-fw203-en.json",
+    "upstream_manifest": "docs/upstream/v1.2.0-en/MANIFEST.sha256",
+    "upstream_manifest_sha256": "93af4ab31d37ede3524bdbc3d341d0948c64f13a892f9d802b2690726aef6735",
+    "guide": "README_EN.md",
+    "verification": "Offline simulation only. No hardware validation for the English build.",
+    "verify_card": "tools/verify_card_v120.py",
+    "selected_updates": [
+      "mods/AspectCrop.mod",
+      "mods/GalleryTouch.mod",
+      "mods/HistLevel.mod",
+      "mods/LookPicker.mod",
+      "mods/RecTally.mod",
+      "mods/ShutterSound.mod"
+    ],
+    "shared_boot": "v1.2.0 FW 2.03 zh",
+    "optional_included": false
   }
 }
