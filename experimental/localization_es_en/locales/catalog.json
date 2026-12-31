@@ -1,0 +1,2246 @@
+{
+  "schema": 1,
+  "target": {
+    "model": "ILCE-7C",
+    "firmware": "2.03",
+    "version_file": "39119_08.2026013101"
+  },
+  "files": {
+    "base/mods/AspectCrop.mod": {
+      "sha256": "da331a6b992e4bd79d918da79fdf7f352480226dcf33e4ee57aef4440f300600",
+      "bytes": 30040,
+      "format": "SMOD",
+      "entries": [
+        {
+          "offset": 12,
+          "capacity": 31,
+          "source": "Aspect Crop",
+          "role": "title",
+          "id": "base.mods.AspectCrop.mod:12",
+          "original_hex": "4173706563742043726f70000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": 28384,
+          "capacity": 7,
+          "source": " 裁切",
+          "role": "ui-literal",
+          "id": "base.mods.AspectCrop.mod:28384",
+          "original_hex": "20e8a381e5888700"
+        },
+        {
+          "offset": 28392,
+          "capacity": 7,
+          "source": " 遮罩",
+          "role": "ui-literal",
+          "id": "base.mods.AspectCrop.mod:28392",
+          "original_hex": "20e981aee7bda900"
+        },
+        {
+          "offset": 28400,
+          "capacity": 6,
+          "source": "关闭",
+          "role": "ui-literal",
+          "id": "base.mods.AspectCrop.mod:28400",
+          "original_hex": "e585b3e997ad00"
+        },
+        {
+          "offset": 28407,
+          "capacity": 13,
+          "source": "自动裁切 ",
+          "role": "ui-literal",
+          "id": "base.mods.AspectCrop.mod:28407",
+          "original_hex": "e887aae58aa8e8a381e588872000"
+        },
+        {
+          "offset": 28502,
+          "capacity": 12,
+          "source": "构图裁切",
+          "role": "ui-literal",
+          "id": "base.mods.AspectCrop.mod:28502",
+          "original_hex": "e69e84e59bbee8a381e5888700"
+        },
+        {
+          "offset": 28529,
+          "capacity": 18,
+          "source": "裁切超时取消",
+          "role": "ui-literal",
+          "id": "base.mods.AspectCrop.mod:28529",
+          "original_hex": "e8a381e58887e8b685e697b6e58f96e6b68800"
+        },
+        {
+          "offset": 28557,
+          "capacity": 12,
+          "source": "已存 CROP/",
+          "role": "ui-literal",
+          "id": "base.mods.AspectCrop.mod:28557",
+          "original_hex": "e5b7b2e5ad982043524f502f00"
+        },
+        {
+          "offset": 28578,
+          "capacity": 19,
+          "source": "创建输出失败 ",
+          "role": "ui-literal",
+          "id": "base.mods.AspectCrop.mod:28578",
+          "original_hex": "e5889be5bbbae8be93e587bae5a4b1e8b4a52000"
+        },
+        {
+          "offset": 28606,
+          "capacity": 13,
+          "source": "写入失败 ",
+          "role": "ui-literal",
+          "id": "base.mods.AspectCrop.mod:28606",
+          "original_hex": "e58699e585a5e5a4b1e8b4a52000"
+        },
+        {
+          "offset": 28627,
+          "capacity": 13,
+          "source": "裁切失败 ",
+          "role": "ui-literal",
+          "id": "base.mods.AspectCrop.mod:28627",
+          "original_hex": "e8a381e58887e5a4b1e8b4a52000"
+        },
+        {
+          "offset": 28661,
+          "capacity": 17,
+          "source": "Fsys 校验失败",
+          "role": "ui-literal",
+          "id": "base.mods.AspectCrop.mod:28661",
+          "original_hex": "4673797320e6a0a1e9aa8ce5a4b1e8b4a500"
+        },
+        {
+          "offset": 28679,
+          "capacity": 12,
+          "source": "内存不足",
+          "role": "ui-literal",
+          "id": "base.mods.AspectCrop.mod:28679",
+          "original_hex": "e58685e5ad98e4b88de8b6b300"
+        },
+        {
+          "offset": 28692,
+          "capacity": 19,
+          "source": "打开原图失败 ",
+          "role": "ui-literal",
+          "id": "base.mods.AspectCrop.mod:28692",
+          "original_hex": "e68993e5bc80e58e9fe59bbee5a4b1e8b4a52000"
+        },
+        {
+          "offset": 28720,
+          "capacity": 15,
+          "source": "原图已匹配",
+          "role": "ui-literal",
+          "id": "base.mods.AspectCrop.mod:28720",
+          "original_hex": "e58e9fe59bbee5b7b2e58cb9e9858d00"
+        },
+        {
+          "offset": 28736,
+          "capacity": 13,
+          "source": "解析失败 ",
+          "role": "ui-literal",
+          "id": "base.mods.AspectCrop.mod:28736",
+          "original_hex": "e8a7a3e69e90e5a4b1e8b4a52000"
+        },
+        {
+          "offset": 28876,
+          "capacity": 17,
+          "source": "超宽全景 17:6",
+          "role": "ui-literal",
+          "id": "base.mods.AspectCrop.mod:28876",
+          "original_hex": "e8b685e5aebde585a8e699af2031373a3600"
+        },
+        {
+          "offset": 28916,
+          "capacity": 17,
+          "source": "哈苏 XPan 65:24",
+          "role": "ui-literal",
+          "id": "base.mods.AspectCrop.mod:28916",
+          "original_hex": "e59388e88b8f205850616e2036353a323400"
+        },
+        {
+          "offset": 28956,
+          "capacity": 16,
+          "source": "宽银幕 2.39:1",
+          "role": "ui-literal",
+          "id": "base.mods.AspectCrop.mod:28956",
+          "original_hex": "e5aebde993b6e5b99520322e33393a3100"
+        },
+        {
+          "offset": 28996,
+          "capacity": 13,
+          "source": "电影 2.35:1",
+          "role": "ui-literal",
+          "id": "base.mods.AspectCrop.mod:28996",
+          "original_hex": "e794b5e5bdb120322e33353a3100"
+        },
+        {
+          "offset": 29036,
+          "capacity": 17,
+          "source": "宽屏电影 21:9",
+          "role": "ui-literal",
+          "id": "base.mods.AspectCrop.mod:29036",
+          "original_hex": "e5aebde5b18fe794b5e5bdb12032313a3900"
+        },
+        {
+          "offset": 29076,
+          "capacity": 13,
+          "source": "中画幅 7:6",
+          "role": "ui-literal",
+          "id": "base.mods.AspectCrop.mod:29076",
+          "original_hex": "e4b8ade794bbe5b98520373a3600"
+        },
+        {
+          "offset": 29116,
+          "capacity": 13,
+          "source": "大画幅 5:4",
+          "role": "ui-literal",
+          "id": "base.mods.AspectCrop.mod:29116",
+          "original_hex": "e5a4a7e794bbe5b98520353a3400"
+        },
+        {
+          "offset": 29156,
+          "capacity": 16,
+          "source": "竖拍人像 4:5",
+          "role": "ui-literal",
+          "id": "base.mods.AspectCrop.mod:29156",
+          "original_hex": "e7ab96e68b8de4babae5838f20343a3500"
+        },
+        {
+          "offset": 29196,
+          "capacity": 17,
+          "source": "竖屏视频 9:16",
+          "role": "ui-literal",
+          "id": "base.mods.AspectCrop.mod:29196",
+          "original_hex": "e7ab96e5b18fe8a786e9a29120393a313600"
+        },
+        {
+          "offset": 29436,
+          "capacity": 6,
+          "source": "关闭",
+          "role": "ui-literal",
+          "id": "base.mods.AspectCrop.mod:29436",
+          "original_hex": "e585b3e997ad00"
+        },
+        {
+          "offset": 29452,
+          "capacity": 9,
+          "source": "仅遮罩",
+          "role": "ui-literal",
+          "id": "base.mods.AspectCrop.mod:29452",
+          "original_hex": "e4bb85e981aee7bda900"
+        },
+        {
+          "offset": 29468,
+          "capacity": 10,
+          "source": "遮罩+裁",
+          "role": "ui-literal",
+          "id": "base.mods.AspectCrop.mod:29468",
+          "original_hex": "e981aee7bda92be8a38100"
+        },
+        {
+          "offset": 29484,
+          "capacity": 9,
+          "source": "仅框线",
+          "role": "ui-literal",
+          "id": "base.mods.AspectCrop.mod:29484",
+          "original_hex": "e4bb85e6a186e7babf00"
+        },
+        {
+          "offset": 29500,
+          "capacity": 9,
+          "source": "45%压暗",
+          "role": "ui-literal",
+          "id": "base.mods.AspectCrop.mod:29500",
+          "original_hex": "343525e58e8be69a9700"
+        },
+        {
+          "offset": 29516,
+          "capacity": 9,
+          "source": "75%压暗",
+          "role": "ui-literal",
+          "id": "base.mods.AspectCrop.mod:29516",
+          "original_hex": "373525e58e8be69a9700"
+        },
+        {
+          "offset": 29532,
+          "capacity": 6,
+          "source": "纯黑",
+          "role": "ui-literal",
+          "id": "base.mods.AspectCrop.mod:29532",
+          "original_hex": "e7baafe9bb9100"
+        },
+        {
+          "offset": 29548,
+          "capacity": 3,
+          "source": "无",
+          "role": "ui-literal",
+          "id": "base.mods.AspectCrop.mod:29548",
+          "original_hex": "e697a000"
+        },
+        {
+          "offset": 29564,
+          "capacity": 9,
+          "source": "构图框",
+          "role": "ui-literal",
+          "id": "base.mods.AspectCrop.mod:29564",
+          "original_hex": "e69e84e59bbee6a18600"
+        },
+        {
+          "offset": 29580,
+          "capacity": 9,
+          "source": "三分线",
+          "role": "ui-literal",
+          "id": "base.mods.AspectCrop.mod:29580",
+          "original_hex": "e4b889e58886e7babf00"
+        },
+        {
+          "offset": 29596,
+          "capacity": 9,
+          "source": "去底栏",
+          "role": "ui-literal",
+          "id": "base.mods.AspectCrop.mod:29596",
+          "original_hex": "e58ebbe5ba95e6a08f00"
+        },
+        {
+          "offset": 29612,
+          "capacity": 6,
+          "source": "全屏",
+          "role": "ui-literal",
+          "id": "base.mods.AspectCrop.mod:29612",
+          "original_hex": "e585a8e5b18f00"
+        },
+        {
+          "offset": 29628,
+          "capacity": 6,
+          "source": "遮幅",
+          "role": "ui-literal",
+          "id": "base.mods.AspectCrop.mod:29628",
+          "original_hex": "e981aee5b98500"
+        },
+        {
+          "offset": 29640,
+          "capacity": 6,
+          "source": "辅线",
+          "role": "ui-literal",
+          "id": "base.mods.AspectCrop.mod:29640",
+          "original_hex": "e8be85e7babf00"
+        },
+        {
+          "offset": 29652,
+          "capacity": 6,
+          "source": "区域",
+          "role": "ui-literal",
+          "id": "base.mods.AspectCrop.mod:29652",
+          "original_hex": "e58cbae59f9f00"
+        }
+      ]
+    },
+    "base/mods/FocusBracket.mod": {
+      "sha256": "85f6c80f1e1d8fe9621f14b40b21d47784cc31f9eb99692bc0a99ecb43082ae6",
+      "bytes": 35780,
+      "format": "SMOD",
+      "entries": [
+        {
+          "offset": 12,
+          "capacity": 31,
+          "source": "对焦包围",
+          "role": "title",
+          "id": "base.mods.FocusBracket.mod:12",
+          "original_hex": "e5afb9e784a6e58c85e59bb40000000000000000000000000000000000000000"
+        },
+        {
+          "offset": 33598,
+          "capacity": 6,
+          "source": "张数",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:33598",
+          "original_hex": "e5bca0e695b000"
+        },
+        {
+          "offset": 33605,
+          "capacity": 8,
+          "source": " 张(±)",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:33605",
+          "original_hex": "20e5bca028c2b12900"
+        },
+        {
+          "offset": 33614,
+          "capacity": 4,
+          "source": " 张",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:33614",
+          "original_hex": "20e5bca000"
+        },
+        {
+          "offset": 33619,
+          "capacity": 10,
+          "source": "OSAL错误",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:33619",
+          "original_hex": "4f53414ce99499e8afaf00"
+        },
+        {
+          "offset": 33630,
+          "capacity": 26,
+          "source": "OSAL错误 · 点此重开",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:33630",
+          "original_hex": "4f53414ce99499e8afaf20c2b720e782b9e6ada4e9878de5bc8000"
+        },
+        {
+          "offset": 33657,
+          "capacity": 7,
+          "source": "移焦 ",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:33657",
+          "original_hex": "e7a7bbe784a62000"
+        },
+        {
+          "offset": 33665,
+          "capacity": 7,
+          "source": "拍摄 ",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:33665",
+          "original_hex": "e68b8de691842000"
+        },
+        {
+          "offset": 33673,
+          "capacity": 7,
+          "source": "准备 ",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:33673",
+          "original_hex": "e58786e5a4872000"
+        },
+        {
+          "offset": 33681,
+          "capacity": 17,
+          "source": "s · 点屏取消",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:33681",
+          "original_hex": "7320c2b720e782b9e5b18fe58f96e6b68800"
+        },
+        {
+          "offset": 33699,
+          "capacity": 9,
+          "source": "复位中",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:33699",
+          "original_hex": "e5a48de4bd8de4b8ad00"
+        },
+        {
+          "offset": 33717,
+          "capacity": 7,
+          "source": "完成 ",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:33717",
+          "original_hex": "e5ae8ce688902000"
+        },
+        {
+          "offset": 33727,
+          "capacity": 25,
+          "source": "请先退出菜单/回放",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:33727",
+          "original_hex": "e8afb7e58588e98080e587bae88f9ce58d952fe59b9ee694be00"
+        },
+        {
+          "offset": 33753,
+          "capacity": 15,
+          "source": "已在无穷远",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:33753",
+          "original_hex": "e5b7b2e59ca8e697a0e7a9b7e8bf9c00"
+        },
+        {
+          "offset": 33769,
+          "capacity": 13,
+          "source": "限位中止 ",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:33769",
+          "original_hex": "e99990e4bd8de4b8ade6ada22000"
+        },
+        {
+          "offset": 33783,
+          "capacity": 13,
+          "source": "超时中止 ",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:33783",
+          "original_hex": "e8b685e697b6e4b8ade6ada22000"
+        },
+        {
+          "offset": 33797,
+          "capacity": 12,
+          "source": "无FD中止 ",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:33797",
+          "original_hex": "e697a04644e4b8ade6ada22000"
+        },
+        {
+          "offset": 33810,
+          "capacity": 10,
+          "source": "已中止 ",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:33810",
+          "original_hex": "e5b7b2e4b8ade6ada22000"
+        },
+        {
+          "offset": 33825,
+          "capacity": 10,
+          "source": " · 取消",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:33825",
+          "original_hex": "20c2b720e58f96e6b68800"
+        },
+        {
+          "offset": 33836,
+          "capacity": 7,
+          "source": "包围 ",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:33836",
+          "original_hex": "e58c85e59bb42000"
+        },
+        {
+          "offset": 33844,
+          "capacity": 7,
+          "source": "闭环 ",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:33844",
+          "original_hex": "e997ade78eaf2000"
+        },
+        {
+          "offset": 33852,
+          "capacity": 6,
+          "source": "闭环",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:33852",
+          "original_hex": "e997ade78eaf00"
+        },
+        {
+          "offset": 33859,
+          "capacity": 5,
+          "source": "张AB",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:33859",
+          "original_hex": "e5bca0414200"
+        },
+        {
+          "offset": 33865,
+          "capacity": 6,
+          "source": "张远",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:33865",
+          "original_hex": "e5bca0e8bf9c00"
+        },
+        {
+          "offset": 33879,
+          "capacity": 4,
+          "source": "张S",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:33879",
+          "original_hex": "e5bca05300"
+        },
+        {
+          "offset": 33884,
+          "capacity": 30,
+          "source": "AF · 点右屏对焦后设A/B",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:33884",
+          "original_hex": "414620c2b720e782b9e58fb3e5b18fe5afb9e784a6e5908ee8aebe412f4200"
+        },
+        {
+          "offset": 33915,
+          "capacity": 30,
+          "source": "AF · 点左屏对焦后设A/B",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:33915",
+          "original_hex": "414620c2b720e782b9e5b7a6e5b18fe5afb9e784a6e5908ee8aebe412f4200"
+        },
+        {
+          "offset": 33946,
+          "capacity": 27,
+          "source": "AF · 点右屏对准起点",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:33946",
+          "original_hex": "414620c2b720e782b9e58fb3e5b18fe5afb9e58786e8b5b7e782b900"
+        },
+        {
+          "offset": 33974,
+          "capacity": 27,
+          "source": "AF · 点左屏对准起点",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:33974",
+          "original_hex": "414620c2b720e782b9e5b7a6e5b18fe5afb9e58786e8b5b7e782b900"
+        },
+        {
+          "offset": 34002,
+          "capacity": 6,
+          "source": "自动",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34002",
+          "original_hex": "e887aae58aa800"
+        },
+        {
+          "offset": 34009,
+          "capacity": 6,
+          "source": "不切",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34009",
+          "original_hex": "e4b88de5888700"
+        },
+        {
+          "offset": 34016,
+          "capacity": 9,
+          "source": "回起点",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34016",
+          "original_hex": "e59b9ee8b5b7e782b900"
+        },
+        {
+          "offset": 34026,
+          "capacity": 3,
+          "source": "关",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34026",
+          "original_hex": "e585b300"
+        },
+        {
+          "offset": 34030,
+          "capacity": 13,
+          "source": "闭环A-B · ",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34030",
+          "original_hex": "e997ade78eaf412d4220c2b72000"
+        },
+        {
+          "offset": 34044,
+          "capacity": 16,
+          "source": "当前→远 · ",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34044",
+          "original_hex": "e5bd93e5898de28692e8bf9c20c2b72000"
+        },
+        {
+          "offset": 34061,
+          "capacity": 29,
+          "source": "无FD信号 · 请用[步进]",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34061",
+          "original_hex": "e697a04644e4bfa1e58fb720c2b720e8afb7e794a85be6ada5e8bf9b5d00"
+        },
+        {
+          "offset": 34099,
+          "capacity": 12,
+          "source": "A→B 设点",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34099",
+          "original_hex": "41e286924220e8aebee782b900"
+        },
+        {
+          "offset": 34112,
+          "capacity": 12,
+          "source": "当前→远",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34112",
+          "original_hex": "e5bd93e5898de28692e8bf9c00"
+        },
+        {
+          "offset": 34125,
+          "capacity": 6,
+          "source": "未设",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34125",
+          "original_hex": "e69caae8aebe00"
+        },
+        {
+          "offset": 34132,
+          "capacity": 11,
+          "source": "读焦 A...",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34132",
+          "original_hex": "e8afbbe784a620412e2e2e00"
+        },
+        {
+          "offset": 34147,
+          "capacity": 11,
+          "source": "设起点 A",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34147",
+          "original_hex": "e8aebee8b5b7e782b9204100"
+        },
+        {
+          "offset": 34159,
+          "capacity": 11,
+          "source": "读焦 B...",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34159",
+          "original_hex": "e8afbbe784a620422e2e2e00"
+        },
+        {
+          "offset": 34174,
+          "capacity": 11,
+          "source": "设终点 B",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34174",
+          "original_hex": "e8aebee7bb88e782b9204200"
+        },
+        {
+          "offset": 34186,
+          "capacity": 10,
+          "source": "终点 ∞",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34186",
+          "original_hex": "e7bb88e782b920e2889e00"
+        },
+        {
+          "offset": 34197,
+          "capacity": 32,
+          "source": "起点: 当前焦面 (免回近)",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34197",
+          "original_hex": "e8b5b7e782b93a20e5bd93e5898de784a6e99da22028e5858de59b9ee8bf912900"
+        },
+        {
+          "offset": 34230,
+          "capacity": 10,
+          "source": "◀ 调近",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34230",
+          "original_hex": "e2978020e8b083e8bf9100"
+        },
+        {
+          "offset": 34241,
+          "capacity": 10,
+          "source": "调远 ▶",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34241",
+          "original_hex": "e8b083e8bf9c20e296b600"
+        },
+        {
+          "offset": 34252,
+          "capacity": 6,
+          "source": "步距",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34252",
+          "original_hex": "e6ada5e8b79d00"
+        },
+        {
+          "offset": 34259,
+          "capacity": 4,
+          "source": " 档",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34259",
+          "original_hex": "20e6a1a300"
+        },
+        {
+          "offset": 34264,
+          "capacity": 16,
+          "source": "◀ 试退一步",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34264",
+          "original_hex": "e2978020e8af95e98080e4b880e6ada500"
+        },
+        {
+          "offset": 34281,
+          "capacity": 16,
+          "source": "试进一步 ▶",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34281",
+          "original_hex": "e8af95e8bf9be4b880e6ada520e296b600"
+        },
+        {
+          "offset": 34300,
+          "capacity": 9,
+          "source": "近→远",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34300",
+          "original_hex": "e8bf91e28692e8bf9c00"
+        },
+        {
+          "offset": 34310,
+          "capacity": 9,
+          "source": "远→近",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34310",
+          "original_hex": "e8bf9ce28692e8bf9100"
+        },
+        {
+          "offset": 34332,
+          "capacity": 13,
+          "source": "近→远 · ",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34332",
+          "original_hex": "e8bf91e28692e8bf9c20c2b72000"
+        },
+        {
+          "offset": 34346,
+          "capacity": 13,
+          "source": "远→近 · ",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34346",
+          "original_hex": "e8bf9ce28692e8bf9120c2b72000"
+        },
+        {
+          "offset": 34376,
+          "capacity": 7,
+          "source": " · 稳",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34376",
+          "original_hex": "20c2b720e7a8b300"
+        },
+        {
+          "offset": 34384,
+          "capacity": 10,
+          "source": " · 复位",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34384",
+          "original_hex": "20c2b720e5a48de4bd8d00"
+        },
+        {
+          "offset": 34395,
+          "capacity": 20,
+          "source": "无FD · 切[步进]",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34395",
+          "original_hex": "e697a0464420c2b720e588875be6ada5e8bf9b5d00"
+        },
+        {
+          "offset": 34416,
+          "capacity": 15,
+          "source": "请先设 A / B",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34416",
+          "original_hex": "e8afb7e58588e8aebe2041202f204200"
+        },
+        {
+          "offset": 34432,
+          "capacity": 20,
+          "source": "A 与 B 焦距相同",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34432",
+          "original_hex": "4120e4b88e204220e784a6e8b79de79bb8e5908c00"
+        },
+        {
+          "offset": 34453,
+          "capacity": 14,
+          "source": "开始闭环 (",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34453",
+          "original_hex": "e5bc80e5a78be997ade78eaf202800"
+        },
+        {
+          "offset": 34468,
+          "capacity": 4,
+          "source": "张)",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34468",
+          "original_hex": "e5bca02900"
+        },
+        {
+          "offset": 34473,
+          "capacity": 14,
+          "source": "开始步进 (",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34473",
+          "original_hex": "e5bc80e5a78be6ada5e8bf9b202800"
+        },
+        {
+          "offset": 34491,
+          "capacity": 6,
+          "source": "收起",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34491",
+          "original_hex": "e694b6e8b5b700"
+        },
+        {
+          "offset": 34772,
+          "capacity": 6,
+          "source": "闭环",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34772",
+          "original_hex": "e997ade78eaf00"
+        },
+        {
+          "offset": 34784,
+          "capacity": 6,
+          "source": "步进",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34784",
+          "original_hex": "e6ada5e8bf9b00"
+        },
+        {
+          "offset": 34796,
+          "capacity": 6,
+          "source": "设置",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34796",
+          "original_hex": "e8aebee7bdae00"
+        },
+        {
+          "offset": 34812,
+          "capacity": 7,
+          "source": "浅 25%",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34812",
+          "original_hex": "e6b5852032352500"
+        },
+        {
+          "offset": 34824,
+          "capacity": 7,
+          "source": "中 50%",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34824",
+          "original_hex": "e4b8ad2035302500"
+        },
+        {
+          "offset": 34836,
+          "capacity": 7,
+          "source": "深 75%",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34836",
+          "original_hex": "e6b7b12037352500"
+        },
+        {
+          "offset": 34848,
+          "capacity": 10,
+          "source": "直达 ∞",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34848",
+          "original_hex": "e79bb4e8bebe20e2889e00"
+        },
+        {
+          "offset": 34908,
+          "capacity": 6,
+          "source": "微距",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34908",
+          "original_hex": "e5beaee8b79d00"
+        },
+        {
+          "offset": 34924,
+          "capacity": 6,
+          "source": "静物",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34924",
+          "original_hex": "e99d99e789a900"
+        },
+        {
+          "offset": 34940,
+          "capacity": 6,
+          "source": "风光",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34940",
+          "original_hex": "e9a38ee5858900"
+        },
+        {
+          "offset": 34984,
+          "capacity": 6,
+          "source": "间隔",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:34984",
+          "original_hex": "e997b4e99a9400"
+        },
+        {
+          "offset": 35002,
+          "capacity": 12,
+          "source": "稳定延时",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:35002",
+          "original_hex": "e7a8b3e5ae9ae5bbb6e697b600"
+        },
+        {
+          "offset": 35020,
+          "capacity": 12,
+          "source": "防抖延时",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:35020",
+          "original_hex": "e998b2e68a96e5bbb6e697b600"
+        },
+        {
+          "offset": 35038,
+          "capacity": 12,
+          "source": "步进顺序",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:35038",
+          "original_hex": "e6ada5e8bf9be9a1bae5ba8f00"
+        },
+        {
+          "offset": 35056,
+          "capacity": 11,
+          "source": "自动切MF",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:35056",
+          "original_hex": "e887aae58aa8e588874d4600"
+        },
+        {
+          "offset": 35074,
+          "capacity": 12,
+          "source": "拍完复位",
+          "role": "ui-literal",
+          "id": "base.mods.FocusBracket.mod:35074",
+          "original_hex": "e68b8de5ae8ce5a48de4bd8d00"
+        }
+      ]
+    },
+    "base/mods/GalleryTouch.mod": {
+      "sha256": "cb228ead22ce93faccdd42805191f0782fdaaaa4f1b98cc408869315c956d346",
+      "bytes": 20316,
+      "format": "SMOD",
+      "entries": [
+        {
+          "offset": 12,
+          "capacity": 31,
+          "source": "Gallery Touch",
+          "role": "title",
+          "id": "base.mods.GalleryTouch.mod:12",
+          "original_hex": "47616c6c65727920546f75636800000000000000000000000000000000000000"
+        },
+        {
+          "offset": 19636,
+          "capacity": 23,
+          "source": "Pinch speed",
+          "role": "submenu-label",
+          "id": "base.mods.GalleryTouch.mod:19636",
+          "original_hex": "50696e636820737065656400000000000000000000000000"
+        },
+        {
+          "offset": 19660,
+          "capacity": 17,
+          "source": "Classic",
+          "role": "submenu-option",
+          "id": "base.mods.GalleryTouch.mod:19660",
+          "original_hex": "436c61737369630000000000000000000000"
+        },
+        {
+          "offset": 19678,
+          "capacity": 17,
+          "source": "Fine",
+          "role": "submenu-option",
+          "id": "base.mods.GalleryTouch.mod:19678",
+          "original_hex": "46696e650000000000000000000000000000"
+        },
+        {
+          "offset": 19696,
+          "capacity": 17,
+          "source": "Smooth",
+          "role": "submenu-option",
+          "id": "base.mods.GalleryTouch.mod:19696",
+          "original_hex": "536d6f6f7468000000000000000000000000"
+        },
+        {
+          "offset": 19714,
+          "capacity": 17,
+          "source": "Fast",
+          "role": "submenu-option",
+          "id": "base.mods.GalleryTouch.mod:19714",
+          "original_hex": "466173740000000000000000000000000000"
+        },
+        {
+          "offset": 19772,
+          "capacity": 23,
+          "source": "Double tap",
+          "role": "submenu-label",
+          "id": "base.mods.GalleryTouch.mod:19772",
+          "original_hex": "446f75626c65207461700000000000000000000000000000"
+        },
+        {
+          "offset": 19796,
+          "capacity": 17,
+          "source": "On",
+          "role": "submenu-option",
+          "id": "base.mods.GalleryTouch.mod:19796",
+          "original_hex": "4f6e00000000000000000000000000000000"
+        },
+        {
+          "offset": 19814,
+          "capacity": 17,
+          "source": "Off",
+          "role": "submenu-option",
+          "id": "base.mods.GalleryTouch.mod:19814",
+          "original_hex": "4f6666000000000000000000000000000000"
+        },
+        {
+          "offset": 19908,
+          "capacity": 23,
+          "source": "Pinch start",
+          "role": "submenu-label",
+          "id": "base.mods.GalleryTouch.mod:19908",
+          "original_hex": "50696e636820737461727400000000000000000000000000"
+        },
+        {
+          "offset": 19932,
+          "capacity": 17,
+          "source": "Low",
+          "role": "submenu-option",
+          "id": "base.mods.GalleryTouch.mod:19932",
+          "original_hex": "4c6f77000000000000000000000000000000"
+        },
+        {
+          "offset": 19950,
+          "capacity": 17,
+          "source": "Native",
+          "role": "submenu-option",
+          "id": "base.mods.GalleryTouch.mod:19950",
+          "original_hex": "4e6174697665000000000000000000000000"
+        },
+        {
+          "offset": 19968,
+          "capacity": 17,
+          "source": "Ratio",
+          "role": "submenu-option",
+          "id": "base.mods.GalleryTouch.mod:19968",
+          "original_hex": "526174696f00000000000000000000000000"
+        },
+        {
+          "offset": 20044,
+          "capacity": 23,
+          "source": "Left edge",
+          "role": "submenu-label",
+          "id": "base.mods.GalleryTouch.mod:20044",
+          "original_hex": "4c6566742065646765000000000000000000000000000000"
+        },
+        {
+          "offset": 20068,
+          "capacity": 17,
+          "source": "Normal",
+          "role": "submenu-option",
+          "id": "base.mods.GalleryTouch.mod:20068",
+          "original_hex": "4e6f726d616c000000000000000000000000"
+        },
+        {
+          "offset": 20086,
+          "capacity": 17,
+          "source": "Wide",
+          "role": "submenu-option",
+          "id": "base.mods.GalleryTouch.mod:20086",
+          "original_hex": "576964650000000000000000000000000000"
+        },
+        {
+          "offset": 20180,
+          "capacity": 23,
+          "source": "Index swipe",
+          "role": "submenu-label",
+          "id": "base.mods.GalleryTouch.mod:20180",
+          "original_hex": "496e64657820737769706500000000000000000000000000"
+        },
+        {
+          "offset": 20204,
+          "capacity": 17,
+          "source": "Page",
+          "role": "submenu-option",
+          "id": "base.mods.GalleryTouch.mod:20204",
+          "original_hex": "506167650000000000000000000000000000"
+        },
+        {
+          "offset": 20222,
+          "capacity": 17,
+          "source": "Rows",
+          "role": "submenu-option",
+          "id": "base.mods.GalleryTouch.mod:20222",
+          "original_hex": "526f77730000000000000000000000000000"
+        }
+      ]
+    },
+    "base/mods/HistLevel.mod": {
+      "sha256": "714811110e74b3cdf76fbc3dfaf71a5bea8354d6f7d3a3ad1d8aca738bbd6c04",
+      "bytes": 4420,
+      "format": "SMOD",
+      "entries": [
+        {
+          "offset": 12,
+          "capacity": 31,
+          "source": "直方图+水平仪",
+          "role": "title",
+          "id": "base.mods.HistLevel.mod:12",
+          "original_hex": "e79bb4e696b9e59bbe2be6b0b4e5b9b3e4bbaa00000000000000000000000000"
+        },
+        {
+          "offset": 3992,
+          "capacity": 3,
+          "source": "关",
+          "role": "ui-literal",
+          "id": "base.mods.HistLevel.mod:3992",
+          "original_hex": "e585b300"
+        },
+        {
+          "offset": 3996,
+          "capacity": 15,
+          "source": "水平仪联动",
+          "role": "ui-literal",
+          "id": "base.mods.HistLevel.mod:3996",
+          "original_hex": "e6b0b4e5b9b3e4bbaae88194e58aa800"
+        }
+      ]
+    },
+    "base/mods/LookPicker.mod": {
+      "sha256": "62e1179e43a23fc2617cd9810e961620e01426c051ca21e3c261d4665c90dfe1",
+      "bytes": 65436,
+      "format": "SMOD",
+      "entries": [
+        {
+          "offset": 12,
+          "capacity": 31,
+          "source": "Look Picker",
+          "role": "title",
+          "id": "base.mods.LookPicker.mod:12",
+          "original_hex": "4c6f6f6b205069636b6572000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": 26262,
+          "capacity": 6,
+          "source": "重置",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:26262",
+          "original_hex": "e9878de7bdae00"
+        },
+        {
+          "offset": 26269,
+          "capacity": 6,
+          "source": "分组",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:26269",
+          "original_hex": "e58886e7bb8400"
+        },
+        {
+          "offset": 26276,
+          "capacity": 6,
+          "source": "刷新",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:26276",
+          "original_hex": "e588b7e696b000"
+        },
+        {
+          "offset": 26283,
+          "capacity": 6,
+          "source": "载入",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:26283",
+          "original_hex": "e8bdbde585a500"
+        },
+        {
+          "offset": 26290,
+          "capacity": 9,
+          "source": "对比中",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:26290",
+          "original_hex": "e5afb9e6af94e4b8ad00"
+        },
+        {
+          "offset": 26300,
+          "capacity": 6,
+          "source": "原片",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:26300",
+          "original_hex": "e58e9fe7898700"
+        },
+        {
+          "offset": 26307,
+          "capacity": 9,
+          "source": "日志错",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:26307",
+          "original_hex": "e697a5e5bf97e9949900"
+        },
+        {
+          "offset": 26317,
+          "capacity": 13,
+          "source": "SD /ZVC/ 共 ",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:26317",
+          "original_hex": "5344202f5a56432f20e585b12000"
+        },
+        {
+          "offset": 26331,
+          "capacity": 4,
+          "source": " 包",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:26331",
+          "original_hex": "20e58c8500"
+        },
+        {
+          "offset": 26336,
+          "capacity": 4,
+          "source": " 记",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:26336",
+          "original_hex": "20e8aeb000"
+        },
+        {
+          "offset": 26341,
+          "capacity": 7,
+          "source": "无包 ",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:26341",
+          "original_hex": "e697a0e58c852000"
+        },
+        {
+          "offset": 26352,
+          "capacity": 6,
+          "source": "完成",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:26352",
+          "original_hex": "e5ae8ce6889000"
+        },
+        {
+          "offset": 26538,
+          "capacity": 12,
+          "source": "SD 滤镜包",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:26538",
+          "original_hex": "534420e6bba4e9959ce58c8500"
+        },
+        {
+          "offset": 26551,
+          "capacity": 12,
+          "source": "创意滤镜",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:26551",
+          "original_hex": "e5889be6848fe6bba4e9959c00"
+        },
+        {
+          "offset": 26564,
+          "capacity": 19,
+          "source": "原片 | A/B 对比",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:26564",
+          "original_hex": "e58e9fe78987207c20412f4220e5afb9e6af9400"
+        },
+        {
+          "offset": 26591,
+          "capacity": 15,
+          "source": "原厂 | 关闭",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:26591",
+          "original_hex": "e58e9fe58e82207c20e585b3e997ad00"
+        },
+        {
+          "offset": 26613,
+          "capacity": 15,
+          "source": "SD /ZVC/ 导入",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:26613",
+          "original_hex": "5344202f5a56432f20e5afbce585a500"
+        },
+        {
+          "offset": 26631,
+          "capacity": 6,
+          "source": "原厂",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:26631",
+          "original_hex": "e58e9fe58e8200"
+        },
+        {
+          "offset": 26638,
+          "capacity": 25,
+          "source": "00  内置 18款默认包",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:26638",
+          "original_hex": "30302020e58685e7bdae203138e6acbee9bb98e8aea4e58c8500"
+        },
+        {
+          "offset": 26664,
+          "capacity": 35,
+          "source": "旧内核满8次,需更新或重启",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:26664",
+          "original_hex": "e697a7e58685e6a0b8e6bba138e6aca12ce99c80e69bb4e696b0e68896e9878de590af00"
+        },
+        {
+          "offset": 26700,
+          "capacity": 18,
+          "source": "恢复默认失败",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:26700",
+          "original_hex": "e681a2e5a48de9bb98e8aea4e5a4b1e8b4a500"
+        },
+        {
+          "offset": 26719,
+          "capacity": 18,
+          "source": "内核内存不足",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:26719",
+          "original_hex": "e58685e6a0b8e58685e5ad98e4b88de8b6b300"
+        },
+        {
+          "offset": 26738,
+          "capacity": 17,
+          "source": "校验失败: CRC",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:26738",
+          "original_hex": "e6a0a1e9aa8ce5a4b1e8b4a53a2043524300"
+        },
+        {
+          "offset": 26756,
+          "capacity": 15,
+          "source": "包格式无效",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:26756",
+          "original_hex": "e58c85e6a0bce5bc8fe697a0e6958800"
+        },
+        {
+          "offset": 26772,
+          "capacity": 18,
+          "source": "内核加载失败",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:26772",
+          "original_hex": "e58685e6a0b8e58aa0e8bdbde5a4b1e8b4a500"
+        },
+        {
+          "offset": 26804,
+          "capacity": 22,
+          "source": "已恢复默认 18 款",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:26804",
+          "original_hex": "e5b7b2e681a2e5a48de9bb98e8aea420313820e6acbe00"
+        },
+        {
+          "offset": 26840,
+          "capacity": 15,
+          "source": "SD 读取失败",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:26840",
+          "original_hex": "534420e8afbbe58f96e5a4b1e8b4a500"
+        },
+        {
+          "offset": 26894,
+          "capacity": 15,
+          "source": "关闭 (原厂)",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:26894",
+          "original_hex": "e585b3e997ad2028e58e9fe58e822900"
+        },
+        {
+          "offset": 26910,
+          "capacity": 10,
+          "source": "已导入 ",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:26910",
+          "original_hex": "e5b7b2e5afbce585a52000"
+        },
+        {
+          "offset": 26921,
+          "capacity": 10,
+          "source": " 款滤镜",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:26921",
+          "original_hex": "20e6acbee6bba4e9959c00"
+        },
+        {
+          "offset": 27140,
+          "capacity": 15,
+          "source": "关闭 (原厂)",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:27140",
+          "original_hex": "e585b3e997ad2028e58e9fe58e822900"
+        },
+        {
+          "offset": 27356,
+          "capacity": 15,
+          "source": "经典正片 CC",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:27356",
+          "original_hex": "e7bb8fe585b8e6ada3e7898720434300"
+        },
+        {
+          "offset": 27380,
+          "capacity": 15,
+          "source": "经典负片 NC",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:27380",
+          "original_hex": "e7bb8fe585b8e8b49fe78987204e4300"
+        },
+        {
+          "offset": 27404,
+          "capacity": 15,
+          "source": "怀旧负片 NN",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:27404",
+          "original_hex": "e68080e697a7e8b49fe78987204e4e00"
+        },
+        {
+          "offset": 27428,
+          "capacity": 12,
+          "source": "柔和 Astia",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:27428",
+          "original_hex": "e69f94e5928c20417374696100"
+        },
+        {
+          "offset": 27452,
+          "capacity": 13,
+          "source": "鲜艳 Velvia",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:27452",
+          "original_hex": "e9b29ce889b32056656c76696100"
+        },
+        {
+          "offset": 27476,
+          "capacity": 18,
+          "source": "高反差人像 Hi",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:27476",
+          "original_hex": "e9ab98e58f8de5b7aee4babae5838f20486900"
+        },
+        {
+          "offset": 27500,
+          "capacity": 16,
+          "source": "标准人像 Std",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:27500",
+          "original_hex": "e6a087e58786e4babae5838f2053746400"
+        },
+        {
+          "offset": 27524,
+          "capacity": 13,
+          "source": "标准 Provia",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:27524",
+          "original_hex": "e6a087e587862050726f76696100"
+        },
+        {
+          "offset": 27548,
+          "capacity": 12,
+          "source": "理光正片",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:27548",
+          "original_hex": "e79086e58589e6ada3e7898700"
+        },
+        {
+          "offset": 27572,
+          "capacity": 12,
+          "source": "理光负片",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:27572",
+          "original_hex": "e79086e58589e8b49fe7898700"
+        },
+        {
+          "offset": 27737,
+          "capacity": 9,
+          "source": "对比度",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:27737",
+          "original_hex": "e5afb9e6af94e5baa600"
+        },
+        {
+          "offset": 27749,
+          "capacity": 6,
+          "source": "高光",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:27749",
+          "original_hex": "e9ab98e5858900"
+        },
+        {
+          "offset": 27761,
+          "capacity": 6,
+          "source": "阴影",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:27761",
+          "original_hex": "e998b4e5bdb100"
+        },
+        {
+          "offset": 27773,
+          "capacity": 6,
+          "source": "褪色",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:27773",
+          "original_hex": "e8a4aae889b200"
+        },
+        {
+          "offset": 27785,
+          "capacity": 9,
+          "source": "饱和度",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:27785",
+          "original_hex": "e9a5b1e5928ce5baa600"
+        },
+        {
+          "offset": 27797,
+          "capacity": 6,
+          "source": "强度",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:27797",
+          "original_hex": "e5bcbae5baa600"
+        },
+        {
+          "offset": 28077,
+          "capacity": 6,
+          "source": "原厂",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:28077",
+          "original_hex": "e58e9fe58e8200"
+        },
+        {
+          "offset": 28093,
+          "capacity": 6,
+          "source": "滤镜",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:28093",
+          "original_hex": "e6bba4e9959c00"
+        },
+        {
+          "offset": 28101,
+          "capacity": 6,
+          "source": "微调",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:28101",
+          "original_hex": "e5beaee8b08300"
+        },
+        {
+          "offset": 28109,
+          "capacity": 6,
+          "source": "导入",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:28109",
+          "original_hex": "e5afbce585a500"
+        },
+        {
+          "offset": 28141,
+          "capacity": 9,
+          "source": "对比度",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:28141",
+          "original_hex": "e5afb9e6af94e5baa600"
+        },
+        {
+          "offset": 28153,
+          "capacity": 6,
+          "source": "高光",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:28153",
+          "original_hex": "e9ab98e5858900"
+        },
+        {
+          "offset": 28165,
+          "capacity": 6,
+          "source": "阴影",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:28165",
+          "original_hex": "e998b4e5bdb100"
+        },
+        {
+          "offset": 28177,
+          "capacity": 6,
+          "source": "褪色",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:28177",
+          "original_hex": "e8a4aae889b200"
+        },
+        {
+          "offset": 28189,
+          "capacity": 9,
+          "source": "饱和度",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:28189",
+          "original_hex": "e9a5b1e5928ce5baa600"
+        },
+        {
+          "offset": 28201,
+          "capacity": 6,
+          "source": "强度",
+          "role": "ui-literal",
+          "id": "base.mods.LookPicker.mod:28201",
+          "original_hex": "e5bcbae5baa600"
+        }
+      ]
+    },
+    "base/mods/MenuTouchFull.mod": {
+      "sha256": "11167ce6e5e803d2ac975b159c03057b2811b81f6cf6fb908a38dfefd4740e3e",
+      "bytes": 11568,
+      "format": "SMOD",
+      "entries": [
+        {
+          "offset": 12,
+          "capacity": 31,
+          "source": "Menu Touch Full",
+          "role": "title",
+          "id": "base.mods.MenuTouchFull.mod:12",
+          "original_hex": "4d656e7520546f7563682046756c6c0000000000000000000000000000000000"
+        }
+      ]
+    },
+    "base/mods/RearLcd60fps.mod": {
+      "sha256": "810f5ef6e73bbaf5802ceab7e6df82a9752f819ae131cddf71f6f9bfaad3a5b0",
+      "bytes": 944,
+      "format": "SMOD",
+      "entries": [
+        {
+          "offset": 12,
+          "capacity": 31,
+          "source": "背屏 60fps",
+          "role": "title",
+          "id": "base.mods.RearLcd60fps.mod:12",
+          "original_hex": "e8838ce5b18f2036306670730000000000000000000000000000000000000000"
+        }
+      ]
+    },
+    "base/mods/RecTally.mod": {
+      "sha256": "7c5b56a1bab4ce3ad997d52650cb98ba50001ad232b59832209d61a264c745a1",
+      "bytes": 2504,
+      "format": "SMOD",
+      "entries": [
+        {
+          "offset": 12,
+          "capacity": 31,
+          "source": "录制红框",
+          "role": "title",
+          "id": "base.mods.RecTally.mod:12",
+          "original_hex": "e5bd95e588b6e7baa2e6a1860000000000000000000000000000000000000000"
+        }
+      ]
+    },
+    "base/mods/ScreenCal.mod": {
+      "sha256": "dc89167911d8f2a6d6b7a51605b1757edb37c43f230d35f3354f5520b9f254d2",
+      "bytes": 17936,
+      "format": "SMOD",
+      "entries": [
+        {
+          "offset": 12,
+          "capacity": 31,
+          "source": "屏幕校色",
+          "role": "title",
+          "id": "base.mods.ScreenCal.mod:12",
+          "original_hex": "e5b18fe5b995e6a0a1e889b20000000000000000000000000000000000000000"
+        },
+        {
+          "offset": 16720,
+          "capacity": 6,
+          "source": "关闭",
+          "role": "ui-literal",
+          "id": "base.mods.ScreenCal.mod:16720",
+          "original_hex": "e585b3e997ad00"
+        },
+        {
+          "offset": 16727,
+          "capacity": 6,
+          "source": "原厂",
+          "role": "ui-literal",
+          "id": "base.mods.ScreenCal.mod:16727",
+          "original_hex": "e58e9fe58e8200"
+        },
+        {
+          "offset": 16736,
+          "capacity": 6,
+          "source": "当前",
+          "role": "ui-literal",
+          "id": "base.mods.ScreenCal.mod:16736",
+          "original_hex": "e5bd93e5898d00"
+        },
+        {
+          "offset": 16743,
+          "capacity": 9,
+          "source": "同步EVF",
+          "role": "ui-literal",
+          "id": "base.mods.ScreenCal.mod:16743",
+          "original_hex": "e5908ce6ada545564600"
+        },
+        {
+          "offset": 16753,
+          "capacity": 9,
+          "source": "仅背屏",
+          "role": "ui-literal",
+          "id": "base.mods.ScreenCal.mod:16753",
+          "original_hex": "e4bb85e8838ce5b18f00"
+        },
+        {
+          "offset": 16763,
+          "capacity": 9,
+          "source": "对比中",
+          "role": "ui-literal",
+          "id": "base.mods.ScreenCal.mod:16763",
+          "original_hex": "e5afb9e6af94e4b8ad00"
+        },
+        {
+          "offset": 16773,
+          "capacity": 10,
+          "source": "原屏 A/B",
+          "role": "ui-literal",
+          "id": "base.mods.ScreenCal.mod:16773",
+          "original_hex": "e58e9fe5b18f20412f4200"
+        },
+        {
+          "offset": 16784,
+          "capacity": 12,
+          "source": "原屏对比",
+          "role": "ui-literal",
+          "id": "base.mods.ScreenCal.mod:16784",
+          "original_hex": "e58e9fe5b18fe5afb9e6af9400"
+        },
+        {
+          "offset": 16797,
+          "capacity": 12,
+          "source": "原厂默认",
+          "role": "ui-literal",
+          "id": "base.mods.ScreenCal.mod:16797",
+          "original_hex": "e58e9fe58e82e9bb98e8aea400"
+        },
+        {
+          "offset": 16810,
+          "capacity": 6,
+          "source": "预设",
+          "role": "ui-literal",
+          "id": "base.mods.ScreenCal.mod:16810",
+          "original_hex": "e9a284e8aebe00"
+        },
+        {
+          "offset": 16817,
+          "capacity": 6,
+          "source": "微调",
+          "role": "ui-literal",
+          "id": "base.mods.ScreenCal.mod:16817",
+          "original_hex": "e5beaee8b08300"
+        },
+        {
+          "offset": 16828,
+          "capacity": 6,
+          "source": "推荐",
+          "role": "ui-literal",
+          "id": "base.mods.ScreenCal.mod:16828",
+          "original_hex": "e68ea8e88d9000"
+        },
+        {
+          "offset": 16835,
+          "capacity": 12,
+          "source": "作用屏幕",
+          "role": "ui-literal",
+          "id": "base.mods.ScreenCal.mod:16835",
+          "original_hex": "e4bd9ce794a8e5b18fe5b99500"
+        },
+        {
+          "offset": 16848,
+          "capacity": 6,
+          "source": "重置",
+          "role": "ui-literal",
+          "id": "base.mods.ScreenCal.mod:16848",
+          "original_hex": "e9878de7bdae00"
+        },
+        {
+          "offset": 16908,
+          "capacity": 6,
+          "source": "关闭",
+          "role": "ui-literal",
+          "id": "base.mods.ScreenCal.mod:16908",
+          "original_hex": "e585b3e997ad00"
+        },
+        {
+          "offset": 16924,
+          "capacity": 15,
+          "source": "00 原厂默认",
+          "role": "ui-literal",
+          "id": "base.mods.ScreenCal.mod:16924",
+          "original_hex": "303020e58e9fe58e82e9bb98e8aea400"
+        },
+        {
+          "offset": 16970,
+          "capacity": 10,
+          "source": "sRGB标准",
+          "role": "ui-literal",
+          "id": "base.mods.ScreenCal.mod:16970",
+          "original_hex": "73524742e6a087e5878600"
+        },
+        {
+          "offset": 16986,
+          "capacity": 14,
+          "source": "01 sRGB 标准",
+          "role": "ui-literal",
+          "id": "base.mods.ScreenCal.mod:16986",
+          "original_hex": "3031207352474220e6a087e5878600"
+        },
+        {
+          "offset": 17032,
+          "capacity": 10,
+          "source": "sRGB柔和",
+          "role": "ui-literal",
+          "id": "base.mods.ScreenCal.mod:17032",
+          "original_hex": "73524742e69f94e5928c00"
+        },
+        {
+          "offset": 17048,
+          "capacity": 14,
+          "source": "02 sRGB 柔和",
+          "role": "ui-literal",
+          "id": "base.mods.ScreenCal.mod:17048",
+          "original_hex": "3032207352474220e69f94e5928c00"
+        },
+        {
+          "offset": 17094,
+          "capacity": 12,
+          "source": "通透自然",
+          "role": "ui-literal",
+          "id": "base.mods.ScreenCal.mod:17094",
+          "original_hex": "e9809ae9808fe887aae784b600"
+        },
+        {
+          "offset": 17110,
+          "capacity": 15,
+          "source": "03 通透自然",
+          "role": "ui-literal",
+          "id": "base.mods.ScreenCal.mod:17110",
+          "original_hex": "303320e9809ae9808fe887aae784b600"
+        },
+        {
+          "offset": 17156,
+          "capacity": 12,
+          "source": "户外强光",
+          "role": "ui-literal",
+          "id": "base.mods.ScreenCal.mod:17156",
+          "original_hex": "e688b7e5a496e5bcbae5858900"
+        },
+        {
+          "offset": 17172,
+          "capacity": 15,
+          "source": "04 户外强光",
+          "role": "ui-literal",
+          "id": "base.mods.ScreenCal.mod:17172",
+          "original_hex": "303420e688b7e5a496e5bcbae5858900"
+        },
+        {
+          "offset": 17270,
+          "capacity": 5,
+          "source": "红 R",
+          "role": "ui-literal",
+          "id": "base.mods.ScreenCal.mod:17270",
+          "original_hex": "e7baa2205200"
+        },
+        {
+          "offset": 17282,
+          "capacity": 5,
+          "source": "绿 G",
+          "role": "ui-literal",
+          "id": "base.mods.ScreenCal.mod:17282",
+          "original_hex": "e7bbbf204700"
+        },
+        {
+          "offset": 17294,
+          "capacity": 5,
+          "source": "蓝 B",
+          "role": "ui-literal",
+          "id": "base.mods.ScreenCal.mod:17294",
+          "original_hex": "e8939d204200"
+        },
+        {
+          "offset": 17306,
+          "capacity": 6,
+          "source": "亮度",
+          "role": "ui-literal",
+          "id": "base.mods.ScreenCal.mod:17306",
+          "original_hex": "e4baaee5baa600"
+        },
+        {
+          "offset": 17322,
+          "capacity": 6,
+          "source": "冷暖",
+          "role": "ui-literal",
+          "id": "base.mods.ScreenCal.mod:17322",
+          "original_hex": "e586b7e69a9600"
+        },
+        {
+          "offset": 17334,
+          "capacity": 6,
+          "source": "绿品",
+          "role": "ui-literal",
+          "id": "base.mods.ScreenCal.mod:17334",
+          "original_hex": "e7bbbfe5938100"
+        },
+        {
+          "offset": 17346,
+          "capacity": 6,
+          "source": "饱和",
+          "role": "ui-literal",
+          "id": "base.mods.ScreenCal.mod:17346",
+          "original_hex": "e9a5b1e5928c00"
+        },
+        {
+          "offset": 17358,
+          "capacity": 6,
+          "source": "反差",
+          "role": "ui-literal",
+          "id": "base.mods.ScreenCal.mod:17358",
+          "original_hex": "e58f8de5b7ae00"
+        }
+      ]
+    },
+    "base/mods/ShutterSound.mod": {
+      "sha256": "c5692a69c5b06b14e53cbad9adce6ffc6afc8ee65e544fc97697e9265e323dda",
+      "bytes": 14964,
+      "format": "SMOD",
+      "entries": [
+        {
+          "offset": 12,
+          "capacity": 31,
+          "source": "快门音效",
+          "role": "title",
+          "id": "base.mods.ShutterSound.mod:12",
+          "original_hex": "e5bfabe997a8e99fb3e695880000000000000000000000000000000000000000"
+        },
+        {
+          "offset": 13260,
+          "capacity": 9,
+          "source": "已关闭",
+          "role": "ui-literal",
+          "id": "base.mods.ShutterSound.mod:13260",
+          "original_hex": "e5b7b2e585b3e997ad00"
+        },
+        {
+          "offset": 13270,
+          "capacity": 15,
+          "source": "未找到缓冲",
+          "role": "ui-literal",
+          "id": "base.mods.ShutterSound.mod:13270",
+          "original_hex": "e69caae689bee588b0e7bc93e586b200"
+        },
+        {
+          "offset": 13286,
+          "capacity": 6,
+          "source": "原厂",
+          "role": "ui-literal",
+          "id": "base.mods.ShutterSound.mod:13286",
+          "original_hex": "e58e9fe58e8200"
+        },
+        {
+          "offset": 13293,
+          "capacity": 6,
+          "source": "轻点",
+          "role": "ui-literal",
+          "id": "base.mods.ShutterSound.mod:13293",
+          "original_hex": "e8bdbbe782b900"
+        },
+        {
+          "offset": 13302,
+          "capacity": 6,
+          "source": "自定",
+          "role": "ui-literal",
+          "id": "base.mods.ShutterSound.mod:13302",
+          "original_hex": "e887aae5ae9a00"
+        },
+        {
+          "offset": 13313,
+          "capacity": 6,
+          "source": "开启",
+          "role": "ui-literal",
+          "id": "base.mods.ShutterSound.mod:13313",
+          "original_hex": "e5bc80e590af00"
+        },
+        {
+          "offset": 13320,
+          "capacity": 12,
+          "source": "快门音效",
+          "role": "ui-literal",
+          "id": "base.mods.ShutterSound.mod:13320",
+          "original_hex": "e5bfabe997a8e99fb3e6958800"
+        },
+        {
+          "offset": 13333,
+          "capacity": 7,
+          "source": "未命(",
+          "role": "ui-literal",
+          "id": "base.mods.ShutterSound.mod:13333",
+          "original_hex": "e69caae591bd2800"
+        },
+        {
+          "offset": 13343,
+          "capacity": 9,
+          "source": "运行中",
+          "role": "ui-literal",
+          "id": "base.mods.ShutterSound.mod:13343",
+          "original_hex": "e8bf90e8a18ce4b8ad00"
+        },
+        {
+          "offset": 13353,
+          "capacity": 12,
+          "source": "原厂默认",
+          "role": "ui-literal",
+          "id": "base.mods.ShutterSound.mod:13353",
+          "original_hex": "e58e9fe58e82e9bb98e8aea400"
+        },
+        {
+          "offset": 13366,
+          "capacity": 12,
+          "source": "机械咔嚓",
+          "role": "ui-literal",
+          "id": "base.mods.ShutterSound.mod:13366",
+          "original_hex": "e69cbae6a2b0e59294e59a9300"
+        },
+        {
+          "offset": 13379,
+          "capacity": 12,
+          "source": "轻快点按",
+          "role": "ui-literal",
+          "id": "base.mods.ShutterSound.mod:13379",
+          "original_hex": "e8bdbbe5bfabe782b9e68c8900"
+        },
+        {
+          "offset": 13392,
+          "capacity": 9,
+          "source": "自定义",
+          "role": "ui-literal",
+          "id": "base.mods.ShutterSound.mod:13392",
+          "original_hex": "e887aae5ae9ae4b98900"
+        },
+        {
+          "offset": 13405,
+          "capacity": 34,
+          "source": "◀▶切换  OK试听  MENU退出",
+          "role": "ui-literal",
+          "id": "base.mods.ShutterSound.mod:13405",
+          "original_hex": "e29780e296b6e58887e68da220204f4be8af95e590ac20204d454e55e98080e587ba00"
+        },
+        {
+          "offset": 14540,
+          "capacity": 12,
+          "source": "模块开关",
+          "role": "ui-literal",
+          "id": "base.mods.ShutterSound.mod:14540",
+          "original_hex": "e6a8a1e59d97e5bc80e585b300"
+        },
+        {
+          "offset": 14556,
+          "capacity": 12,
+          "source": "快门音效",
+          "role": "ui-literal",
+          "id": "base.mods.ShutterSound.mod:14556",
+          "original_hex": "e5bfabe997a8e99fb3e6958800"
+        },
+        {
+          "offset": 14572,
+          "capacity": 12,
+          "source": "音效音量",
+          "role": "ui-literal",
+          "id": "base.mods.ShutterSound.mod:14572",
+          "original_hex": "e99fb3e69588e99fb3e9878f00"
+        },
+        {
+          "offset": 14588,
+          "capacity": 12,
+          "source": "防抖间隔",
+          "role": "ui-literal",
+          "id": "base.mods.ShutterSound.mod:14588",
+          "original_hex": "e998b2e68a96e997b4e99a9400"
+        }
+      ]
+    },
+    "optional/mods/OpenGate32.mod": {
+      "sha256": "0699c64353e79cf67f9be107f3f6d8a78aded756b3435cd2abf613b619606c9e",
+      "bytes": 7548,
+      "format": "SMOD",
+      "entries": [
+        {
+          "offset": 12,
+          "capacity": 31,
+          "source": "OpenGate 3:2",
+          "role": "title",
+          "id": "optional.mods.OpenGate32.mod:12",
+          "original_hex": "4f70656e4761746520333a320000000000000000000000000000000000000000"
+        },
+        {
+          "offset": 2944,
+          "capacity": 12,
+          "source": "互斥冲突",
+          "role": "ui-literal",
+          "id": "optional.mods.OpenGate32.mod:2944",
+          "original_hex": "e4ba92e696a5e586b2e7aa8100"
+        },
+        {
+          "offset": 2957,
+          "capacity": 3,
+          "source": "缺",
+          "role": "ui-literal",
+          "id": "optional.mods.OpenGate32.mod:2957",
+          "original_hex": "e7bcba00"
+        },
+        {
+          "offset": 2961,
+          "capacity": 7,
+          "source": "管线 ",
+          "role": "ui-literal",
+          "id": "optional.mods.OpenGate32.mod:2961",
+          "original_hex": "e7aea1e7babf2000"
+        },
+        {
+          "offset": 2969,
+          "capacity": 7,
+          "source": "需关 ",
+          "role": "ui-literal",
+          "id": "optional.mods.OpenGate32.mod:2969",
+          "original_hex": "e99c80e585b32000"
+        },
+        {
+          "offset": 2977,
+          "capacity": 12,
+          "source": "检查失败",
+          "role": "ui-literal",
+          "id": "optional.mods.OpenGate32.mod:2977",
+          "original_hex": "e6a380e69fa5e5a4b1e8b4a500"
+        },
+        {
+          "offset": 2999,
+          "capacity": 15,
+          "source": "固件不匹配",
+          "role": "ui-literal",
+          "id": "optional.mods.OpenGate32.mod:2999",
+          "original_hex": "e59bbae4bbb6e4b88de58cb9e9858d00"
+        },
+        {
+          "offset": 3015,
+          "capacity": 8,
+          "source": "需P关 ",
+          "role": "ui-literal",
+          "id": "optional.mods.OpenGate32.mod:3015",
+          "original_hex": "e99c8050e585b32000"
+        },
+        {
+          "offset": 3024,
+          "capacity": 10,
+          "source": "需全幅 ",
+          "role": "ui-literal",
+          "id": "optional.mods.OpenGate32.mod:3024",
+          "original_hex": "e99c80e585a8e5b9852000"
+        },
+        {
+          "offset": 3035,
+          "capacity": 8,
+          "source": "需P档 ",
+          "role": "ui-literal",
+          "id": "optional.mods.OpenGate32.mod:3035",
+          "original_hex": "e99c8050e6a1a32000"
+        },
+        {
+          "offset": 3044,
+          "capacity": 13,
+          "source": "仅支持NTSC",
+          "role": "ui-literal",
+          "id": "optional.mods.OpenGate32.mod:3044",
+          "original_hex": "e4bb85e694afe68c814e54534300"
+        },
+        {
+          "offset": 3069,
+          "capacity": 15,
+          "source": "写入已回滚",
+          "role": "ui-literal",
+          "id": "optional.mods.OpenGate32.mod:3069",
+          "original_hex": "e58699e585a5e5b7b2e59b9ee6bb9a00"
+        },
+        {
+          "offset": 7244,
+          "capacity": 12,
+          "source": "状态不明",
+          "role": "ui-literal",
+          "id": "optional.mods.OpenGate32.mod:7244",
+          "original_hex": "e78ab6e68081e4b88de6988e00"
+        }
+      ]
+    },
+    "optional/mods/SoftSkinMenu.mod": {
+      "sha256": "03a9983b75fee15fa342414f2a43e5e77ce7eaf27ec7b19f9dc632c22e56f181",
+      "bytes": 304,
+      "format": "SMOD",
+      "entries": [
+        {
+          "offset": 12,
+          "capacity": 31,
+          "source": "Soft Skin Menu",
+          "role": "title",
+          "id": "optional.mods.SoftSkinMenu.mod:12",
+          "original_hex": "536f667420536b696e204d656e75000000000000000000000000000000000000"
+        }
+      ]
+    }
+  }
+}

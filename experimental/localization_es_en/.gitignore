@@ -1,0 +1,6 @@
+vendor/fw203/base/
+vendor/fw203/boot/
+vendor/fw203/optional/
+dist/
+__pycache__/
+*.pyc

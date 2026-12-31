@@ -1,0 +1,121 @@
+{
+  "source": "https://github.com/yyffqq261020-yu/sony-a7c-fw203-adapter",
+  "commit": "cb6644f264fcaf77b4bd2fbc2a0c6b4bec4877d6",
+  "release": "v1.2.0",
+  "target_model": "ILCE-7C",
+  "target_firmware": "2.03",
+  "main_asset_sha256": "22c3951c2a62c628e16cdad4385c445a8d8a54c42aa0af07dfa0d347da55175a",
+  "optional_asset_sha256": "a2508c94209aa310b146a61a2a609b13b3c4dd8f0ffeda119cf1eeb983f5b3c9",
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 4563,
+      "sha256": "c0ea4a896d2c8c394b29f9427589996db826cd501c512279ff0ed3ef48fabbe5"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 4666,
+      "sha256": "ea1c507a0ccbcc024f2d99696a53b5d40bc96ed59d708fee8d02e59a964930d3"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 8934,
+      "sha256": "6f165471145e22b2e86f05ed2e3b45153aca79643c6121ff909023dfa3877bdc"
+    },
+    {
+      "path": "base/mods/AspectCrop.mod",
+      "bytes": 30040,
+      "sha256": "da331a6b992e4bd79d918da79fdf7f352480226dcf33e4ee57aef4440f300600"
+    },
+    {
+      "path": "base/mods/FocusBracket.mod",
+      "bytes": 35780,
+      "sha256": "85f6c80f1e1d8fe9621f14b40b21d47784cc31f9eb99692bc0a99ecb43082ae6"
+    },
+    {
+      "path": "base/mods/GalleryTouch.mod",
+      "bytes": 20316,
+      "sha256": "cb228ead22ce93faccdd42805191f0782fdaaaa4f1b98cc408869315c956d346"
+    },
+    {
+      "path": "base/mods/HistLevel.mod",
+      "bytes": 4420,
+      "sha256": "714811110e74b3cdf76fbc3dfaf71a5bea8354d6f7d3a3ad1d8aca738bbd6c04"
+    },
+    {
+      "path": "base/mods/LookPicker.mod",
+      "bytes": 65436,
+      "sha256": "62e1179e43a23fc2617cd9810e961620e01426c051ca21e3c261d4665c90dfe1"
+    },
+    {
+      "path": "base/mods/MenuTouchFull.mod",
+      "bytes": 11568,
+      "sha256": "11167ce6e5e803d2ac975b159c03057b2811b81f6cf6fb908a38dfefd4740e3e"
+    },
+    {
+      "path": "base/mods/RearLcd60fps.mod",
+      "bytes": 944,
+      "sha256": "810f5ef6e73bbaf5802ceab7e6df82a9752f819ae131cddf71f6f9bfaad3a5b0"
+    },
+    {
+      "path": "base/mods/RecTally.mod",
+      "bytes": 2504,
+      "sha256": "7c5b56a1bab4ce3ad997d52650cb98ba50001ad232b59832209d61a264c745a1"
+    },
+    {
+      "path": "base/mods/ScreenCal.mod",
+      "bytes": 17936,
+      "sha256": "dc89167911d8f2a6d6b7a51605b1757edb37c43f230d35f3354f5520b9f254d2"
+    },
+    {
+      "path": "base/mods/ShutterSound.mod",
+      "bytes": 14964,
+      "sha256": "c5692a69c5b06b14e53cbad9adce6ffc6afc8ee65e544fc97697e9265e323dda"
+    },
+    {
+      "path": "base/ZVC/a7c_extra_11.bin",
+      "bytes": 23740,
+      "sha256": "87cba169eec82cf29cb2d0b55c0dfddcb1409768767785aa3459a8f5ddf58dc3"
+    },
+    {
+      "path": "boot/a7c_bootd.elf",
+      "bytes": 18348,
+      "sha256": "ebd694a2a73a8f66f47156dce092a3c351d947d07a18a1382b2b171e3a6fedd4"
+    },
+    {
+      "path": "boot/a7c_preload.so",
+      "bytes": 4876,
+      "sha256": "e71bf894870f239a20a76095633795856f959f09950299843facb8935894ac55"
+    },
+    {
+      "path": "boot/core.bin",
+      "bytes": 14756,
+      "sha256": "21814a82c4d79ad063d559e8f2e52fdc460d53c61101ce5911a3121b5dd29ef6"
+    },
+    {
+      "path": "boot/mlv2_guard",
+      "bytes": 17532,
+      "sha256": "4acca7cab4b0786ff16fc7a0f1f674c713f7d0e0b0628b1343110bfa237a1530"
+    },
+    {
+      "path": "boot/mlv2.req",
+      "bytes": 1396,
+      "sha256": "059514339fb02cfd958bfb73183972c6682318203f9807d246fb22799234c1c5"
+    },
+    {
+      "path": "boot/zvc_fl4.ko",
+      "bytes": 17240,
+      "sha256": "76416ea81f226f3b4c711dc69f86b775d05f82656274b29b5a78ebafa48f28f9"
+    },
+    {
+      "path": "optional/mods/OpenGate32.mod",
+      "bytes": 7548,
+      "sha256": "0699c64353e79cf67f9be107f3f6d8a78aded756b3435cd2abf613b619606c9e"
+    },
+    {
+      "path": "optional/mods/SoftSkinMenu.mod",
+      "bytes": 304,
+      "sha256": "03a9983b75fee15fa342414f2a43e5e77ce7eaf27ec7b19f9dc632c22e56f181"
+    }
+  ]
+}
